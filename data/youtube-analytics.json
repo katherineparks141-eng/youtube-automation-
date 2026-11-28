@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-11-27T19:46:13+00:00",
+  "lastRefreshed": "2026-11-28T18:38:04+00:00",
   "channel": {
     "subscribers": 1,
     "totalViews": 4263,
-    "videoCount": 15
+    "videoCount": 16
   },
   "perVideo": [
     {
@@ -82,6 +82,15 @@
       "title": "The Bunny Who Was Afraid to Say Sorry | A Sleepy Meadow Bedtime Story",
       "channel": "sleepy-meadow-stories",
       "videoId": "mU3b2K33XSk",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "The Bunny Who Was Afraid to Ask for Help | A Sleepy Meadow Bedtime Story",
+      "channel": "sleepy-meadow-stories",
+      "videoId": "bJHs4vA48p8",
       "privacy": "public",
       "views": 0,
       "likes": 0,
