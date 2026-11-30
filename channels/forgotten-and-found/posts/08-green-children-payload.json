@@ -1,0 +1,33 @@
+{
+  "type": "now",
+  "date": "2026-11-30T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": { "id": "cmvy6plen09q6nk0750rg2fha" },
+      "value": [
+        {
+          "content": "Two children with green skin appeared near a Suffolk village in the 1100s. #ForgottenAndFound Two medieval chroniclers wrote the story down independently, decades apart — and historians still debate whether it describes a real event.\n\nThis video uses AI narration and AI-generated illustrations.\n\nSources: Wikipedia — \"Green children of Woolpit\" (citing William of Newburgh's Historia rerum Anglicarum, c. 1189, and Ralph of Coggeshall's Chronicon Anglicanum, c. 1220); Historic UK — \"The Green Children of Woolpit\"; Mental Floss — \"The Mystery of the Green Children of Woolpit\"; All That's Interesting; Snopes.\n\n#ForgottenAndFound #GreenChildren #Woolpit #MedievalMystery #EnglishFolklore",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Green Children of Woolpit: A Medieval Mystery No One Ever Solved",
+        "type": "public",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          { "value": "green children of woolpit", "label": "green children of woolpit" },
+          { "value": "green children of woolpit explained", "label": "green children of woolpit explained" },
+          { "value": "medieval mystery documentary", "label": "medieval mystery documentary" },
+          { "value": "william of newburgh", "label": "william of newburgh" },
+          { "value": "english folklore history", "label": "english folklore history" },
+          { "value": "woolpitt suffolk legend", "label": "woolpitt suffolk legend" },
+          { "value": "green children theory", "label": "green children theory" },
+          { "value": "forgotten and found folklore", "label": "forgotten and found folklore" }
+        ]
+      }
+    }
+  ]
+}
