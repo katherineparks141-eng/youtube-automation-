@@ -1,5 +1,58 @@
 # Forgotten & Found — pending approval log
 
+## 2026-11-30 (scheduled run, continued) — "The Green Children of Woolpit" PRODUCED, staged, dispatched for approval
+- STEP 2: today is Monday — F&F's turn. Checked `scripts/`/`posts/`: 01 Bell Witch (haunting), 02
+  Roanoke (vanished colony), 03 Dancing Plague (mass hysteria), 04 Pied Piper (Folklore with a
+  History), 05 Port Royal (Lost Places), 06 Mary Celeste (unsolved maritime mystery), 07 Dyatlov
+  Pass (unsolved wilderness mystery) — Folklore with a History and Lost Places are the
+  lighter-weighted pillars so far (1 video each vs. 4 for Unsolved & Unexplained). Picked a
+  Folklore with a History topic: the Green Children of Woolpit, a 12th-century English chronicle
+  mystery. Verified facts via WebSearch against Wikipedia (citing William of Newburgh's *Historia
+  rerum Anglicarum*, c. 1189, and Ralph of Coggeshall's *Chronicon Anglicanum*, c. 1220), Historic
+  UK, Mental Floss, All That's Interesting, and Snopes before writing. No copyrighted characters —
+  public-domain medieval chronicle material. Script: `scripts/08-green-children-of-woolpit.md`.
+- Narration via Piper (`en_US-lessac-medium`; installed `piper-tts` under `python3.13` since
+  default `python3` is 3.11 — same split as every prior run; voice model copied from the media
+  repo's `voices/`). Ran the module directly via `python3.13 -m piper`. Runtime: 6:01.2 (361.2s).
+- Visuals: 6 scene illustrations via Canva `generate-image`, generated strictly sequentially (one
+  call, poll to completion, verify content, next call) per the standing caution about job/content
+  mismatches — no mismatches this run. Canva's image-generation credits then hit `quota_cooldown`
+  for the thumbnail and stayed down across roughly a dozen retries over several minutes (a longer,
+  more persistent cooldown than prior runs' "a few calls later" recoveries) — generated the
+  thumbnail via Runway's free-tier `nano-banana-pro` instead (secondary source per CLAUDE.md),
+  1K resolution. Both Canva's raw-asset export (`export-download.canva.com`) and Runway's hosted
+  image URL (`*.cloudfront.net`) are blocked by this session's egress policy as documented; the
+  Runway thumbnail was imported into Canva via `upload-asset-from-url` (Canva's backend fetches it
+  server-side, unaffected by the block) before extraction. Since `create-design` was *also* caught
+  in the same credit cooldown (it shares the pool with `generate-image`), reused a leftover
+  disposable 1920x1080 carrier design from a prior Sleepy Meadow run (`DAHcIbo4rlY`) instead of
+  creating a new one — opened a transaction, used `add_page` (which doesn't draw on the same
+  credit pool) to append 7 fresh pages after its existing 7, and confirmed each new page's real
+  locator id from the `add_page` response before inserting that page's image, after a first
+  attempt inserted an image onto the wrong (pre-existing) page id and had to be caught and
+  cancelled before committing — the transaction was cancelled with no changes landing, and redone
+  correctly without touching the prior run's pages. All 7 new pages (6 scenes + thumbnail)
+  verified by content, then the transaction was committed. Page-preview thumbnails (600x338)
+  captured from each insert_fill response, 3x the raw-asset preview size, per the standing
+  workaround.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 22MB, well under the 95MB staging limit.
+  Spot-checked frames at 15s, 180s, and 340s — clean upscale, no artifacts, visuals matched their
+  intended beats.
+- Payload (`posts/08-green-children-payload.json`): `type: "public"`, `selfDeclaredMadeForKids:
+  "no"` (hard rule 2), AI-disclosure line present, 5 hashtags (`#ForgottenAndFound` within the
+  first 100 characters), full source list, combination not identical to any of posts 01-07's sets.
+  Validated clean via `python3 -m automation.publish check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-08/video.mp4` in the private
+  media repo (commit `04aa2ff`). Payload + script committed to `youtube-automation-` main
+  (commit `7f8429f`).
+- **Dispatched**: `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f post=channels/forgotten-and-found/posts/08-green-children-payload.json -f tag=post-forgotten-and-found-08` →
+  run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/46478661986.
+  `prepare` job passed (validation clean); `publish` job is now `waiting` on Katie's GitHub
+  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing will
+  go live until she reviews and approves it.
+- Dashboard to-do `r20261130-youtube-production-01` created on
+  https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
+
 ## 2026-11-30 (scheduled run) — STEP 1 check: "The Dyatlov Pass Incident" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10`: run `45871546158` (Dyatlov Pass,
   post-forgotten-and-found-07) completed successfully 2026-11-27.
