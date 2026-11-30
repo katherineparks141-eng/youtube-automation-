@@ -1,5 +1,13 @@
 # Forgotten & Found — pending approval log
 
+## 2026-11-30 (scheduled run) — STEP 1 check: "The Dyatlov Pass Incident" confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10`: run `45871546158` (Dyatlov Pass,
+  post-forgotten-and-found-07) completed successfully 2026-11-27.
+  `channels/forgotten-and-found/posts/07-dyatlov-pass-payload.result.json` confirms it went
+  live, public: videoId `b_X1qEp0_fI`, https://youtu.be/b_X1qEp0_fI, published
+  2026-11-27T18:24:47Z. No open GitHub issues (`gh issue list --state open` → 0). Today is
+  Monday — F&F's turn; producing the next video.
+
 ## 2026-11-26 (scheduled run, continued) — "The Dyatlov Pass Incident" PRODUCED, staged, dispatched for approval
 - STEP 2: today is Thursday — F&F's turn. Checked `scripts/`/`posts/`: 01 Bell Witch (haunting),
   02 Roanoke (vanished colony), 03 Dancing Plague (mass hysteria), 04 Pied Piper (folklore),

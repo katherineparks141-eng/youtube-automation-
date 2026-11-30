@@ -1,5 +1,13 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-11-30 (scheduled run) — STEP 1 check: "The Bunny Who Was Afraid to Ask for Help" confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10`: run `46044934833` (story 09,
+  post-sleepy-meadow-stories-09) completed successfully 2026-11-27→28 (queued behind the F&F
+  run, started once that was approved). `channels/sleepy-meadow-stories/posts/09-sleepy-meadow-payload.result.json`
+  confirms it went live, public: videoId `bJHs4vA48p8`, https://youtu.be/bJHs4vA48p8, published
+  2026-11-28T01:25:16Z. No open GitHub issues (`gh issue list --state open` → 0). Today is
+  Monday — Forgotten & Found's turn, not Sleepy Meadow's; no new Sleepy Meadow production this run.
+
 ## 2026-11-27 (scheduled run) — "The Bunny Who Was Afraid to Ask for Help" PRODUCED, staged, dispatched for approval
 - STEP 1: F&F's "The Dyatlov Pass Incident" publish run (45871546158, dispatched 11/26) is still
   `waiting` on Katie's GitHub review, ~24h now. No open "Publish blocked" issues. Nothing new to log
