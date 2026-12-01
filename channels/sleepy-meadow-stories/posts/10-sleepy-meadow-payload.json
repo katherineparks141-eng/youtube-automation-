@@ -1,0 +1,30 @@
+{
+  "type": "now",
+  "date": "2026-12-01T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": { "id": "cmvy6plen09q6nk0750rg2fha" },
+      "value": [
+        {
+          "content": "Pip wishes he could glow and fly like his firefly friend Wick, and feels plain next to her. #SleepyMeadowStories Oona the owl teaches him that not every kind of shine looks the same — and his is just as real.\n\nThis video uses AI narration and AI-generated illustrations.\n\n#BedtimeStory #PipTheBunny #Envy #SelfAcceptance",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Bunny Who Wished He Could Glow | A Sleepy Meadow Bedtime Story",
+        "type": "public",
+        "selfDeclaredMadeForKids": "yes",
+        "tags": [
+          { "value": "toddler bedtime story about jealousy", "label": "toddler bedtime story about jealousy" },
+          { "value": "bunny bedtime story about comparing yourself to others", "label": "bunny bedtime story about comparing yourself to others" },
+          { "value": "kids story everyone shines differently", "label": "kids story everyone shines differently" },
+          { "value": "calming bedtime story for toddlers preschoolers", "label": "calming bedtime story for toddlers preschoolers" },
+          { "value": "sleepy meadow stories pip the bunny firefly", "label": "sleepy meadow stories pip the bunny firefly" }
+        ]
+      }
+    }
+  ]
+}
