@@ -1,5 +1,63 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-01 (scheduled run, continued) — "The Bunny Who Wished He Could Glow" PRODUCED, staged, dispatched for approval
+- STEP 2: today is Tuesday — Sleepy Meadow's turn. Checked `scripts/`/`posts/`: stories 1-9
+  covered fear of the dark, racing bedtime thoughts, FOMO, nightmares, future-worry, a
+  thunderstorm, fear of trying a new skill, guilt/apology, and embarrassment about asking
+  for help — no story yet on envy/comparison. New theme: Pip wishes he could glow and fly
+  like his firefly friend Wick, feels plain beside her, and learns from Oona that every
+  creature shines a different way — his is noticing and staying beside a hurting friend,
+  not a visible glow. New one-off characters Wick (firefly) and Fern (mouse), neither
+  recurring nor resembling any existing IP. New script:
+  `scripts/10-the-bunny-who-wished-he-could-glow.md`. Used only the post-redesign Pip
+  reference (`MAHaibwGBwg`) for every image featuring Pip.
+- Narration via Piper (`en_US-amy-medium`; installed `piper-tts` under `python3.13` since
+  default `python3` is 3.11 — same split as every prior run; voice model copied from the
+  media repo's `voices/`). Ran the module directly via `python3.13 -m piper`. Runtime: 3:28
+  (208.1s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, all using
+  `MAHaibwGBwg` as `imageReferences` for character consistency, generated strictly
+  sequentially (one call, poll to completion, verify content, next call). Canva's
+  image-generation credits hit `quota_cooldown` repeatedly throughout this run — longer,
+  more persistent cooldowns than most prior runs, similar to the 11/30 F&F run — but
+  recovered after retries each time (roughly 2-4 minutes apart); all 7 images were produced
+  via Canva, no Runway fallback needed this run. Verified each image's actual content
+  against its intended beat before building the carrier design. Full-resolution export
+  workaround unchanged from prior runs: reused the existing disposable 1920x1080 Canva
+  design (`DAHcIbo4rlY`), used `add_page` (doesn't draw on the generate-image credit pool)
+  to append 7 fresh pages, then `insert_fill` + page-preview thumbnails (600x338) captured
+  directly from each edit response (`export-design`'s `export-download.canva.com` URL
+  remains blocked by egress policy). Thumbnail kept calm/non-exaggerated per the channel
+  rule (Pip sitting calmly, simple pose, no dramatic expression).
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 14.9MB, well under the 95MB
+  staging limit. Spot-checked frames at 10s, 100s, and 195s — clean upscale, no artifacts,
+  narration/visual beats in sync with the script's timing notes.
+- Payload (`posts/10-sleepy-meadow-payload.json`): `type: "public"`, `selfDeclaredMadeForKids:
+  "yes"` (hard rule 2), AI-disclosure line present, 4 hashtags (`#SleepyMeadowStories`
+  within the first 100 characters), combination not identical to any of stories 1-9's sets.
+  Validated clean via `python3 -m automation.publish check` (no RULE VIOLATIONS). Approval
+  hash: `25425540e8cf581bc972e302051788bfd048465502de37a26619e2b1310f96b2`.
+- Note: the dedicated thumbnail image was generated per the production pipeline but, as
+  flagged in prior runs, the YouTube publisher (`automation/youtube.py`) still has no
+  thumbnail-upload step — only `video.mp4` is staged/consumed. Flagging again.
+- **Staged**: video committed as `staged/post-sleepy-meadow-stories-10/video.mp4` in the
+  private media repo (commit `31957c3`). Payload + script committed to
+  `youtube-automation-` main (commit `43b31f8`).
+- **Dispatched**: `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f post=channels/sleepy-meadow-stories/posts/10-sleepy-meadow-payload.json -f tag=post-sleepy-meadow-stories-10` →
+  run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/46713617675,
+  queued behind F&F's still-waiting Green Children of Woolpit run (shared `concurrency:
+  publish` group) — expected, same as every prior run with two runs in flight.
+  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending
+  `46478661986`, in order) — nothing will go live until she reviews and approves them.
+- Dashboard to-do `r20261201-youtube-production-01` created on
+  https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
+
+## 2026-12-01 (scheduled run) — STEP 1 check: nothing new finished; producing story 10
+- `gh run list --workflow publish.yml --limit 10`: F&F's "The Green Children of Woolpit" run
+  (46478661986, dispatched 11/30) is still `waiting` on Katie's GitHub review, ~24h now.
+  No open "Publish blocked" issues (`gh api repos/.../issues?state=open` → 0). Nothing new
+  finished since the 11/30 note. Today is Tuesday — Sleepy Meadow's turn; producing story 10.
+
 ## 2026-11-30 (scheduled run) — STEP 1 check: "The Bunny Who Was Afraid to Ask for Help" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10`: run `46044934833` (story 09,
   post-sleepy-meadow-stories-09) completed successfully 2026-11-27→28 (queued behind the F&F

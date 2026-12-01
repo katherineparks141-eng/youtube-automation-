@@ -1,5 +1,12 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-01 (scheduled run) — STEP 1 check: "The Green Children of Woolpit" still awaiting approval
+- `gh run list --workflow publish.yml --limit 10`: run `46478661986` (Green Children of
+  Woolpit, post-forgotten-and-found-08, dispatched 11/30) is still `waiting` on Katie's
+  GitHub `publish-approval` review, ~24h now. No open "Publish blocked" issues
+  (`gh api repos/.../issues?state=open` → 0). Today is Tuesday — Sleepy Meadow's turn, not
+  F&F's; no new Forgotten & Found production this run.
+
 ## 2026-11-30 (scheduled run, continued) — "The Green Children of Woolpit" PRODUCED, staged, dispatched for approval
 - STEP 2: today is Monday — F&F's turn. Checked `scripts/`/`posts/`: 01 Bell Witch (haunting), 02
   Roanoke (vanished colony), 03 Dancing Plague (mass hysteria), 04 Pied Piper (Folklore with a
