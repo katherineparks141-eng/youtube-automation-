@@ -1,5 +1,26 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-03 (scheduled run) — Story 10's publish run got bumped out of the queue, needs a fresh dispatch
+- Not Sleepy Meadow's production day (Thursday is Forgotten & Found's), so this is a status
+  note only, logged from the F&F run.
+- Story 10's publish run (`46713617675`, "The Bunny Who Wished He Could Glow", queued behind
+  F&F's Woolpit run since 12/1) was silently cancelled today as a side effect of dispatching
+  F&F 09's publish run: the shared `concurrency: publish` group (no `cancel-in-progress`) only
+  keeps the currently-active run (Woolpit, still `waiting` on Katie's GitHub review, ~3 days
+  now) plus the single most-recently-queued run — not three deep. A redispatch attempt
+  (`47174069326`) to restore it then got cancelled in turn when F&F 09 was redispatched last.
+- Nothing about story 10's staged content changed — the video is still committed at
+  `staged/post-sleepy-meadow-stories-10/video.mp4` in the private media repo and the payload
+  is still `posts/10-sleepy-meadow-payload.json`. It just needs a fresh dispatch once Woolpit
+  and F&F 09 both clear the queue:
+  `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f
+  post=channels/sleepy-meadow-stories/posts/10-sleepy-meadow-payload.json -f
+  tag=post-sleepy-meadow-stories-10`
+- Logged on today's dashboard to-do (`r20261203-youtube-production-01`) and in Forgotten &
+  Found's log for the same date. **No new Sleepy Meadow story produced this run** — today
+  isn't its production day and story 10 is already fully produced, just waiting to be
+  re-queued.
+
 ## 2026-12-01 (scheduled run, continued) — "The Bunny Who Wished He Could Glow" PRODUCED, staged, dispatched for approval
 - STEP 2: today is Tuesday — Sleepy Meadow's turn. Checked `scripts/`/`posts/`: stories 1-9
   covered fear of the dark, racing bedtime thoughts, FOMO, nightmares, future-worry, a

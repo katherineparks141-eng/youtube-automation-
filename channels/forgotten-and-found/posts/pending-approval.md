@@ -1,5 +1,67 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-03 (scheduled run) — "Dunwich: The Medieval City England Lost to the Sea" PRODUCED, staged, dispatched for approval
+- STEP 1: F&F's "The Green Children of Woolpit" publish run (46478661986, dispatched 11/30) is
+  still `waiting` on Katie's GitHub review, now ~3 days. No open "Publish blocked" issues.
+  Analytics refreshed from data/youtube-analytics.json (2026-12-03T13:03:39Z pull): 4,268 views
+  (+4 since 11/30), subscribers flat at 1, videoCount 16 unchanged.
+- STEP 2: today is Thursday — F&F's turn. Checked `scripts/`/`posts/` 01-08: Lost Places (05
+  Port Royal) was under-weighted vs. the 35/25/25/15 pillar target, so picked a new Lost
+  Places topic: Dunwich, the medieval Suffolk port that the North Sea swallowed between the
+  13th and early 20th centuries. Verified via WebSearch against Wikipedia, Historic England
+  and Suffolk Heritage Explorer monument records, Public Domain Review, History.co.uk,
+  Smithsonian Magazine, British History Online, the Fordham Sourcebook (King John's charter),
+  and the University of Southampton's 2008-2013 sonar/diver survey (Professor David Sear). No
+  copyrighted characters — documented medieval history. Script:
+  `scripts/09-dunwich-lost-city.md`.
+- Narration via Piper (`en_US-lessac-medium`; installed `piper-tts` under `python3.13` since
+  default `python3` is 3.11, same split as every prior run; voice model copied from the media
+  repo's `voices/`). Ran the module directly via `python3.13 -m piper`. Runtime: 5:24 (324.6s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, generated strictly
+  sequentially (one call, poll to completion, verify content, next call). Canva's
+  image-generation credits hit `quota_cooldown` before essentially every single call this
+  run — longer and more persistent than most prior runs, closer to the 11/30 and 12/1
+  pattern — but recovered each time after roughly 2-3 minutes; all 7 images produced via
+  Canva, no Runway fallback needed. Verified each image's actual content against its intended
+  beat before building the carrier design. Reused the existing disposable 1920x1080 "Blank
+  Documentary Carrier" design (`DAHcCUwCMOk`, 7 pre-existing pages from the Dyatlov Pass run),
+  used `add_page` to append 7 fresh pages, confirmed each new page's real locator id with a
+  no-op `update_title` touch before inserting that page's image (no wrong-page mistakes this
+  run), verified all 7 by content via `read-design` thumbnails, then committed the
+  transaction. Page-preview thumbnails (600x337) captured directly from those `read-design`
+  calls, per the standing workaround (`export-design`'s `export-download.canva.com` URL
+  remains blocked by egress policy).
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 19MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 160s, and 300s — clean upscale, no artifacts, visuals
+  matched their intended beats.
+- Payload (`posts/09-dunwich-lost-city-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "no"` (hard rule 2), AI-disclosure line present, 5 hashtags
+  (`#ForgottenAndFound` within the first 100 characters), full source list, combination not
+  identical to any of posts 01-08's sets. Validated clean via `python3 -m automation.publish
+  check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-09/video.mp4` in the private
+  media repo (commit `102950e`). Payload + script committed to `youtube-automation-` main
+  (commit `40b26e4`).
+- **Dispatched, with a queue collision along the way**: first dispatch
+  (`gh workflow run publish.yml ... -f post=.../09-dunwich-lost-city-payload.json -f
+  tag=post-forgotten-and-found-09`) produced run `47173939370`, correctly queued behind the
+  still-waiting Woolpit run (46478661986). Separately, that same first dispatch had an
+  unintended side effect: it silently cancelled Sleepy Meadow 10's run (`46713617675`,
+  queued since 12/1) — the shared `concurrency: publish` group (no `cancel-in-progress`) only
+  keeps the currently-active run plus the single most-recently-queued run, not three deep.
+  Redispatching Sleepy Meadow 10 to restore it then cancelled this F&F run in turn by the
+  same mechanism. Redispatching F&F 09 a second time (run `47174176991`) is the one that's
+  now correctly queued behind Woolpit; **Sleepy Meadow 10's publish run is cancelled and
+  needs a fresh `gh workflow run publish.yml` dispatch once Woolpit and F&F 09 both clear the
+  queue** — logged on today's dashboard to-do and in Sleepy Meadow's own log below. Nothing
+  about either video's staged content changed; this was a queueing side effect, not a
+  content or approval issue. `prepare` job for F&F 09's run hasn't started yet (queued behind
+  Woolpit, 0 jobs so far) — local validation already came back clean.
+  **AWAITING KATIE'S APPROVAL on GitHub** — nothing will go live until she reviews and
+  approves Woolpit, then this one.
+- Dashboard to-do `r20261203-youtube-production-01` created on
+  https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
+
 ## 2026-12-01 (scheduled run) — STEP 1 check: "The Green Children of Woolpit" still awaiting approval
 - `gh run list --workflow publish.yml --limit 10`: run `46478661986` (Green Children of
   Woolpit, post-forgotten-and-found-08, dispatched 11/30) is still `waiting` on Katie's
