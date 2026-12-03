@@ -1,0 +1,33 @@
+{
+  "type": "now",
+  "date": "2026-12-03T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": { "id": "cmvy6plen09q6nk0750rg2fha" },
+      "value": [
+        {
+          "content": "A medieval English city once rivaled London in wealth — then the sea swallowed it, storm by storm, church by church. #ForgottenAndFound Divers finally mapped what's left of it underwater between 2008 and 2013, and the same erosion is still active on that coastline today.\n\nThis video uses AI narration and AI-generated illustrations.\n\nSources: Wikipedia — \"Dunwich\"; Historic England monument records for All Saints' Church and St James', Dunwich; Suffolk Heritage Explorer monument record for Dunwich Town (medieval) and the Franciscan/Dominican friary sites; Public Domain Review — \"The City That Fell Off a Cliff\"; History.co.uk — \"Britain's Atlantis: Dunwich, the Sunken City of Suffolk\"; Smithsonian Magazine — \"Ancient Cities Lost to the Seas\"; British History Online — Franciscan and Dominican friars, Dunwich; Fordham Sourcebook — King John's charter to Dunwich (c. 1199-1200); University of Southampton — \"Secrets Streets of Britain's Atlantis Are Revealed\" (2013, reporting Professor David Sear's sonar/diver survey).\n\n#ForgottenAndFound #Dunwich #LostCities #BritishHistory #MedievalHistory",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "Dunwich: The Medieval City England Lost to the Sea",
+        "type": "public",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          { "value": "dunwich lost city", "label": "dunwich lost city" },
+          { "value": "britains atlantis", "label": "britains atlantis" },
+          { "value": "medieval city swallowed by the sea", "label": "medieval city swallowed by the sea" },
+          { "value": "lost cities documentary", "label": "lost cities documentary" },
+          { "value": "english coastal erosion history", "label": "english coastal erosion history" },
+          { "value": "suffolk sunken city", "label": "suffolk sunken city" },
+          { "value": "dunwich england history", "label": "dunwich england history" },
+          { "value": "forgotten and found lost places", "label": "forgotten and found lost places" }
+        ]
+      }
+    }
+  ]
+}
