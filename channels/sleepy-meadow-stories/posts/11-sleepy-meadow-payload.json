@@ -1,0 +1,30 @@
+{
+  "type": "now",
+  "date": "2026-12-04T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": { "id": "cmvy6plen09q6nk0750rg2fha" },
+      "value": [
+        {
+          "content": "Pip plants a strawberry seed and wants it to grow right away. #SleepyMeadowStories Mama Rabbit teaches him that good things — and the waiting itself — take their own time.\n\nThis video uses AI narration and AI-generated illustrations.\n\n#BedtimeStory #PipTheBunny #Patience #SlowDown",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Bunny Who Couldn't Wait | A Sleepy Meadow Bedtime Story",
+        "type": "public",
+        "selfDeclaredMadeForKids": "yes",
+        "tags": [
+          { "value": "toddler bedtime story about patience", "label": "toddler bedtime story about patience" },
+          { "value": "bunny bedtime story about waiting", "label": "bunny bedtime story about waiting" },
+          { "value": "kids story good things take time", "label": "kids story good things take time" },
+          { "value": "calming bedtime story for toddlers preschoolers", "label": "calming bedtime story for toddlers preschoolers" },
+          { "value": "sleepy meadow stories pip the bunny strawberry seed", "label": "sleepy meadow stories pip the bunny strawberry seed" }
+        ]
+      }
+    }
+  ]
+}
