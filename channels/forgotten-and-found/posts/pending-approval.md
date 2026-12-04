@@ -1,5 +1,18 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-04 (scheduled run, status only) — STEP 1 check: Woolpit and Dunwich still queued; no F&F production today
+- Not Forgotten & Found's production day (Friday is Sleepy Meadow's), so this is a status note
+  only. Woolpit (`46478661986`, dispatched 11/30) is still `waiting` on Katie's GitHub review,
+  now ~4 days. Dunwich (`47174176991`, dispatched 12/3) is still `pending`, correctly queued
+  behind it. No open "Publish blocked" issues. Analytics unchanged since the 12/3 pull (no
+  fresher `data/youtube-analytics.json` yet today).
+- Sleepy Meadow story 11 ("The Bunny Who Couldn't Wait") was produced and staged this run, but
+  its `publish.yml` dispatch was deliberately held — with both concurrency-group slots still
+  occupied by Woolpit and Dunwich, dispatching it now would very likely repeat the 12/3 queue
+  collision and cancel Dunwich's run again. Full detail logged in Sleepy Meadow's own log for
+  today. **Katie approving Woolpit is what unblocks the whole queue** (Dunwich, Sleepy Meadow
+  10's redispatch, and now Sleepy Meadow 11's first dispatch all wait on it).
+
 ## 2026-12-03 (scheduled run) — "Dunwich: The Medieval City England Lost to the Sea" PRODUCED, staged, dispatched for approval
 - STEP 1: F&F's "The Green Children of Woolpit" publish run (46478661986, dispatched 11/30) is
   still `waiting` on Katie's GitHub review, now ~3 days. No open "Publish blocked" issues.

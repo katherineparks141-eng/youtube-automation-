@@ -1,5 +1,76 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-04 (scheduled run) — "The Bunny Who Couldn't Wait" PRODUCED, staged — dispatch held to avoid repeating the 12/3 queue collision
+- STEP 1: re-checked publish status. F&F's "The Green Children of Woolpit" run (`46478661986`,
+  dispatched 11/30) is still `waiting` on Katie's GitHub review, now ~4 days. F&F's "Dunwich"
+  run (`47174176991`, dispatched 12/3) is still `pending`, queued behind it. Sleepy Meadow
+  story 10's run (`46713617675`) is still cancelled from the 12/3 queue collision and still
+  needs a fresh dispatch once the queue clears. No open "Publish blocked" issues
+  (`gh api .../issues?state=open` -> 0). Nothing published since the 12/3 note.
+- STEP 1.5: analytics unchanged since the 12/3 pull (`data/youtube-analytics.json`
+  `lastRefreshed` still `2026-12-03T13:03:39Z` — `analytics.yml` hasn't produced a fresher
+  pull yet today). 4,268 views, 1 subscriber, videoCount 16. Dashboard `youtube-analytics` doc
+  and the `youtube` project card updated with today's check regardless (no numbers changed).
+- STEP 2: today is Friday — Sleepy Meadow's turn. Checked `scripts/`/`posts/` 01-10: fear of
+  the dark, racing bedtime thoughts, FOMO, nightmares, future-worry, a thunderstorm, fear of
+  trying a new skill, guilt/apology, embarrassment asking for help, and envy/comparison — no
+  story yet on impatience/waiting. New theme: Pip plants a wild strawberry seed and wants it
+  to be a berry by morning; Mama Rabbit teaches him (via a pressed-flower memory of her own
+  first-ever meadow flower) that good things, and the waiting itself, take their own time —
+  not a reframe about size, shining, apology words, or asking-for-help phrasing. New script:
+  `scripts/11-the-bunny-who-couldnt-wait.md`. Used only the post-redesign Pip reference
+  (`MAHaibwGBwg`) for every image featuring Pip; Mama Rabbit per `character-reference.json`.
+  No new recurring characters (a background ant is a plain, non-recurring, non-IP prop).
+- Narration via Piper (`en_US-amy-medium`; installed `piper-tts` under `python3.13` since
+  default `python3` is 3.11, same split as every prior run; voice model copied from the media
+  repo's `voices/`). Ran the module directly via `python3.13 -m piper`. Runtime: 3:29 (209.4s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, all using
+  `MAHaibwGBwg` as `imageReferences` for character consistency, generated strictly
+  sequentially (one call, poll to completion, verify content, next call). Canva's
+  image-generation credits hit `quota_cooldown` before nearly every single call this run —
+  persistent, multi-minute cooldowns throughout (closer to the longer 11/30-12/3 pattern than
+  a quick recovery) — but all 7 images were eventually produced via Canva, no Runway fallback
+  needed. Verified each image's actual content against its intended beat (inline thumbnails on
+  every `edit-design` response, full 1920x1080 resolution this run rather than the smaller
+  600x338 previously seen from some calls) before trusting it. Full-resolution export
+  workaround unchanged from prior runs: built a new disposable 1920x1080 Canva design
+  (`DAHcyssSFPA`, resized from a blank presentation slide via `resize-design`), used
+  `add_page` to append 6 more pages, `update_fill` to place each image full-bleed, and saved
+  each page's locally-captured image bytes (not `export-design`'s `export-download.canva.com`
+  URL, still blocked by egress policy) directly as the ffmpeg source frames. Thumbnail kept
+  calm/non-exaggerated per the channel rule (Pip cradling the seed and sprout, soft wondering
+  expression, no dramatic pose).
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 14.8MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 100s, and 195s — clean upscale from the 600x337 source
+  stills, no artifacts, visuals matched their intended beats.
+- Payload (`posts/11-sleepy-meadow-payload.json`): `type: "public"`, `selfDeclaredMadeForKids:
+  "yes"` (hard rule 2), AI-disclosure line present, 5 hashtags (`#SleepyMeadowStories` within
+  the first 100 characters), combination not identical to any of posts 01-10's sets. Validated
+  clean via `python3.13 -m automation.publish check` (no RULE VIOLATIONS) once the real video
+  existed.
+- **Staged**: video committed as `staged/post-sleepy-meadow-stories-11/video.mp4` in the
+  private media repo (commit `1c611ee`). Script + draft payload committed to
+  `youtube-automation-` main earlier this run (commit `1c0c41e`, pushed mid-production after a
+  git-hygiene hook prompt — narration/visuals weren't finished yet at that point, so that
+  commit's payload is identical to what's staged now; nothing further to amend).
+- **Dispatch deliberately held, not attempted**: re-checked the queue immediately before this
+  step — Woolpit (`46478661986`) is still `waiting` and Dunwich (`47174176991`) is still
+  `pending` right behind it, i.e. both concurrency-group slots the 12/3 collision described are
+  still occupied. Dispatching story 11's `publish.yml` run now would very likely repeat that
+  exact collision and silently cancel F&F 09's already-queued run again. Per the standing
+  "don't route around a known failure mode" principle (see `CLAUDE.md`'s `device_commit_files`
+  and auto-mode-classifier precedents), this run stops short of dispatching rather than re-
+  trigger a bug that's already logged and already needs a human unblock. **Story 11 is fully
+  produced, staged, and validated — ready to dispatch the moment the queue has room**:
+  `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f
+  post=channels/sleepy-meadow-stories/posts/11-sleepy-meadow-payload.json -f
+  tag=post-sleepy-meadow-stories-11`
+- No new dashboard to-do created for story 11 (there is no run URL yet to send Katie to —
+  creating one now would point at nothing). The existing blocker is unchanged: **Katie's
+  approval of the Woolpit run is what unblocks the entire queue** (F&F 09, Sleepy Meadow 10's
+  redispatch, and now Sleepy Meadow 11's first dispatch all wait on it). Logged in Forgotten &
+  Found's log for the same date too.
+
 ## 2026-12-03 (scheduled run) — Story 10's publish run got bumped out of the queue, needs a fresh dispatch
 - Not Sleepy Meadow's production day (Thursday is Forgotten & Found's), so this is a status
   note only, logged from the F&F run.
