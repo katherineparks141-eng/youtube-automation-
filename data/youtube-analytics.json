@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-04T19:33:25+00:00",
+  "lastRefreshed": "2026-12-05T19:01:43+00:00",
   "channel": {
     "subscribers": 1,
-    "totalViews": 4268,
-    "videoCount": 16
+    "totalViews": 4269,
+    "videoCount": 19
   },
   "perVideo": [
     {
@@ -43,6 +43,24 @@
       "comments": 0
     },
     {
+      "title": "The Green Children of Woolpit: A Medieval Mystery No One Ever Solved",
+      "channel": "forgotten-and-found",
+      "videoId": "h5ygOCdD9a4",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "Dunwich: The Medieval City England Lost to the Sea",
+      "channel": "forgotten-and-found",
+      "videoId": "AxN1m2zYVHs",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "title": "The Bunny Who Was Afraid to Dream | A Sleepy Meadow Bedtime Story",
       "channel": "sleepy-meadow-stories",
       "videoId": "vR4m2v_0Amk",
@@ -65,7 +83,7 @@
       "channel": "sleepy-meadow-stories",
       "videoId": "ivhp2np7PHk",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -91,6 +109,15 @@
       "title": "The Bunny Who Was Afraid to Ask for Help | A Sleepy Meadow Bedtime Story",
       "channel": "sleepy-meadow-stories",
       "videoId": "bJHs4vA48p8",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "The Bunny Who Wished He Could Glow | A Sleepy Meadow Bedtime Story",
+      "channel": "sleepy-meadow-stories",
+      "videoId": "KAw1WqnIygQ",
       "privacy": "public",
       "views": 0,
       "likes": 0,
