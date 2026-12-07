@@ -1,0 +1,59 @@
+{
+  "type": "now",
+  "date": "2026-12-07T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvy6plen09q6nk0750rg2fha"
+      },
+      "value": [
+        {
+          "content": "In 1919, a 25-foot wave of molasses killed 21 people in Boston at 35 miles an hour. #ForgottenAndFound This is the real story of the leaking tank nobody shut down, the record-setting lawsuit that followed, and how one disaster changed engineering licensing law in America.\n\nThis video uses AI narration and AI-generated illustrations.\n\nSources: Smithsonian Magazine \u2014 \"The Great Molasses Flood of 1919\"; Stephen Puleo, Dark Tide: The Great Boston Molasses Flood of 1919 (2003); History.com \u2014 \"The Great Molasses Flood of 1919\"; National Geographic \u2014 coverage of the Boston molasses disaster; Boston.com / Boston Globe retrospectives on the flood's centennial (2019); Massachusetts Historical Society \u2014 background on the Purity Distilling Company tank and the Ogden auditor's report; American Society of Civil Engineers \u2014 retrospective pieces citing the case in the history of U.S. engineering licensure standards.\n\n#ForgottenAndFound #MolassesFlood #BostonHistory #StrangeButTrue #1919",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Great Molasses Flood: The Day Boston Drowned in Sugar",
+        "type": "public",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "value": "great molasses flood",
+            "label": "great molasses flood"
+          },
+          {
+            "value": "boston molasses disaster 1919",
+            "label": "boston molasses disaster 1919"
+          },
+          {
+            "value": "molasses flood boston",
+            "label": "molasses flood boston"
+          },
+          {
+            "value": "purity distilling company",
+            "label": "purity distilling company"
+          },
+          {
+            "value": "strange true history stories",
+            "label": "strange true history stories"
+          },
+          {
+            "value": "weird history disasters",
+            "label": "weird history disasters"
+          },
+          {
+            "value": "boston north end history",
+            "label": "boston north end history"
+          },
+          {
+            "value": "forgotten and found strange but true",
+            "label": "forgotten and found strange but true"
+          }
+        ]
+      }
+    }
+  ]
+}
