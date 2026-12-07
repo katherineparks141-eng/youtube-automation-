@@ -1,5 +1,14 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-07 (scheduled run, status only) — STEP 1 check: story 10 confirmed PUBLISHED; story 11 still awaiting Katie's GitHub review
+- Story 10 ("The Bunny Who Wished He Could Glow") published: run `47437580930` completed
+  success, live at https://youtu.be/KAw1WqnIygQ (published 2026-12-04T22:34:14Z).
+- Story 11 ("The Bunny Who Couldn't Wait", run `47439623688`, dispatched 2026-12-04T22:36Z)
+  is still `waiting` on Katie's GitHub review, ~3 days now — nothing new needed from this
+  run, just flagging it's still open.
+- Not Sleepy Meadow's production day (Monday is Forgotten & Found's), so no new story
+  produced this run — logged from today's F&F run. No open "Publish blocked" issues.
+
 ## 2026-12-04 (scheduled run) — "The Bunny Who Couldn't Wait" PRODUCED, staged — dispatch held to avoid repeating the 12/3 queue collision
 - STEP 1: re-checked publish status. F&F's "The Green Children of Woolpit" run (`46478661986`,
   dispatched 11/30) is still `waiting` on Katie's GitHub review, now ~4 days. F&F's "Dunwich"

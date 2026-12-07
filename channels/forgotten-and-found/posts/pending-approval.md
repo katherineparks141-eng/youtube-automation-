@@ -1,6 +1,17 @@
 # Forgotten & Found — pending approval log
 
-## 2026-12-04 (scheduled run, status only) — STEP 1 check: Woolpit and Dunwich still queued; no F&F production today
+## 2026-12-07 (scheduled run) — STEP 1 check: Woolpit (08) and Dunwich (09) both confirmed PUBLISHED; today is F&F's production day
+- Woolpit (`46478661986`) and Dunwich (`47174176991`) both show `completed success` in
+  `gh run list` and both have `.result.json` files: Woolpit live at
+  https://youtu.be/h5ygOCdD9a4 (published 2026-12-04T22:16:56Z), Dunwich live at
+  https://youtu.be/AxN1m2zYVHs (published 2026-12-04T22:19:06Z). The queue that blocked both
+  for days is now clear.
+- Sleepy Meadow story 10 also published in the same window (run `47437580930`,
+  https://youtu.be/KAw1WqnIygQ) — logged in Sleepy Meadow's own file.
+- One run still waiting: Sleepy Meadow story 11 ("The Bunny Who Couldn't Wait", run
+  `47439623688`, dispatched 2026-12-04T22:36Z) is still `waiting` on Katie's GitHub review,
+  ~3 days now. No open "Publish blocked" issues (`gh api .../issues?state=open` -> 0).
+- Today is Monday — F&F's turn. Producing a new video this run; see below once staged.
 - Not Forgotten & Found's production day (Friday is Sleepy Meadow's), so this is a status note
   only. Woolpit (`46478661986`, dispatched 11/30) is still `waiting` on Katie's GitHub review,
   now ~4 days. Dunwich (`47174176991`, dispatched 12/3) is still `pending`, correctly queued
