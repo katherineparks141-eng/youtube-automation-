@@ -1,5 +1,59 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-07 (scheduled run, continued) — "The Great Molasses Flood: The Day Boston Drowned in Sugar" PRODUCED, staged, dispatched for approval
+- Logline: In 1919 a leaking, never-pressure-tested storage tank in Boston's North End burst,
+  sending a 25-foot wave of molasses through the street at an estimated 35 mph and killing 21
+  people — then the record-setting lawsuit that followed helped push US engineering toward
+  requiring a licensed signature on structural plans.
+- Pillar: Strange But True (SB) — the most underweighted pillar out of the 35/25/25/15 target
+  (UU 3, FH 3, LP 2, SB 1 of 9 before this one); picked a new SB topic rather than repeating
+  the Dancing Plague (03). Verified via WebSearch against Smithsonian Magazine, History.com,
+  National Geographic, Boston.com/Boston Globe centennial retrospectives, Stephen Puleo's
+  *Dark Tide* (2003), Massachusetts Historical Society background on the Ogden auditor's
+  report, and ASCE retrospectives on the case's role in engineering licensure. No copyrighted
+  characters — documented history. Script: `scripts/10-great-molasses-flood.md`.
+- Narration via Piper (`en_US-lessac-medium`; installed `piper-tts` under system `python3`,
+  which is 3.13 this session; voice model copied from the media repo's `voices/`). Runtime:
+  5:16 (315.7s) — shorter than the 8-9 min script target, consistent with the normal Piper
+  pace seen on every prior F&F video.
+- Visuals: 6 scene illustrations + 1 thumbnail. Canva `generate-image` hit `quota_cooldown` on
+  the very first retry and stayed down through several more attempts, so after the first image
+  (cold open) produced via Canva, the remaining 6 were produced via Runway's free-tier
+  secondary source (`seedream-5-pro`, 2K) per CLAUDE.md, all 6 dispatched in parallel since
+  F&F has no recurring-character consistency requirement to protect (unlike Sleepy Meadow).
+  Runway credits: 153 -> 108 for the 6 images (~530 leftover credits mentioned in CLAUDE.md
+  have been spent down well below that by now; still comfortably enough for more videos).
+  Full-resolution workaround for the one Canva image only: inserted its media id into the
+  reusable 1920x1080 "Blank Documentary Carrier" design (`DAHcCUwCMOk`, 14 pre-existing pages),
+  added one new page via `insert_fill`, captured the page's 600x337 thumbnail directly from
+  the edit response (`export-download.canva.com` still blocked by egress policy, confirmed
+  again this run attempting a raw upload to `www.canva.com` for the Runway images — that path
+  doesn't work either, so the 6 Runway images were used directly at their native 1920x1080,
+  no Canva round-trip needed). Verified each image's content against its intended beat.
+  Thumbnail: a dramatic but non-gory hero shot of the molasses wave bearing down on an old
+  Boston street — F&F thumbnails aren't held to Sleepy Meadow's calm-only rule.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 33MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 200s, and 300s — clean upscale from the one 600x337
+  source, full native resolution on the other six, no artifacts, visuals matched their
+  intended beats.
+- Payload (`posts/10-great-molasses-flood-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "no"` (hard rule 2), AI-disclosure line present, 5 hashtags
+  (`#ForgottenAndFound` within the first 100 characters), full source list, combination not
+  identical to any of posts 01-09's sets. Validated clean via `python3 -m automation.publish
+  check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-10/video.mp4` in the private
+  media repo (commit `4c0e64d`). Payload + script committed to `youtube-automation-` main
+  (commit `82fe690`).
+- **Dispatched cleanly, no queue collision**: re-checked the queue immediately before
+  dispatch — only Sleepy Meadow 11 (`47439623688`, dispatched 12/4, still `waiting` on
+  Katie's GitHub review, ~67h now) was occupying the concurrency group, with nothing queued
+  behind it. Dispatching this run (`gh workflow run publish.yml ... -f
+  post=channels/forgotten-and-found/posts/10-great-molasses-flood-payload.json -f
+  tag=post-forgotten-and-found-10`) produced run `47883918744`, which came back `pending` /
+  correctly queued behind Sleepy Meadow 11 with no cancellation — confirmed via `gh run list`
+  right after dispatch. **Katie approving Sleepy Meadow 11 is what unblocks this run.**
+- New dashboard to-do: `r20261207-youtube-production-01` (see below).
+
 ## 2026-12-07 (scheduled run) — STEP 1 check: Woolpit (08) and Dunwich (09) both confirmed PUBLISHED; today is F&F's production day
 - Woolpit (`46478661986`) and Dunwich (`47174176991`) both show `completed success` in
   `gh run list` and both have `.result.json` files: Woolpit live at
