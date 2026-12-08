@@ -1,5 +1,59 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-08 (scheduled run, continued) — "The Bunny Who Missed Mama" PRODUCED, staged, dispatched for approval
+- STEP 2: today is Tuesday — Sleepy Meadow's turn. Checked `scripts/`/`posts/` 01-11: fear of
+  the dark, racing bedtime thoughts, FOMO, nightmares, future-worry, a thunderstorm, fear of
+  trying a new skill, guilt/apology, embarrassment asking for help, envy/comparison, and
+  impatience — no story yet on separation anxiety. New theme: Pip's first overnight sleepover
+  at Oona's tree; he misses Mama Rabbit more than expected, then finds a pressed four-leaf
+  clover charm she tucked into his scarf that carries her bedtime hum, and learns love keeps
+  reaching him even when she's not there. Not a reframe about size, shining, waiting, apology
+  words, or asking-for-help phrasing (those belong to other stories); comfort object is a
+  clover charm, not a pouch or cloud (already used in 5/9/10). New script:
+  `scripts/12-the-bunny-who-missed-mama.md`. Used only the post-redesign Pip reference
+  (`MAHaibwGBwg`) for every image featuring Pip; Oona reappears from stories 01-02. One scene
+  draft (homesick-in-the-dark) initially rendered a round window in the background — caught
+  on inspection and regenerated without it per the Peter Rabbit doNot list before use.
+- Narration via Piper (`en_US-amy-medium`; installed `piper-tts` under system `python3`, which
+  is 3.13 this session; voice model copied from the media repo's `voices/`). Runtime: 3:26
+  (206.5s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, all using
+  `MAHaibwGBwg` as `imageReferences` for character consistency, generated sequentially (one
+  call, poll to completion, verify content, next call); all 8 jobs (incl. the one scene
+  redo) succeeded without hitting `quota_cooldown` this run. Full-resolution export: built a
+  disposable 1920x1080 Canva design (`DAHdKblmuoA`, resized from a blank presentation),
+  inserted each image full-bleed on its own page via `insert_fill`. The inline page-preview
+  thumbnails returned by `insert_fill`/`add_page` calls showed a one-step caching lag (each
+  call's thumbnail displayed the *previous* page's content, not its own) — caught by
+  comparing thumbnail content against intended beats rather than trusting call order, and
+  worked around with a trivial same-page `update_fill` re-apply immediately followed by
+  inspecting that call's own returned thumbnail, which did show the correct page each time;
+  used those corrected 600x337 frames for assembly instead of the raw 199x112
+  `generate-image` previews. `export-design`'s `export-download.canva.com` URL remains
+  blocked by egress policy (not attempted this run, per the standing workaround). Thumbnail
+  kept calm/non-exaggerated per the channel rule (Pip sitting calmly holding the clover
+  charm, soft wistful-but-content expression, no dramatic pose).
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 14.8MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 100s, and 200s — clean upscale, no artifacts, visuals
+  matched their intended beats.
+- Payload (`posts/12-sleepy-meadow-payload.json`): `type: "public"`, `selfDeclaredMadeForKids:
+  "yes"` (hard rule 2), AI-disclosure line present, 5 hashtags (`#SleepyMeadowStories` within
+  the first 100 characters), combination not identical to any of posts 01-11's sets.
+  Validated clean via `python3 -m automation.publish check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-sleepy-meadow-stories-12/video.mp4` in the
+  private media repo (commit `29e7787`). Payload + script committed to `youtube-automation-`
+  main (commit `eab84a1`).
+- **Dispatched cleanly, no queue collision**: re-checked the queue immediately before dispatch
+  — `gh run list` showed nothing waiting (last run, F&F 10, completed success 2026-12-07).
+  `gh workflow run publish.yml ... -f post=channels/sleepy-meadow-stories/posts/12-sleepy-meadow-payload.json
+  -f tag=post-sleepy-meadow-stories-12` → run
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/48123864697.
+  `prepare` job passed (validation clean); `publish` job is `waiting` on Katie's GitHub
+  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing
+  will go live until she reviews and approves it.
+- Dashboard to-do `r20261208-youtube-production-01` created on
+  https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
+
 ## 2026-12-08 (scheduled run) — STEP 1 check: story 11 ("The Bunny Who Couldn't Wait") confirmed PUBLISHED; producing story 12 today
 - `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/47439623688`: run
   completed success. `channels/sleepy-meadow-stories/posts/11-sleepy-meadow-payload.result.json`
