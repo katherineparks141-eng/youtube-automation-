@@ -1,5 +1,14 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-08 (scheduled run) — STEP 1 check: story 11 ("The Bunny Who Couldn't Wait") confirmed PUBLISHED; producing story 12 today
+- `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/47439623688`: run
+  completed success. `channels/sleepy-meadow-stories/posts/11-sleepy-meadow-payload.result.json`
+  confirms it went live, public: videoId `-YJMmpRIUmY`, https://youtu.be/-YJMmpRIUmY, published
+  2026-12-08T12:23:12Z. F&F's "Great Molasses Flood" (10) also confirmed published in the same
+  window (run `47883918744`) — logged on that channel's own file. No open "Publish blocked"
+  issues (`gh api .../issues?state=open` → 0). Today is Tuesday — Sleepy Meadow's turn;
+  producing the next story below.
+
 ## 2026-12-07 (scheduled run, status only) — STEP 1 check: story 10 confirmed PUBLISHED; story 11 still awaiting Katie's GitHub review
 - Story 10 ("The Bunny Who Wished He Could Glow") published: run `47437580930` completed
   success, live at https://youtu.be/KAw1WqnIygQ (published 2026-12-04T22:34:14Z).

@@ -1,5 +1,14 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-08 (scheduled run) — STEP 1 check: "The Great Molasses Flood" confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/47883918744`: run
+  completed success. `channels/forgotten-and-found/posts/10-great-molasses-flood-payload.result.json`
+  confirms it went live, public: videoId `Ebsz35V6O9M`, https://youtu.be/Ebsz35V6O9M, published
+  2026-12-08T12:27:34Z. Sleepy Meadow story 11 also confirmed published in the same window (run
+  `47439623688`) — logged on that channel's own file. No open "Publish blocked" issues
+  (`gh api .../issues?state=open` → 0). Today is Tuesday — Sleepy Meadow's turn; no new F&F
+  production this run.
+
 ## 2026-12-07 (scheduled run, continued) — "The Great Molasses Flood: The Day Boston Drowned in Sugar" PRODUCED, staged, dispatched for approval
 - Logline: In 1919 a leaking, never-pressure-tested storage tank in Boston's North End burst,
   sending a 25-foot wave of molasses through the street at an estimated 35 mph and killing 21
