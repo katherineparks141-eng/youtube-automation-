@@ -889,3 +889,11 @@ GitHub approval request, no dashboard to-do — there is nothing to approve this
 
 No new Sleepy Meadow video produced or staged this run. Today's script (04) is still unused/available
 once a compliant character design exists.
+
+## 2026-12-10 (scheduled run) — STEP 1 check: story 12 ("The Bunny Who Missed Mama") confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10` / result file check: run `48123864697`
+  completed success. `channels/sleepy-meadow-stories/posts/12-sleepy-meadow-payload.result.json`
+  confirms it went live, public: videoId `KumlLskyERc`, https://youtu.be/KumlLskyERc, published
+  2026-12-09T13:52:00Z. No open "Publish blocked" issues (`gh api .../issues?state=open` -> 0).
+  Nothing else waiting in the publish queue. Today is Thursday — Forgotten & Found's turn;
+  producing the next history video below (logged on that channel's own file).
