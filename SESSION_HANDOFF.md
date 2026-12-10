@@ -1,3 +1,11 @@
+## 2026-12-10 17:30 · Catch-up from the publish logs (11/24 to 12/10)
+**Done:** No handoff was written since 11/24; this entry is rebuilt from both `posts/pending-approval.md` logs and the `*.result.json` files, not from a live session. Published since then: Forgotten & Found 07 Dyatlov Pass (11/27), 08 Green Children of Woolpit and 09 Dunwich (12/4), 10 Great Molasses Flood (12/8); Sleepy Meadow 09 Ask for Help (11/28), 10 Wished He Could Glow (12/4), 11 Couldn't Wait (12/8), 12 Missed Mama (12/9).
+**Decided by Katie:** each publish above went out on her GitHub `publish-approval` review; no new standing decisions recorded in the logs.
+**Next:** Forgotten & Found 11 "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years" was produced 12/10 (5:31, sources cited, `scripts/11-thonis-heracleion.md`), staged and dispatched; publish run 48609441454 is `waiting` on her approval (checked 12/10 17:52 UTC). Katie HQ to-do r20261210-youtube-production-01.
+**Waiting on:** Katie: approve run 48609441454; `lessac` voice license before monetizing; Pip review of Sleepy Meadow 01-03 (issue #14).
+**Watch out:** 12/3 showed two publish runs can collide in the queue (story 10 had to be re-dispatched); dispatch one at a time.
+**Branch/uncommitted:** claude/project-thread-jl8t57 (docs only) · runs to check: 48609441454
+
 ## 2026-11-24 18:15 · Stories 07+08 published
 **Done:** Katie approved Sleepy Meadow story 07 (run 44787449303) and story 08 (run 45458685207) in chat; both runs succeeded and both are public: https://youtu.be/5g8uHlEoNdU and https://youtu.be/mU3b2K33XSk (result files in `channels/sleepy-meadow-stories/posts/`). Checked each payload first (public, made-for-kids yes, AI disclosure). Dashboard card updated; to-do `r20261124-youtube-production-01` ticked. Confirmed F&F Mary Celeste public since 11/20.
 **Decided by Katie:** "approve story 07", then "Approve 08 now" (same day, her call over the stagger suggestion).
