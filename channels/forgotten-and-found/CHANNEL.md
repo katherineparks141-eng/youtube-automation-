@@ -13,3 +13,16 @@ Playbook doc.
   should split into its own branded channel
 - **Made for kids:** No
 - **Mandatory in every description:** AI-disclosure line + full source list
+
+## Shorts queue and test notes
+
+- **Script research (HQ-045):** before drafting any script, pull this month's 500K+ view
+  faceless history/folklore videos, get transcripts with the `watch` / `video-link-watch`
+  skill, then write a better ORIGINAL script (never copy a transcript). Cut each long
+  video into Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
+- **Hook test (HQ-043, Katie approved 2026-12-09):** no Short is queued in this repo yet
+  (all 10 posts so far are long-form). The NEXT Forgotten & Found Short that is not yet
+  made or published must use the hook **"can't believe people are still gatekeeping
+  this"** in its title and script. After it publishes, compare its views to the last 3
+  Shorts and note the result in `SESSION_HANDOFF.md`. Never publish, upload or schedule
+  without Katie's yes.

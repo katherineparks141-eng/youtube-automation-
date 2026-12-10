@@ -25,6 +25,7 @@ STEP 1.5 — Refresh the dashboard analytics from the repo (read-only, no approv
 STEP 2 — Decide which channel is due today and produce ONE new video end-to-end.
 - Forgotten & Found posts Monday and Thursday; Sleepy Meadow Stories posts Tuesday and Friday. Check today's weekday.
 - Check that channel's `scripts/` and `posts/` folders so you don't repeat a topic or title.
+- Research before drafting (HQ-045): pull this month's 500K+ view faceless videos in that niche, get transcripts with the `watch` / `video-link-watch` skill, then write a better ORIGINAL script (new hook, updated facts, better story). Never copy or clone a transcript. After the long video is made, plan Shorts/TikTok/Reels clips that point back to it. Do not use Higgsfield.
 - Follow CLAUDE.md's production pipeline exactly: script with sources (F&F) or original-character story (Sleepy Meadow) → Piper narration (free, always — never Higgsfield or Runway for speech, both are plan-gated on free tier) → visuals via Canva `generate-image` (primary) plus Runway's free-tier image models (nano-banana-pro, seedream-5-pro, etc. — secondary, spend down Katie's ~530 leftover credits; never Higgsfield for visuals, it's dropped) plus one dedicated thumbnail → ffmpeg assembly (`pipeline/assemble_video.sh`) → title/description (AI-disclosure line mandatory; F&F also needs full source citations)/hashtags/tags per the packaging rules.
 - Save the script into that channel's `scripts/` folder.
 

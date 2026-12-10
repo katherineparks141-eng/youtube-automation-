@@ -79,6 +79,14 @@ generation time still comfortably supports 2/week per channel before pushing fur
 1. **Research + script** — Claude writes a timestamped script with visual notes per
    beat. History videos (Forgotten & Found) cite every source at the bottom. Kids videos
    (Sleepy Meadow) keep a consistent original-character model described explicitly.
+   **Competitor research comes first (Katie, 2026-12-09, HQ-045), before drafting:**
+   pull this month's 500K+ view faceless videos in the channel's niche (history/folklore
+   for Forgotten & Found; kids' bedtime stories for Sleepy Meadow), get their transcripts
+   with the `watch` / `video-link-watch` skill, and note what hooks, structure and facts
+   work. Then write a better ORIGINAL script: new hook, updated facts, better story.
+   Never copy or clone a transcript, and every other rule here (sources, no IP) still
+   applies. After a long video is made, cut it into Shorts / TikTok / Reels clips that
+   point back to the long video. (Higgsfield is explicitly excluded from this step.)
 2. **Narration — free, offline, no API cost.** Piper TTS, installed via
    `pip install piper-tts`. Voice models already set up:
    - Forgotten & Found → `en_US-lessac-medium` (calm, measured male narrator)

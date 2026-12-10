@@ -20,3 +20,10 @@ Playbook doc.
   round window, lantern, basket) was too close to Peter Rabbit. Use only the new design in
   `character-reference.json`, and check every image against its `doNot` list. Stories 01-03
   use the old look; Katie is reviewing them.
+
+## Script research (HQ-045, Katie approved 2026-12-09)
+
+Before drafting a story, pull this month's 500K+ view faceless kids' bedtime-story videos,
+get transcripts with the `watch` / `video-link-watch` skill, then write a better ORIGINAL
+story (new hook, better arc; original characters only, never copy a transcript). Cut the
+long video into Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
