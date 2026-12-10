@@ -1,5 +1,60 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-10 (scheduled run) — "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years" PRODUCED, staged, dispatched for approval
+- STEP 1: re-checked publish status first. Both F&F 10 (Great Molasses Flood, Ebsz35V6O9M)
+  and Sleepy Meadow 12 ("Missed Mama", KumlLskyERc) confirmed published via result.json +
+  `gh run list`. No open "Publish blocked" issues. Nothing waiting in the queue.
+- STEP 2: today is Thursday — F&F's turn. Checked `scripts/`/`posts/` 01-10: Bell Witch,
+  Roanoke, Dancing Plague, Pied Piper, Port Royal, Mary Celeste, Dyatlov Pass, Green Children
+  of Woolpit, Dunwich, Great Molasses Flood. Pillar counts before this one: UU 3, FH 3, LP 2,
+  SB 2 (target weighting 35/25/25/15) — UU and LP both equally underweighted; picked Lost
+  Places (LP) and a fresh topic (no repeat of Port Royal or Dunwich). Competitor research via
+  WebSearch first per the 2026-12-09 rule: checked current faceless history/mystery channel
+  benchmarks (Serious History, Decoding the Unknown, Mystery History) for hook/structure
+  patterns, then researched Thonis-Heracleion itself against Franck Goddio/IEASM's official
+  findings, Smithsonian Magazine, JSTOR Daily, Ancient Origins, The Past (World Archaeology),
+  All That's Interesting, and Big Think. Wrote an original script — new hook (the statue/
+  warship cold open), own structure and pacing, not copied from any transcript. No
+  copyrighted characters — documented history. Script: `scripts/11-thonis-heracleion.md`.
+- Narration via Piper (`en_US-lessac-medium`; installed `piper-tts` under system `python3`,
+  3.13 this session; voice model copied from the media repo's `voices/`). Runtime: 5:31
+  (330.7s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, generated strictly
+  sequentially (one call, poll to completion, verify content against its intended beat, next
+  call). No `quota_cooldown` hit this run — all 7 produced via Canva, no Runway fallback
+  needed. Full-resolution export workaround unchanged from prior runs: reused the existing
+  disposable 1920x1080 "Blank Documentary Carrier" design (`DAHcCUwCMOk`, 15 pre-existing
+  pages), added 7 fresh pages via `add_page`, inserted each image full-bleed via
+  `insert_fill`, and verified each page's content against its intended beat from the edit
+  response's own thumbnail before moving to the next (`export-design`'s
+  `export-download.canva.com` URL confirmed still blocked by egress policy this run too) —
+  used the 600x337 page thumbnails captured directly from those `insert_fill` responses as
+  the ffmpeg source frames. Thumbnail: a dramatic hero shot of the colossal statue underwater
+  lit by a diver's light — F&F thumbnails aren't held to Sleepy Meadow's calm-only rule, and
+  it doesn't repeat the title's informational hook.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 19MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 150s, and 320s — clean upscale from the 600x337 source
+  stills, no artifacts, visuals matched their intended beats.
+- Payload (`posts/11-thonis-heracleion-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "no"` (hard rule 2), AI-disclosure line present, 5 hashtags
+  (`#ForgottenAndFound` within the first 100 characters), full source list, combination not
+  identical to any of posts 01-10's sets. Validated clean via `python3 -m automation.publish
+  check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-11/video.mp4` in the private
+  media repo (commit `589e734`). Script + payload committed to `youtube-automation-` main
+  (commit `8a7dbca`).
+- **Dispatched cleanly, no queue collision**: re-checked the queue immediately before dispatch
+  — `gh run list` showed nothing waiting (last run, Sleepy Meadow 12, completed success
+  2026-12-08). `gh workflow run publish.yml --ref main -f
+  post=channels/forgotten-and-found/posts/11-thonis-heracleion-payload.json -f
+  tag=post-forgotten-and-found-11` → run
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/48609441454.
+  `prepare` job passed (validation clean); `publish` job is `waiting` on Katie's GitHub
+  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing
+  will go live until she reviews and approves it.
+- Dashboard to-do `r20261210-youtube-production-01` created on
+  https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
+
 ## 2026-12-08 (scheduled run) — STEP 1 check: "The Great Molasses Flood" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/47883918744`: run
   completed success. `channels/forgotten-and-found/posts/10-great-molasses-flood-payload.result.json`
