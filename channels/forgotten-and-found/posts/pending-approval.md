@@ -1,5 +1,14 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-11 (scheduled run) — STEP 1 check: "Thonis-Heracleion" confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10`: run `48609441454` (dispatched
+  2026-12-10, completed 2026-12-11) succeeded. `11-thonis-heracleion-payload.result.json`
+  confirms it went live, public: videoId `ZXYVVmp5qMo`, https://youtu.be/ZXYVVmp5qMo,
+  published 2026-12-11T15:57:41Z. No open "Publish blocked" issues
+  (`gh api .../issues?state=open` -> 0). Nothing else waiting in the publish queue.
+  Today is Friday — Sleepy Meadow's turn; producing the next bedtime story below
+  (logged on that channel's own file).
+
 ## 2026-12-10 (scheduled run) — "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years" PRODUCED, staged, dispatched for approval
 - STEP 1: re-checked publish status first. Both F&F 10 (Great Molasses Flood, Ebsz35V6O9M)
   and Sleepy Meadow 12 ("Missed Mama", KumlLskyERc) confirmed published via result.json +
