@@ -1,5 +1,66 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-11 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13): script + narration done, PRODUCTION STOPPED — Canva connector outage
+- STEP 1: re-checked publish status first. F&F 11 ("Thonis-Heracleion", ZXYVVmp5qMo) confirmed
+  published via result.json + `gh run list` (run `48609441454`). Sleepy Meadow 12 ("Missed
+  Mama", KumlLskyERc) already confirmed published in the prior note. No open "Publish blocked"
+  issues. Nothing waiting in the queue. Noted on the F&F log too.
+- STEP 1.5: refreshed `dashboard`/`youtube-analytics` and `dashboard`/`current` from
+  `data/youtube-analytics.json` (pulled 2026-12-11T04:02:37Z, predates today's F&F publish).
+  totalViews 4,274 (was 4,275, -1, channel lifetime stat, not corrected), subscribers 2 (was 1,
+  +1, computed), Dunwich now 4 views/1 like (was 3/0).
+- STEP 2: today is Friday — Sleepy Meadow's turn. Checked `scripts/`/`posts/` 01-12 (fear of the
+  dark, counting stars, FOMO, fear to dream, worry about tomorrow, fear of a storm, fear to try,
+  fear to apologize, fear to ask for help, envy/wanting to glow, impatience, missing Mama) —
+  picked a fresh theme not yet covered: self-acceptance of looking different, built around Pip's
+  own established one-floppy-ear trait. Competitor research (HQ-045) via WebSearch (the `watch`/
+  `video-link-watch` skill named in CHANNEL.md is not available in this environment, so followed
+  the same WebSearch substitute the 2026-12-10 F&F run used): multiple queries found no reliable
+  500K+-view faceless kids'-bedtime-story channel list for this niche (mostly vendor/marketing
+  content, no hard view-count data), but did surface consistent craft guidance — 2-5 min runtime,
+  decisive opening hook, unhurried pacing, emotional connection over visual polish — which this
+  channel's existing cold-open/setup/turn/resolution structure already follows; no structural
+  change made. Wrote an original script — new hook (the floppy-ear self-consciousness), own
+  beats, not copied from any transcript. No new recurring characters, no reused comfort-object
+  props (clover/cloud/glow from stories 5, 9-10, 12). Script:
+  `scripts/13-the-bunny-who-wished-his-ears-matched.md`.
+- Narration via Piper (`en_US-amy-medium`; installed `piper-tts` this session, voice model
+  copied from the media repo's `voices/`). Runtime: 3:46 (225.6s). Audio only exists in this
+  session's scratchpad (not committed — gitignored by design, matches the established pattern).
+- Visuals: generated all 6 images successfully via Canva `generate-image` (5 scene
+  illustrations + 1 calm thumbnail, sequentially, each checked against its intended beat and
+  against `character-reference.json`'s Pip doNot list before moving to the next) —
+  **media ids, for reuse without regenerating**:
+  - Scene 1 (cold open — Pip apart from straight-eared bunnies): `MAHdcaPju9E`
+  - Scene 2 (setup — Pip patting his ear on the path): `MAHdcSSJr-k`
+  - Scene 3 (problem grows — inside the willow hollow): `MAHdcVNP0KI`
+  - Scene 4 (the turn — Pip hearing the lullaby-cricket): `MAHdcV7G22A`
+  - Scene 5 (resolution — Pip asleep, smiling): `MAHdcdxJs4E`
+  - Thumbnail (calm, not exaggerated, per channel rule): `MAHdcbjIhrY`
+  Started the usual full-resolution-export workaround (reused the existing disposable 1920x1080
+  "Blank Documentary Carrier" design, `DAHcCUwCMOk`; added page 23 and inserted scene 1's image
+  successfully, frame saved as 600x337 — same resolution prior runs used and verified as a clean
+  ffmpeg source after upscaling). **Then the Canva MCP connector failed entirely** — every
+  subsequent call (`read-design`, `edit-design`, `search-designs`, even re-polling the already
+  **succeeded** thumbnail generation job) returned `Error POSTing to endpoint: Not Found`,
+  consistently across ~7 minutes of retries with waits in between (not a one-off blip). Per the
+  same "don't route around a tool failure" principle as the documented `device_commit_files`
+  limitation: stopped here rather than trying an alternate export path, a different design, or
+  reconstructing frames some other way.
+- **Production incomplete — nothing staged, nothing to approve.** No video assembled (only 1 of
+  6 frames extracted), so no payload, no `publish.py check`, no commit to the media repo, no
+  `publish.yml` dispatch, and no GitHub-approval or dashboard to-do created — there is nothing
+  real yet for Katie to approve. Script is committed to `youtube-automation-` main so the
+  research/writing isn't lost. **Next run:** reuse the 6 media ids above (skip re-generating
+  images — they already passed the beat/doNot check), reopen or start a fresh carrier design,
+  extract the remaining 5 frames via `insert_fill`, regenerate narration from the same script if
+  the scratchpad audio didn't survive session end, then continue from ffmpeg assembly onward.
+- Open question for Katie: this is a different failure from the documented auto-mode-classifier
+  publish block and the `device_commit_files` timeout — it's the Canva MCP connector itself
+  going unresponsive mid-session, recovering state (page 23 on the shared carrier design) left
+  in an intermediate but harmless state. Worth a quick recheck next time a run hits this before
+  assuming it's systemic.
+
 ## 2026-12-08 (scheduled run, continued) — "The Bunny Who Missed Mama" PRODUCED, staged, dispatched for approval
 - STEP 2: today is Tuesday — Sleepy Meadow's turn. Checked `scripts/`/`posts/` 01-11: fear of
   the dark, racing bedtime thoughts, FOMO, nightmares, future-worry, a thunderstorm, fear of
