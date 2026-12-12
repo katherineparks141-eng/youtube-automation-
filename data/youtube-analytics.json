@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-11T04:02:37+00:00",
+  "lastRefreshed": "2026-12-12T03:55:03+00:00",
   "channel": {
     "subscribers": 2,
     "totalViews": 4274,
-    "videoCount": 22
+    "videoCount": 23
   },
   "perVideo": [
     {
@@ -56,7 +56,7 @@
       "channel": "forgotten-and-found",
       "videoId": "AxN1m2zYVHs",
       "privacy": "public",
-      "views": 4,
+      "views": 6,
       "likes": 1,
       "comments": 0
     },
@@ -66,6 +66,15 @@
       "videoId": "Ebsz35V6O9M",
       "privacy": "public",
       "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years",
+      "channel": "forgotten-and-found",
+      "videoId": "ZXYVVmp5qMo",
+      "privacy": "public",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
