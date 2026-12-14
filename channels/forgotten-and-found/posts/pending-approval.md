@@ -52,8 +52,16 @@
 - **Staged**: video committed as `staged/post-forgotten-and-found-12/video.mp4` in the
   private media repo (commit `bdd2202`). Script + payload committed to
   `youtube-automation-` main below.
-- **Dispatch**: queue re-checked immediately before dispatch — nothing waiting. See the
-  dispatch result below this entry once run.
+- **Dispatched cleanly, no queue collision**: re-checked the queue immediately before
+  dispatch — `gh run list` showed nothing waiting (last run, F&F 11 Thonis-Heracleion,
+  completed success 2026-12-10/11). `gh workflow run publish.yml --ref main -f
+  post=channels/forgotten-and-found/posts/12-flannan-isles-payload.json -f
+  tag=post-forgotten-and-found-12` → run
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/49352113001.
+  `prepare` job completed success; `publish` job is `waiting` on Katie's
+  `publish-approval` environment review. Katie HQ to-do
+  `r20261214-youtube-production-01` created on the dashboard.
+  **AWAITING KATIE'S APPROVAL on GitHub.**
 
 ## 2026-12-11 (scheduled run) — STEP 1 check: "Thonis-Heracleion" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10`: run `48609441454` (dispatched
