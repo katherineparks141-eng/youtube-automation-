@@ -1,5 +1,60 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-14 (scheduled run) — "The Flannan Isles Lighthouse: Three Keepers Vanished Without a Trace" PRODUCED, staged, dispatched for approval
+- STEP 1: re-checked publish status first. `gh run list --workflow publish.yml --limit 10`
+  showed the latest run (`48609441454`, F&F 11 Thonis-Heracleion) completed success, already
+  confirmed published on 2026-12-11. No open "Publish blocked" issues
+  (`gh api .../issues?state=open` -> 0). Nothing waiting in the queue.
+- STEP 1.5: analytics refreshed from `data/youtube-analytics.json` (lastRefreshed
+  2026-12-14T02:18:22Z): 4,277 views (was 4,274, +3), 2 subscribers (flat), videoCount 23
+  (was 22). `dashboard/youtube-analytics` and the `youtube` card in `dashboard/current`
+  both updated on the Katie HQ dashboard.
+- STEP 2: today is Monday — F&F's turn. Checked `scripts/`/`posts/` 01-11: Bell Witch,
+  Roanoke, Dancing Plague, Pied Piper, Port Royal, Mary Celeste, Dyatlov Pass, Green
+  Children of Woolpit, Dunwich, Great Molasses Flood, Thonis-Heracleion. Pillar counts
+  before this one: UU 3, FH 3, LP 3, SB 2 (target weighting 35/25/25/15) — UU most
+  underweighted relative to its target; picked Unsolved & Unexplained (UU) and a fresh
+  topic (no repeat of Bell Witch/Roanoke/Mary Celeste/Dyatlov Pass). Competitor research
+  via WebSearch first per the 2026-12-09 rule: current faceless history/mystery niche
+  benchmarks were mostly third-party blog listicles without a reliable dated ranking;
+  searched the Flannan Isles case itself directly and found that most existing coverage
+  leans on an unverified "dramatic logbook" (sea monsters, a frightened keeper) that
+  traces back to Wilfrid Wilson Gibson's 1912 poem, not the real investigation record —
+  used that gap as the script's actual hook (lead with the documented Muirhead
+  investigation, treat the famous logbook as the probably-fictional embellishment it is).
+  Wrote an original script — new structure, not copied from any transcript. No
+  copyrighted characters — documented history. Script:
+  `scripts/12-flannan-isles-lighthouse.md`.
+- Narration via Piper (`en_US-lessac-medium`; installed `piper-tts` under system
+  `python3` 3.13 this session; voice model copied from the media repo's `voices/`).
+  Runtime: 5:01 (301.4s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, generated
+  strictly sequentially (one call, poll to completion, verify content against its
+  intended beat, next call). No `quota_cooldown` hit this run — all 7 produced via
+  Canva, no Runway fallback needed. Full-resolution export workaround unchanged from
+  prior runs: reused the existing disposable 1920x1080 "Blank Documentary Carrier"
+  design (`DAHcCUwCMOk`, 22 pre-existing pages), added 7 fresh pages via `add_page`,
+  inserted each image full-bleed via `insert_fill`, and verified each page's content
+  against its intended beat from the edit response's own thumbnail before moving to the
+  next (`export-design`'s `export-download.canva.com` URL still blocked by egress
+  policy this run too) — used the 600x337 page thumbnails captured directly from those
+  `insert_fill` responses as the ffmpeg source frames. Thumbnail: the lighthouse door
+  standing open onto a dim, lamplit, empty interior against a stormy sky — the
+  emotional hook, distinct from the title's informational hook.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 16.3MB, well under the 95MB
+  staging limit. Spot-checked frames at 10s, 150s, and 290s — clean upscale from the
+  600x337 source stills, no artifacts, visuals matched their intended beats.
+- Payload (`posts/12-flannan-isles-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "no"` (hard rule 2), AI-disclosure line present, 5
+  hashtags (`#ForgottenAndFound` within the first 100 characters), full source list,
+  combination not identical to any of posts 01-11's sets. Validated clean via
+  `python3 -m automation.publish check` (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-12/video.mp4` in the
+  private media repo (commit `bdd2202`). Script + payload committed to
+  `youtube-automation-` main below.
+- **Dispatch**: queue re-checked immediately before dispatch — nothing waiting. See the
+  dispatch result below this entry once run.
+
 ## 2026-12-11 (scheduled run) — STEP 1 check: "Thonis-Heracleion" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10`: run `48609441454` (dispatched
   2026-12-10, completed 2026-12-11) succeeded. `11-thonis-heracleion-payload.result.json`
