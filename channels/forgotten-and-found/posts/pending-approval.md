@@ -1,5 +1,14 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-15 (scheduled run) — STEP 1 check: "The Flannan Isles Lighthouse" confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10` and `gh api .../actions/runs/49352113001/jobs`:
+  the `publish` job (held `waiting` since 12/14) ran today at 15:08:19Z after Katie's GitHub
+  approval and completed success. `12-flannan-isles-payload.result.json` confirms it went
+  live, public: videoId `P1K-Ja9vN6w`, https://youtu.be/P1K-Ja9vN6w, published
+  2026-12-15T15:08:31Z. No open "Publish blocked" issues (`gh api .../issues?state=open` -> 0).
+  Nothing else waiting in the publish queue. Today is Tuesday — Sleepy Meadow's turn;
+  resuming story 13 (stopped 12/11 on a Canva connector outage) on that channel's own log.
+
 ## 2026-12-14 (scheduled run) — "The Flannan Isles Lighthouse: Three Keepers Vanished Without a Trace" PRODUCED, staged, dispatched for approval
 - STEP 1: re-checked publish status first. `gh run list --workflow publish.yml --limit 10`
   showed the latest run (`48609441454`, F&F 11 Thonis-Heracleion) completed success, already
