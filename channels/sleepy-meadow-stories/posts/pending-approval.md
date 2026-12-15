@@ -1,5 +1,50 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-15 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13) PRODUCED, staged, dispatched for approval
+- STEP 1: re-checked publish status first. F&F 12 ("Flannan Isles Lighthouse", run `49352113001`,
+  dispatched 12/14) confirmed PUBLISHED today: videoId `P1K-Ja9vN6w`, published
+  2026-12-15T15:08:31Z, via result.json + `gh api .../actions/runs/49352113001/jobs`. No open
+  "Publish blocked" issues. Nothing else waiting in the queue. Logged on the F&F file too.
+- STEP 1.5: `data/youtube-analytics.json` unchanged since the 12/14 pull (4,277 views, 2
+  subscribers flat, videoCount 23) — predates today's Flannan Isles publish, not estimated.
+  Dashboard `youtube-analytics` doc refreshed with today's timestamp + this run's notes.
+- STEP 2: today is Tuesday — Sleepy Meadow's turn. Resumed story 13 ("The Bunny Who Wished
+  His Ears Matched") exactly where the 2026-12-11 run stopped (Canva connector outage) rather
+  than starting a new topic — script, competitor research and narration text were already done
+  and committed; nothing else in `scripts/`/`posts/` 01-12 covers this self-acceptance/"looking
+  different" angle, distinct from story 10's glow-envy theme.
+- Narration: re-generated via Piper (`en_US-amy-medium`, `--speed 1.10`; `piper-tts` installed
+  fresh this session, voice model copied from the media repo's `voices/` per
+  `pipeline/setup_tts_voices.sh` — the prior session's scratchpad audio did not survive, exactly
+  as the known limitation note predicted). Runtime: 3:20 (200.1s).
+- Visuals: Canva MCP connector responsive again this run (the 12/11 outage was transient, as
+  that run's note anticipated). Reused all 6 already-generated, already beat/doNot-checked media
+  ids from 12/11 — no re-generation needed: `MAHdcaPju9E` (scene 1, cold open), `MAHdcSSJr-k`
+  (scene 2, setup), `MAHdcVNP0KI` (scene 3, problem grows), `MAHdcV7G22A` (scene 4, the turn),
+  `MAHdcdxJs4E` (scene 5, resolution), `MAHdcbjIhrY` (calm thumbnail, per Sleepy Meadow's
+  no-exaggeration rule). The shared "Blank Documentary Carrier" carrier design (`DAHcCUwCMOk`)
+  had moved on in the meantime — the F&F Flannan Isles run (12/14) had consumed page 23 (where
+  story 13's scene 1 frame was sitting) for its own 7 pages, so reused the carrier at its current
+  end instead: added 6 fresh pages (30-35), inserted each media id full-bleed via `add_image`,
+  captured each page's thumbnail as the ffmpeg source still (596x336, same workaround as every
+  prior run — `export-design`'s download URL remains blocked by egress policy). All 6 re-checked
+  against their intended beat and `character-reference.json`'s Pip doNot list before use — clean,
+  no blue/burrow/round-window/lantern/basket.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 13.5MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 90s, and 190s — clean, no artifacts, matched intended beats.
+- Payload (`posts/13-sleepy-meadow-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "yes"` (hard rule 2), AI-disclosure line present, 5 hashtags
+  (`#SleepyMeadowStories` within the first 100 characters), combination not identical to any of
+  posts 01-12's sets. Validated clean via `python3 -m automation.publish check` (no RULE
+  VIOLATIONS).
+- **Staged**: video committed as `staged/post-sleepy-meadow-stories-13/video.mp4` in the private
+  media repo (commit `d528d04`). Script already committed 12/11 (`38ede8b`); payload committed to
+  `youtube-automation-` main below.
+- **Dispatched**: `gh workflow run publish.yml --ref main -f
+  post=channels/sleepy-meadow-stories/posts/13-sleepy-meadow-payload.json -f
+  tag=post-sleepy-meadow-stories-13`. Katie HQ to-do `r20261215-youtube-production-01` created on
+  the dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
+
 ## 2026-12-11 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13): script + narration done, PRODUCTION STOPPED — Canva connector outage
 - STEP 1: re-checked publish status first. F&F 11 ("Thonis-Heracleion", ZXYVVmp5qMo) confirmed
   published via result.json + `gh run list` (run `48609441454`). Sleepy Meadow 12 ("Missed

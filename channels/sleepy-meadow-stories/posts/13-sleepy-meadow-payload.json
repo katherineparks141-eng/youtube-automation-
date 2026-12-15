@@ -1,0 +1,30 @@
+{
+  "type": "now",
+  "date": "2026-12-15T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": { "id": "cmvy6plen09q6nk0750rg2fha" },
+      "value": [
+        {
+          "content": "Every bunny in Sleepy Meadow has two straight ears — except Pip, whose left one flops. #SleepyMeadowStories Tonight he wishes they matched, until a tiny lullaby-cricket's hum shows him his floppy ear hears something no straight ear ever has.\n\nThis video uses AI narration and AI-generated illustrations.\n\n#BedtimeStory #PipTheBunny #BeingDifferent #GentleListening",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Bunny Who Wished His Ears Matched | A Sleepy Meadow Bedtime Story",
+        "type": "public",
+        "selfDeclaredMadeForKids": "yes",
+        "tags": [
+          { "value": "toddler bedtime story about being different", "label": "toddler bedtime story about being different" },
+          { "value": "kids story self acceptance looking different", "label": "kids story self acceptance looking different" },
+          { "value": "bunny bedtime story floppy ear", "label": "bunny bedtime story floppy ear" },
+          { "value": "calming bedtime story for toddlers preschoolers", "label": "calming bedtime story for toddlers preschoolers" },
+          { "value": "sleepy meadow stories pip the bunny lullaby cricket", "label": "sleepy meadow stories pip the bunny lullaby cricket" }
+        ]
+      }
+    }
+  ]
+}
