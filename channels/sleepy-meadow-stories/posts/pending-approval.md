@@ -42,8 +42,11 @@
   `youtube-automation-` main below.
 - **Dispatched**: `gh workflow run publish.yml --ref main -f
   post=channels/sleepy-meadow-stories/posts/13-sleepy-meadow-payload.json -f
-  tag=post-sleepy-meadow-stories-13`. Katie HQ to-do `r20261215-youtube-production-01` created on
-  the dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
+  tag=post-sleepy-meadow-stories-13` →
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/49605014356.
+  `prepare` job completed success; `publish` job is `waiting` on Katie's `publish-approval`
+  environment review. Katie HQ to-do `r20261215-youtube-production-01` created on the
+  dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
 
 ## 2026-12-11 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13): script + narration done, PRODUCTION STOPPED — Canva connector outage
 - STEP 1: re-checked publish status first. F&F 11 ("Thonis-Heracleion", ZXYVVmp5qMo) confirmed
