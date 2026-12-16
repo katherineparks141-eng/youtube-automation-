@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-15T08:11:26+00:00",
+  "lastRefreshed": "2026-12-16T04:54:51+00:00",
   "channel": {
     "subscribers": 2,
     "totalViews": 4277,
-    "videoCount": 23
+    "videoCount": 24
   },
   "perVideo": [
     {
@@ -73,6 +73,15 @@
       "title": "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years",
       "channel": "forgotten-and-found",
       "videoId": "ZXYVVmp5qMo",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "The Flannan Isles Lighthouse: Three Keepers Vanished Without a Trace",
+      "channel": "forgotten-and-found",
+      "videoId": "P1K-Ja9vN6w",
       "privacy": "public",
       "views": 0,
       "likes": 0,
