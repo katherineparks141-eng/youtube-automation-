@@ -1,5 +1,71 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-17 (scheduled run) — "The Flying Dutchman" PRODUCED, staged, dispatched for approval
+- STEP 1: re-checked publish status first. `gh run list --workflow publish.yml --limit 10`: latest
+  run (`49605014356`, Sleepy Meadow 13, dispatched 12/15) completed success — already confirmed
+  published 2026-12-16 (logged on that channel's own file). No open "Publish blocked" issues
+  (`gh api .../issues?state=open` -> 0). Nothing else waiting in the queue.
+- STEP 1.5: `data/youtube-analytics.json` already refreshed today (2026-12-17T17:01:41Z) before
+  this run started: 4,277 views, 2 subscribers (flat), videoCount 25 (Flannan Isles and Sleepy
+  Meadow 13 both now confirmed published and added to perVideo). Dashboard `youtube-analytics` doc
+  and the `youtube` project card on `dashboard/current` both updated.
+- STEP 2: today is Thursday — F&F's turn. Checked `scripts/`/`posts/` 01-12: Bell Witch, Roanoke,
+  Dancing Plague, Pied Piper, Port Royal, Mary Celeste, Dyatlov Pass, Green Children of Woolpit,
+  Dunwich, Great Molasses Flood, Thonis-Heracleion, Flannan Isles Lighthouse. Pillar counts before
+  this one: UU 5, FH 2, LP 3, SB 2 (target weighting 35/25/25/15) — Folklore with a History (FH)
+  most underweighted relative to its target; picked a fresh FH topic (no repeat of Pied Piper/Green
+  Children of Woolpit): the Flying Dutchman. Competitor research via WebSearch first per the
+  2026-12-09 rule (`watch`/`video-link-watch` skill still unavailable in this environment, same
+  substitution every prior run under this gap has used): found no sourced, dated ranking of this
+  month's 500K+-view faceless history videos — every result was an unsourced marketing/niche-guide
+  blog; used the reliable finding instead (this niche is heavily saturated, established channels
+  dominate) to lean into a genuine research-gap hook rather than volume. Researched the legend
+  itself and found that the most-repeated "proof" (a future King George V's own 1881 logbook entry)
+  doesn't survive a check against the primary Royal Navy archive (per folklorist Dr. David Clarke's
+  own research) — used that gap as the hook, same pattern as the Flannan Isles script (12) applied
+  to a different legend. Wrote an original script — new structure, not copied from any transcript.
+  One search result (a Wikiwand mirror page) contained an embedded prompt-injection attempt — ignored,
+  not acted on, flagged here per standing practice. No copyrighted characters — documented folklore/
+  history. Script: `scripts/13-flying-dutchman.md`.
+- Narration via Piper (`en_US-lessac-medium`, `--speed 1.08`; `piper-tts` installed fresh this
+  session, voice model copied from the media repo's `voices/`). Runtime: 6:32 (392.5s).
+- Visuals: 6 scene illustrations + 1 thumbnail via Canva `generate-image`, generated strictly
+  sequentially (one call, poll to completion, verify content against its intended beat, next call).
+  One regeneration needed: the first Fata Morgana attempt rendered as an old diagram plate with a
+  fake caption bar (text artifact, inconsistent style) — caught on inspection, regenerated cleanly
+  with no text/diagram elements. No `quota_cooldown` hit this run — all 7 produced via Canva, no
+  Runway fallback needed. Full-resolution export workaround unchanged from prior runs: reused the
+  existing disposable 1920x1080 "Blank Documentary Carrier" design (`DAHcCUwCMOk`, 35 pre-existing
+  pages), added 7 fresh pages via `add_page`, inserted each image full-bleed via `add_image`, and
+  verified each page's content against its intended beat via thumbnails before extracting frames
+  (`export-design`'s `export-download.canva.com` / `media.canva.com` still blocked by egress policy
+  this run too, confirmed again when a direct `curl` to `media.canva.com` failed with `CONNECT
+  tunnel failed, response 403`) — used the inline 596x336 blob images the Canva tool had already
+  saved locally from the verification read as the ffmpeg source frames, since the documented
+  egress block makes `media.canva.com` unreachable directly. Thumbnail: a dramatic close-up of the
+  glowing red ghost ship emerging from fog — the emotional hook, distinct from the title's
+  informational hook.
+- Assembled with `pipeline/assemble_video.sh`: 1920x1080, 19.7MB, well under the 95MB staging
+  limit. Spot-checked frames at 10s, 230s, and 370s — clean upscale from the 596x336 source
+  stills, no artifacts, no text/diagram remnants, visuals matched their intended beats.
+- Payload (`posts/13-flying-dutchman-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "no"` (hard rule 2), AI-disclosure line present, 5 hashtags
+  (`#ForgottenAndFound` within the first 100 characters), full source list, combination not
+  identical to any of posts 01-12's sets. Validated clean via `python3 -m automation.publish check`
+  (no RULE VIOLATIONS).
+- **Staged**: video committed as `staged/post-forgotten-and-found-13/video.mp4` in the private
+  media repo (commit `35599c1`). Script + payload committed to `youtube-automation-` main
+  (commits `a6fe4ef`, `f34c604`).
+- **Dispatched cleanly, no queue collision**: re-checked the queue immediately before dispatch —
+  `gh run list` showed nothing waiting (last run, Sleepy Meadow 13, completed success 2026-12-15).
+  `gh workflow run publish.yml --ref main -f
+  post=channels/forgotten-and-found/posts/13-flying-dutchman-payload.json -f
+  tag=post-forgotten-and-found-13` → run
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/50118073578.
+  `prepare` job completed success; `publish` job is `waiting` on Katie's `publish-approval`
+  environment review. Katie HQ to-do `r20261217-youtube-production-01` created on the
+  dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
+
 ## 2026-12-15 (scheduled run) — STEP 1 check: "The Flannan Isles Lighthouse" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10` and `gh api .../actions/runs/49352113001/jobs`:
   the `publish` job (held `waiting` since 12/14) ran today at 15:08:19Z after Katie's GitHub
