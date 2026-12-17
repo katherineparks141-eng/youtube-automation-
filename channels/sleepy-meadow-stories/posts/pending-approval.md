@@ -1,5 +1,14 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-17 (scheduled run) — STEP 1 check: "The Bunny Who Wished His Ears Matched" (story 13) confirmed PUBLISHED
+- `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/49605014356/jobs`:
+  the `publish` job (held `waiting` since 12/15) ran after Katie's GitHub approval and completed
+  success. `13-sleepy-meadow-payload.result.json` confirms it went live, public: videoId
+  `N3X9E850TWM`, https://youtu.be/N3X9E850TWM, published 2026-12-16T14:55:37Z. No open "Publish
+  blocked" issues (`gh api .../issues?state=open` -> 0). Nothing else waiting in the publish
+  queue. Today is Thursday — Forgotten & Found's turn; no new Sleepy Meadow production this run
+  (see that channel's own log).
+
 ## 2026-12-15 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13) PRODUCED, staged, dispatched for approval
 - STEP 1: re-checked publish status first. F&F 12 ("Flannan Isles Lighthouse", run `49352113001`,
   dispatched 12/14) confirmed PUBLISHED today: videoId `P1K-Ja9vN6w`, published
