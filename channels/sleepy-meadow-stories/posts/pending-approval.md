@@ -1,5 +1,51 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-18 (scheduled run) — "The Bunny Who Worried There Wasn't Enough Love" (story 14) PRODUCED, staged, dispatched for approval
+- STEP 1: re-checked publish status first. No new publish since the 12/17 note — F&F's "The
+  Flying Dutchman" run (50118073578, dispatched 12/17) is still `waiting` on Katie's GitHub
+  review, ~24h now. No open "Publish blocked" issues (`gh api .../issues?state=open` -> []).
+  Nothing to log as newly finished, so no pending-approval note added for F&F this run.
+- STEP 1.5: refreshed dashboard analytics from `data/youtube-analytics.json` (lastRefreshed
+  2026-12-18T16:35:14Z) — numbers unchanged from 12/17 (2 subscribers, 4,277 views, videoCount
+  25), so `subscribersNetChange` stays 0, computed from the prior stored value.
+- STEP 2: today is Friday — Sleepy Meadow's turn. Competitor research (HQ-045) via WebSearch
+  again found no reliable 500K+-view faceless kids'-bedtime-story benchmark list for this month
+  (same result as recent runs — mostly vendor/marketing content), but confirmed the same craft
+  guidance (short 2-5 min runtime, decisive hook, gentle pacing, emotional connection first),
+  which the channel's existing structure already follows. Wrote story 14, a new theme (new baby
+  sibling, fear that love is limited) distinct from all 13 prior stories. Resolution device is
+  Mama's own two arms (one fully around Pip, one held open for the coming baby) — no clover,
+  cloud, hum-object or other reused prop/device from stories 5, 9, 10, 12 or 13.
+  Script: `scripts/14-the-bunny-who-worried-there-wasnt-enough-love.md`.
+- Generated Mama Rabbit's first standalone reference image (media id `MAHeGU0SxNg`, saved to
+  `character-reference.json`) via Canva `generate-image`, checked
+  against her description (cream bunny, both ears upright, ginger muzzle, sage-green shawl, no
+  blue/apron/dress), then used it alongside Pip's existing reference as `imageReferences` for
+  every Mama scene. 8 story images + 1 calm, non-exaggerated thumbnail generated via Canva.
+  Note: this session's network policy blocks direct access to Canva's full-resolution download
+  host (`media.canva.com`) from both Bash and WebFetch, so the images used for assembly are the
+  inline preview resolution Canva's MCP tool returns in-chat (soft but legible after ffmpeg's
+  Ken Burns scale/zoom — spot-checked two frames). Flagging this as a possible new environment
+  limitation worth Katie's attention, same spirit as the documented `device_commit_files` and
+  auto-mode-classifier limitations, though it did not block this run.
+- Piper narration (`en_US-amy-medium`, --speed 1.10): ~3:09. ffmpeg assembly via
+  `pipeline/assemble_video.sh`: 1920x1080, ~12 MB, well under the 95 MB cap.
+- Payload (`posts/14-sleepy-meadow-payload.json`): `type: "public"`,
+  `selfDeclaredMadeForKids: "yes"` (hard rule 2), AI-disclosure line present, 4 hashtags in
+  description (1 within the first 100 characters, 0 in the title). Validated clean:
+  `python3 -m automation.publish check` reported no rule violations.
+- Staged `video.mp4` (~12 MB) to the private media repo:
+  `staged/post-sleepy-meadow-stories-14/video.mp4`, committed and pushed
+  (youtube-automation-media `a709292`). Payload + script + character-reference.json committed
+  and pushed to this repo (`afa158c`).
+- Dispatched `publish.yml` -f post=channels/sleepy-meadow-stories/posts/14-sleepy-meadow-payload.json
+  -f tag=post-sleepy-meadow-stories-14:
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/50352838416.
+  **Note:** this run is currently queued (concurrency group `publish`) behind the still-`waiting`
+  Flying Dutchman run (50118073578) — it won't reach Katie's approval gate until that one clears.
+  Dashboard to-do `r20261218-youtube-production-01` created on the Katie HQ dashboard pointing at
+  this run URL and noting the queue dependency.
+
 ## 2026-12-17 (scheduled run) — STEP 1 check: "The Bunny Who Wished His Ears Matched" (story 13) confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10` / `gh api .../actions/runs/49605014356/jobs`:
   the `publish` job (held `waiting` since 12/15) ran after Katie's GitHub approval and completed
