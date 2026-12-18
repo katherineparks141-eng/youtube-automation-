@@ -10,8 +10,8 @@
     },
     "mama_rabbit": {
       "description": "Pip's mother: same cream bunny art style, slightly larger, both ears upright, a soft ginger muzzle, wears a sage-green knitted shawl. Never brown, never in blue, never in an apron or dress.",
-      "canvaReferenceMediaId": null,
-      "note": "No standalone reference yet. Generate from this description; do not reuse the old Pip reference."
+      "canvaReferenceMediaId": "MAHeGU0SxNg",
+      "note": "First standalone reference generated 2026-12-18 (story 14 routine run) and checked against description: cream bunny art style, both ears upright, ginger muzzle, sage-green knitted shawl, no apron/dress, no blue, not brown. Used as imageReferences for story 14 and onward."
     },
     "oona": {
       "description": "A gentle round owl with big kind eyes, soft brown and cream feathers, perches on a tree branch outside Pip's window at night.",
