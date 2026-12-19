@@ -1,5 +1,6 @@
 """Direct YouTube Data API v3 upload (own Google Cloud project, own quota). Stdlib only."""
 import json
+import time
 import os
 import urllib.error
 import urllib.parse
@@ -95,8 +96,15 @@ def verify(video_id, p, token):
     q = urllib.parse.urlencode({"part": "status,snippet", "id": video_id})
     req = urllib.request.Request(f"https://www.googleapis.com/youtube/v3/videos?{q}",
                                  headers={"Authorization": f"Bearer {token}"})
-    _, _, body = _call(req)
-    items = json.loads(body).get("items", [])
+    items = []
+    # YouTube can take a while to make a fresh upload readable (12/19: the Flying Dutchman
+    # uploaded fine but the first read returned nothing, so no result was recorded). Retry.
+    for attempt in range(8):
+        _, _, body = _call(req)
+        items = json.loads(body).get("items", [])
+        if items:
+            break
+        time.sleep(15)
     if not items:
         raise YouTubeError("notFound", f"video {video_id} not readable after upload")
     st, sn = items[0]["status"], items[0]["snippet"]
