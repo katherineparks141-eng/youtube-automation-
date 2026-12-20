@@ -4,7 +4,7 @@ Channel: Forgotten & Found | Pillar: Unsolved & Unexplained (UU) | Target length
 **Competitor research note (per CLAUDE.md, 2026-12-09):** checked current faceless
 history/mystery channels' approach to lighthouse-disappearance content before writing —
 most lean on the unverified "supernatural" logbook quotes (sea monsters, phantom ships)
-that actually trace back to a 1920s poem and later embellishment, not the real official
+that actually trace back to a 1912 poem and later embellishment, not the real official
 record. This script instead leads with the documented timeline (National Records of
 Scotland, Royal Museums Greenwich) and treats the famous "log entries" as the disputed,
 probably-fictional detail they are — a more grounded hook than most existing videos use,
