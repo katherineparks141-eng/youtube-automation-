@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add channels/*/posts/*.result.json
+          find channels -name '*.result.json' -print0 | xargs -0 git add
           git commit -m "Record publish result for ${{ inputs.post }}" || exit 0
           git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"
       - name: Alert on non-success
