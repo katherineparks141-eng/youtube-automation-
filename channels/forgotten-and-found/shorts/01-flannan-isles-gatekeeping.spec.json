@@ -1,0 +1,108 @@
+{
+  "voice": "lessac",
+  "speed": 1.05,
+  "gap": 0.3,
+  "lines": [
+    "Can't believe people are still gatekeeping this. The real Flannan Isles report.",
+    "December, nineteen hundred. Three keepers. One Scottish island.",
+    "The relief crew lands. The lamp is clean and ready. The dishes are washed. Two oilskin coats are missing, and nobody is home.",
+    "Here's what the retellings skip. That famous logbook, with the terrified keepers and the storm? It's not in the official report. Researchers think it was likely inspired by a poem, written twelve years later.",
+    "What the investigator did find: storm damage on the west landing. A box of ropes swept away from sixty-five feet up.",
+    "His theory? A rogue wave. Three men, just doing their jobs.",
+    "The full record is on the channel. Link's in the description."
+  ],
+  "shots": [
+    {
+      "image": "stills/s1.png",
+      "lines": [
+        0,
+        1
+      ],
+      "cx": [
+        0.54,
+        0.58
+      ],
+      "cy": [
+        0.5,
+        0.42
+      ],
+      "zoom": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "image": "stills/s4.png",
+      "lines": [
+        2
+      ],
+      "cx": [
+        0.72,
+        0.78
+      ],
+      "cy": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "image": "stills/s2.png",
+      "lines": [
+        3
+      ],
+      "cx": [
+        0.72,
+        0.58
+      ],
+      "cy": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.05,
+        1.0
+      ]
+    },
+    {
+      "image": "stills/s5.png",
+      "lines": [
+        4,
+        5
+      ],
+      "cx": [
+        0.62,
+        0.8
+      ],
+      "cy": [
+        0.5,
+        0.6
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "image": "stills/s6.png",
+      "lines": [
+        6
+      ],
+      "cx": [
+        0.52,
+        0.56
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    }
+  ]
+}
