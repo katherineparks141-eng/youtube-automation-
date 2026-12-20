@@ -1,0 +1,66 @@
+{
+  "voice": "lessac",
+  "speed": 1.18,
+  "gap": 0.35,
+  "lines": [
+    "In 1881, a future king is said to have logged a ghost ship that glowed red.",
+    "Thirteen people said they saw it.",
+    "But a folklorist who checked the archive logbooks found no mention."
+  ],
+  "shots": [
+    {
+      "image": "stills/s1.png",
+      "lines": [
+        0
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.2
+      ]
+    },
+    {
+      "image": "stills/s2.png",
+      "lines": [
+        1
+      ],
+      "cx": [
+        0.45,
+        0.3
+      ],
+      "cy": [
+        0.45,
+        0.35
+      ],
+      "zoom": [
+        1.0,
+        1.5
+      ]
+    },
+    {
+      "image": "stills/s3.png",
+      "lines": [
+        2
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.7,
+        0.55
+      ],
+      "zoom": [
+        1.35,
+        1.0
+      ]
+    }
+  ]
+}

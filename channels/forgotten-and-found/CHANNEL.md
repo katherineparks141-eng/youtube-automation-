@@ -26,3 +26,5 @@ Playbook doc.
   this"** in its title and script. After it publishes, compare its views to the last 3
   Shorts and note the result in `SESSION_HANDOFF.md`. Never publish, upload or schedule
   without Katie's yes.
+- **HQ-043 status (2026-12-19):** Short 01 draft with the hook is in `shorts/` (unpublished,
+  awaiting Katie's yes); compare-views plan is in `SESSION_HANDOFF.md`. Draft payloads live in `shorts/`.
