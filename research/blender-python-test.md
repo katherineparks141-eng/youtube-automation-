@@ -1,19 +1,17 @@
-# Blender + Python short animated scene: free test plan (HQ-032), 2026-12-19
-**Status: blocked on an install (needs Katie's yes). Nothing was installed or run.**
-Checked this Mac: no Blender app (`/Applications`, Spotlight, Homebrew casks) and `import bpy` fails.
+# Blender + Python short animated scene: free test (HQ-032), 2026-12-19
+**Result: works.** Katie said yes to the install (2026-12-19); `brew install --cask blender` gave
+Blender 5.3.1 (free, GPL). `blender -b -P pipeline/blender_scene_test.py -- OUT 48 540 960` built a
+lighthouse + island + sea + night sky in Python and rendered 48 frames (540x960, EEVEE) in about
+21 s; `ffmpeg -framerate 24 -i frame_%04d.png -c:v libx264 -pix_fmt yuv420p out.mp4` made a 2 s 9:16 clip
+with a real camera push-in/orbit that stills + pans cannot fake. Sample (untracked):
+`~/youtube-automation/shorts-drafts/blender-lighthouse-test.mp4`.
 
-What the test needs (both free):
-1. Blender, one of: `brew install --cask blender` (about 300 MB app, GPL) or a Python venv with
-   `pip install bpy` (about 350 MB wheel; Blender's own module, Python 3.11 builds are the safe pick
-   and the Mac's default python is 3.15, so Homebrew python3.11 would be needed).
-2. Then a headless run: `blender -b -P pipeline/blender_scene_test.py` (or `python scene_test.py` with bpy).
+Not good enough to publish: flat grey primitives, the sea is almost invisible in the dark, and the
+spot-light beam does not show (needs a volume-scatter material). Wave displacement is set up but
+unseen at this lighting.
 
-What the test would do (script not written yet because it cannot be run to check it): build a
-lighthouse (cylinder + cone + emissive lamp), a wave plane with a Noise displace modifier, keyframe a
-slow camera orbit over 120 frames at 24 fps, render with EEVEE to a 1080x1920 PNG sequence, and
-stitch with `ffmpeg -framerate 24 -i %04d.png -c:v libx264 -pix_fmt yuv420p out.mp4`. Success =
-a 5 s 9:16 clip with motion that stills + pans cannot fake (waves, light sweep). Cost $0. Risk:
-Blender scenes need hand-made assets, so each new video topic costs far more effort than the
-free still-image path in `pipeline/make_short.py`.
-
-To unblock: Katie says yes to installing Blender (cask or bpy), then run this test in a session.
+Verdict: Python driving Blender is cheap and reliable, but every new scene needs hand-built assets and
+lighting work, far more effort per video than `pipeline/make_short.py` (AI stills + pans/zooms). Use it
+only for a recurring set (e.g. a reusable lighthouse/ship scene for several Shorts). Next steps if wanted:
+add a volume cube for the beam, a brighter moon, an ocean shader, and import a free CC0 ship model.
+No cost; no paid asset or render service was used.
