@@ -1,0 +1,59 @@
+{
+  "type": "now",
+  "date": "2026-12-21T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvy6plen09q6nk0750rg2fha"
+      },
+      "value": [
+        {
+          "content": "A 1970 cold case, nine fake identities, and a notebook everyone calls unbreakable. #ForgottenAndFound It wasn't unbreakable — Norwegian police solved it in days. This is what the real Isdal Woman investigation actually found, and why solving her notebook didn't identify her.\n\nThis video uses AI narration and AI-generated illustrations.\n\nSources: Wikipedia — \"Isdal Woman\"; Mental Floss — \"New Evidence Emerges in the Isdal Woman Case, Norway's Most Famous Unsolved Murder Mystery\"; All That's Interesting — \"Spy, Murder Victim, Or Something Else? Inside the Decades-Long Mystery of the Isdal Woman\"; Today I Found Out — \"The Curious Case of the Isdal Woman\"; Life in Norway — \"The Unsolved Mystery of the Isdal Woman\"; scienceblogs.de (Klausis Krypto Kolumne) — \"The Isdal Woman and Her Coded Message\" and \"New Evidence in the Mystery of the Isdal Woman.\"\n\n#ForgottenAndFound #IsdalWoman #UnsolvedMystery #ColdCase #NorwegianHistory",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "The Isdal Woman: The \"Unbreakable Code\" That Was Actually Solved in Days",
+        "type": "public",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "value": "isdal woman",
+            "label": "isdal woman"
+          },
+          {
+            "value": "isdal woman mystery",
+            "label": "isdal woman mystery"
+          },
+          {
+            "value": "isdale woman norway",
+            "label": "isdale woman norway"
+          },
+          {
+            "value": "norway cold case unsolved",
+            "label": "norway cold case unsolved"
+          },
+          {
+            "value": "unsolved mystery norway",
+            "label": "unsolved mystery norway"
+          },
+          {
+            "value": "isdalen valley bergen",
+            "label": "isdalen valley bergen"
+          },
+          {
+            "value": "unidentified body norway 1970",
+            "label": "unidentified body norway 1970"
+          },
+          {
+            "value": "forgotten and found isdal",
+            "label": "forgotten and found isdal"
+          }
+        ]
+      }
+    }
+  ]
+}
