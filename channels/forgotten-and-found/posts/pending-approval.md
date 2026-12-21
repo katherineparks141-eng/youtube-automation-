@@ -1,5 +1,38 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-21 (scheduled run) — "The Isdal Woman" PRODUCED, staged, dispatched for approval
+- Pillar counts going in: UU 4, FH 4, LP 3, SB 2 (target 35/25/25/15) — UU most underweighted;
+  picked a fresh UU topic not yet covered. Competitor research (WebSearch, per CLAUDE.md
+  2026-12-09) again found no sourced ranking of this month's 500K+-view faceless mystery
+  videos — same gap every prior run has hit. Researched the Isdal Woman case (Norway, 1970)
+  directly: the research-gap hook is that her notebook, which most retellings call an
+  "unbreakable cipher," was actually solved by Norwegian police within days — it was a plain
+  travel log, not a spy code. Original script, not copied from any transcript.
+  Script: `scripts/14-isdal-woman.md`.
+- Narration via Piper (`en_US-lessac-medium`, `--speed 1.08`). Runtime: 4:46 (286.2s).
+- Visuals: 7 scene illustrations + 1 thumbnail via Canva `generate-image`, generated
+  sequentially. This session's network policy blocks the Canva full-resolution export host
+  (`export-download.canva.com`) from Bash (403, confirmed via the agent-proxy diagnostics) —
+  same class of limitation documented for `media.canva.com` in the Sleepy Meadow 14 log. Used
+  the inline preview-resolution images (198x112) the MCP tool returns in-chat for assembly, per
+  the same accepted workaround; images are soft after ffmpeg's Ken Burns upscale but legible.
+  Still tried the full-resolution path first (added 8 pages to the reusable "Blank Documentary
+  Carrier" design and exported), confirming the export step itself works — only the download of
+  its output is blocked here.
+- Payload (`posts/14-isdal-woman-payload.json`): `type: "public"`, `selfDeclaredMadeForKids:
+  "no"` (hard rule 2), AI-disclosure line present, 5 hashtags (1 within the first 100
+  characters), sources cited per hard rule 6. Validated clean: `python3 -m automation.publish
+  check` reported no rule violations.
+- Staged `video.mp4` (~12 MB, 4:46) to the private media repo:
+  `staged/post-forgotten-and-found-14/video.mp4` (media repo commit `9951f04`). Payload + script
+  committed and pushed to this repo (`b288861`).
+- Dispatched `publish.yml` (`-f post=channels/forgotten-and-found/posts/14-isdal-woman-payload.json
+  -f tag=post-forgotten-and-found-14`): run `50862011749`. `prepare` job passed validation;
+  `publish` job is `waiting` on Katie's GitHub `publish-approval` review.
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/50862011749
+- Katie HQ to-do `r20261221-youtube-production-01` added (not a dashboard-tap approval per the
+  legacy flow — her actual yes is the GitHub environment review).
+
 ## 2026-12-21 (scheduled run) — STEP 1 check: post 13 and both Shorts confirmed PUBLISHED
 - Post 13 "The Flying Dutchman" (run 50118073578, dispatched 12/17): upload succeeded 12/19 but
   the first post-upload read 404'd, so the run itself failed and opened issue #21 before writing
