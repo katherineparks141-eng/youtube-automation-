@@ -1,5 +1,10 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-21 (scheduled run) — STEP 1 check: story 14 confirmed PUBLISHED
+- Story 14 "The Bunny Who Worried There Wasn't Enough Love" (dispatched 12/18) went live public
+  2026-12-19T16:09:22Z: https://youtu.be/U7ceaneLO0o. Nothing is waiting on approval for this
+  channel as of this run.
+
 ## 2026-12-18 (scheduled run) — "The Bunny Who Worried There Wasn't Enough Love" (story 14) PRODUCED, staged, dispatched for approval
 - STEP 1: re-checked publish status first. No new publish since the 12/17 note — F&F's "The
   Flying Dutchman" run (50118073578, dispatched 12/17) is still `waiting` on Katie's GitHub

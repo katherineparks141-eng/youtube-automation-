@@ -1,5 +1,14 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-21 (scheduled run) — STEP 1 check: post 13 and both Shorts confirmed PUBLISHED
+- Post 13 "The Flying Dutchman" (run 50118073578, dispatched 12/17): upload succeeded 12/19 but
+  the first post-upload read 404'd, so the run itself failed and opened issue #21 before writing
+  a result file; `verify()` got an 8-retry fix and the result file was added by hand that day
+  (commit `2b7d924`, issue #21 closed). Confirmed live public: https://youtu.be/sgc7lbNNqRw.
+- Shorts 01 (Flannan Isles hook test) and 02 (Dutchman teaser) both approved by Katie in chat
+  12/19 and published via runs 50575750326 / 50575984165 (both success): https://youtu.be/g29CFkJE6WM,
+  https://youtu.be/hM5Ae8C4UEA. Nothing is waiting on approval as of this run.
+
 ## 2026-12-17 (scheduled run) — "The Flying Dutchman" PRODUCED, staged, dispatched for approval
 - STEP 1: re-checked publish status first. `gh run list --workflow publish.yml --limit 10`: latest
   run (`49605014356`, Sleepy Meadow 13, dispatched 12/15) completed success — already confirmed
