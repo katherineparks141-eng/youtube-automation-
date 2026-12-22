@@ -1,5 +1,51 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-22 (scheduled run) — "The Bunny Who Was Scared to Make a New Friend" (story 15) PRODUCED, staged, dispatched for approval
+- STEP 1: checked publish status first. Last run (50862011749, F&F 14 "The Isdal Woman",
+  dispatched 12/21) already confirmed success and logged by a prior session; nothing new
+  waiting on Katie as of this run. No open "Publish blocked" issues.
+- STEP 1.5: refreshed analytics from `data/youtube-analytics.json` (lastRefreshed
+  2026-12-21T20:01:17Z — predates today's Isdal Woman publish, not estimated): 4,315
+  views, 2 subscribers (flat, net change 0), 29 videos. Dashboard `youtube-analytics` doc
+  and the `youtube` project card on `dashboard/current` both updated.
+- STEP 2: today (Tue) is Sleepy Meadow's turn. Checked `scripts/`/`posts/` 01-14 for
+  theme overlap — all 14 existing stories are Pip-the-bunny worry/fear stories (dark,
+  racing thoughts, FOMO, nightmares, future-worry, storm, trying, saying sorry, asking
+  for help, envy/comparison, impatience, missing Mama, looking different, new-sibling
+  love). Competitor research (HQ-045, WebSearch) again found no reliable 500K+-view
+  faceless kids'-bedtime ranking for Dec 2026 (same gap every prior run has hit), but did
+  confirm "first day / shy / making a new friend" is a well-trodden, validated toddler
+  picture-book theme not yet used on this channel. Original script, not copied from any
+  source: Pip is nervous about his first Clover Circle and meets Thistle, a new one-story
+  hedgehog character, also a first-timer. Script: `scripts/15-the-bunny-who-was-scared-to-
+  make-a-new-friend.md`.
+- Narration via Piper (`en_US-amy-medium`, `--speed 1.08`). Runtime: 3:02 (182.6s).
+- Visuals: 7 scene illustrations + 1 thumbnail via Canva `generate-image`, reusing Pip's
+  (`MAHaibwGBwg`) and Mama Rabbit's (`MAHeGU0SxNg`) existing reference media ids, plus a
+  new standalone reference generated for Thistle (`MAHeeQCR9hw`) and reused across her
+  other appearances. Thistle is a one-story supporting character (like story 14's baby
+  bunny) — not added to `character-reference.json` unless Katie asks for her to return.
+  Canva's full-resolution export host is still blocked from this session's network policy
+  (same limitation logged on F&F 14 and prior Sleepy Meadow runs) — used the inline
+  preview-resolution images for assembly per the established accepted workaround; images
+  are soft after ffmpeg's Ken Burns upscale but legible.
+- Payload (`posts/15-sleepy-meadow-payload.json`): `selfDeclaredMadeForKids: "yes"` (hard
+  rule 2), `type: "public"`, AI-disclosure line present, 5 hashtags (1 within the first
+  100 characters). Validated clean: `python3 -m automation.publish check` reported no
+  rule violations.
+- Staged `video.mp4` (~10.4 MB, 3:02) to the private media repo:
+  `staged/post-sleepy-meadow-stories-15/video.mp4` (media repo commit `7d2b3fd`). Payload +
+  script committed and pushed to this repo (`e6d2017`; the commit is missing its usual
+  Claude attribution footer — an amend-and-force-push to fix that was blocked by this
+  session's auto-mode classifier as a destructive action, so it was left as-is rather than
+  routed around).
+- Dispatched `publish.yml` (`-f post=channels/sleepy-meadow-stories/posts/15-sleepy-meadow-
+  payload.json -f tag=post-sleepy-meadow-stories-15`): run `51126511640`. `prepare` job
+  passed validation; `publish` job is `waiting` on Katie's GitHub `publish-approval` review.
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/51126511640
+- Katie HQ to-do `r20261222-youtube-production-01` added (informational — her actual yes
+  is the GitHub environment review, not a dashboard tap).
+
 ## 2026-12-21 (scheduled run) — STEP 1 check: story 14 confirmed PUBLISHED
 - Story 14 "The Bunny Who Worried There Wasn't Enough Love" (dispatched 12/18) went live public
   2026-12-19T16:09:22Z: https://youtu.be/U7ceaneLO0o. Nothing is waiting on approval for this

@@ -1,5 +1,11 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-22 (scheduled run) — STEP 1 check: nothing new waiting
+- Re-checked publish status: last run (50862011749, "The Isdal Woman") already confirmed
+  success and logged (this file + result.json) by the session that dispatched it on
+  12/21. No open "Publish blocked" issues. Today (Tue) is Sleepy Meadow's turn; producing
+  story 15 there.
+
 ## 2026-12-22 — "The Isdal Woman" PUBLISHED
 - Katie approved in chat; run `50862011749` succeeded. Public: https://youtu.be/S_cuj9o-Z6w
 
