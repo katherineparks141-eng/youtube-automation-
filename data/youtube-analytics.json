@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-21T20:01:17+00:00",
+  "lastRefreshed": "2026-12-22T17:48:58+00:00",
   "channel": {
     "subscribers": 2,
-    "totalViews": 4315,
-    "videoCount": 29
+    "totalViews": 4316,
+    "videoCount": 30
   },
   "perVideo": [
     {
@@ -92,7 +92,16 @@
       "channel": "forgotten-and-found",
       "videoId": "sgc7lbNNqRw",
       "privacy": "public",
-      "views": 19,
+      "views": 20,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "The Isdal Woman: The \"Unbreakable Code\" That Was Actually Solved in Days",
+      "channel": "forgotten-and-found",
+      "videoId": "S_cuj9o-Z6w",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
