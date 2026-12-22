@@ -1,3 +1,7 @@
+## 2026-12-22 09:00 · F&F 14 published, repo tidied
+**Done:** Katie approved in chat; run 50862011749 published "The Isdal Woman" public: https://youtu.be/S_cuj9o-Z6w (oEmbed confirmed). HQ to-do r20261221-youtube-production-01 ticked. Old Shorts drafts and review stamps moved to `~/youtube-automation-archive/2026-12-22/shorts-drafts/`; stale worktree epic-benz-cd8239 removed; `.claude/` and `shorts-drafts/` now gitignored.
+**Next:** nothing is waiting on approval.
+
 ## 2026-12-19 22:50 · Shorts published
 **Done:** Katie said "yes to both" in chat; both Shorts went out through `publish.yml` (staged in the media repo, each run's approval given on her chat yes). Short 01 hook test (Flannan Isles): https://youtu.be/g29CFkJE6WM. Short 02 Dutchman teaser: https://youtu.be/hM5Ae8C4UEA. Both public, made-for-kids no. Result files in `channels/forgotten-and-found/shorts/`; `publish.yml` now also records `shorts/*.result.json`.
 **Next:** hook test clock starts 12/19 (Short 01). Pull views at 48 h and 7 days; publish at least 3 more F&F Shorts with ordinary hooks, then compare (plan in the entry below). Blender (HQ-032) installed on her yes and tested: works, but plain-looking; see `research/blender-python-test.md` and `pipeline/blender_scene_test.py`.

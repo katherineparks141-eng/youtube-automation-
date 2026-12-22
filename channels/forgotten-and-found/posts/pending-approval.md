@@ -1,5 +1,8 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-22 — "The Isdal Woman" PUBLISHED
+- Katie approved in chat; run `50862011749` succeeded. Public: https://youtu.be/S_cuj9o-Z6w
+
 ## 2026-12-21 (scheduled run) — "The Isdal Woman" PRODUCED, staged, dispatched for approval
 - Pillar counts going in: UU 4, FH 4, LP 3, SB 2 (target 35/25/25/15) — UU most underweighted;
   picked a fresh UU topic not yet covered. Competitor research (WebSearch, per CLAUDE.md
