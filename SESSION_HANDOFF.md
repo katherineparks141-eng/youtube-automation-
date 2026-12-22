@@ -1,7 +1,7 @@
 ## 2026-12-22 09:00 · F&F 14 published, repo tidied
 **Done:** Katie approved in chat; run 50862011749 published "The Isdal Woman" public: https://youtu.be/S_cuj9o-Z6w (oEmbed confirmed). HQ to-do r20261221-youtube-production-01 ticked. Old Shorts drafts and review stamps moved to `~/youtube-automation-archive/2026-12-22/shorts-drafts/`; stale worktree epic-benz-cd8239 removed; `.claude/` and `shorts-drafts/` now gitignored.
 **Decided by Katie:** "Clean up everything and approve publishing".
-**Next:** pull Short 01 views (48 h done passing on 12/21, 7 days on 12/26); publish 3 more F&F Shorts with ordinary hooks to compare.
+**Next:** pull Short 01 views (48 h pull was due 12/21, no record of it; 7-day pull due 12/26); publish 3 more F&F Shorts with ordinary hooks to compare.
 **Waiting on:** Katie: `lessac` voice license before monetizing.
 **Branch/uncommitted:** main · 0 uncommitted · 0 unpushed · runs to check: none
 
