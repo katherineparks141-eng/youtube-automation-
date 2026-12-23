@@ -6,7 +6,8 @@
   `post-forgotten-and-found-15` (video + thumbnail).
 - **Production routine: don't make, change or dispatch number 15.** Your next Forgotten & Found number is 16.
 - Start the publish run on 12/28, not earlier: GitHub runs one publish at a time, so a waiting run would block the videos
-  before it. It has to be started by Katie or by a session or task she OKs for it. Not started yet.
+  before it. A one-time task Katie OKd (youtube-publish-15-dec28, on her Mac)
+  starts it on 12/28 at 12:00 PM ET.
 
 ## 2026-12-22 (scheduled run) — STEP 1 check: nothing new waiting
 - Re-checked publish status: last run (50862011749, "The Isdal Woman") already confirmed
