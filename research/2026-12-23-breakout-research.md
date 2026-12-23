@@ -138,7 +138,7 @@ Read from captions, chapters and picture-change measurements. Notes only; no tra
 
 The combined outline is in `docs/FF_SCRIPT_TEMPLATE.md`.
 
-## 6. Proposed rule changes (NOT applied, waiting for Katie's yes)
+## 6. The 16 rule changes (applied 2026-12-23, Katie said yes to all of them)
 
 ### Both channels
 1. **Thumbnail upload.** Add a thumbnail step to `automation/youtube.py` and `automation/publish.py`, and make the validator refuse a post with no thumbnail file. YouTube may require the channel to be phone-verified for custom thumbnails; not checked.

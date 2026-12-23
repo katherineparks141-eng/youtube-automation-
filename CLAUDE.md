@@ -48,7 +48,7 @@ file is the *execution* rules, that doc is the *strategy*. Keep both in sync.
 ## Automation (2026-11-09)
 
 Publishing moved to GitHub Actions + direct YouTube API. Routine: produce, commit payload,
-commit `video.mp4` as `staged/post-<channel>-<NN>/video.mp4` in the PRIVATE repo `youtube-automation-media` (never a public repo), run `gh workflow run publish.yml -f
+commit `video.mp4` **and `thumbnail.jpg`** to `staged/post-<channel>-<NN>/` in the PRIVATE repo `youtube-automation-media` (never a public repo; a long video with no thumbnail is refused), run `gh workflow run publish.yml -f
 post=<payload> -f tag=<tag>`. Katie's approval is the `publish-approval` environment
 review on GitHub, not a dashboard tap. Never run `--yes` or publish any other way. See
 `docs/AUTOMATION.md`. The Postiz/dashboard sections below are legacy until setup is done.
@@ -76,39 +76,71 @@ generation time still comfortably supports 2/week per channel before pushing fur
 
 ## Production pipeline (per video)
 
-1. **Research + script** — Claude writes a timestamped script with visual notes per
-   beat. History videos (Forgotten & Found) cite every source at the bottom. Kids videos
-   (Sleepy Meadow) keep a consistent original-character model described explicitly.
-   **Competitor research comes first (Katie, 2026-12-09, HQ-045), before drafting:**
-   pull this month's 500K+ view faceless videos in the channel's niche (history/folklore
-   for Forgotten & Found; kids' bedtime stories for Sleepy Meadow), get their transcripts
-   with the `watch` / `video-link-watch` skill, and note what hooks, structure and facts
-   work. Then write a better ORIGINAL script: new hook, updated facts, better story.
-   Never copy or clone a transcript, and every other rule here (sources, no IP) still
-   applies. After a long video is made, cut it into Shorts / TikTok / Reels clips that
-   point back to the long video. (Higgsfield is explicitly excluded from this step.)
+(Steps 1 to 4 rewritten 2026-12-23 with Katie's yes. Why: `research/2026-12-23-breakout-research.md`.)
+
+1. **Research + script.** History videos (Forgotten & Found) cite every source at the bottom. Kids
+   videos (Sleepy Meadow) keep a consistent original-character model described explicitly.
+   **Research comes first (Katie, 2026-12-09, HQ-045), before drafting:** look at small, new
+   channels in the niche that recently got far more views than their size, not at marketing blogs.
+   Use yt-dlp search, not WebSearch:
+   `yt-dlp --flat-playlist --no-warnings --playlist-items 1-15 --print "%(view_count)s | %(duration_string)s | %(channel)s | %(title)s" "https://www.youtube.com/results?search_query=<terms>"`.
+   Read a winner's transcript with the `watch` / `video-link-watch` skill when it opens. If YouTube
+   refuses, don't work around it: use the research file, and say so in the log.
+   Copy the pattern, never the words: new hook, own facts, better story. Never invent a view count.
+   After a long video is made, cut it into Shorts / TikTok / Reels clips that point back to it.
+   (Higgsfield is explicitly excluded from this step.)
+   - **Forgotten & Found:** follow `docs/FF_SCRIPT_TEMPLATE.md` for every script. 8 to 9 minutes,
+     about 1,550 to 1,700 words. No "By the end of this video" block. One comment question near the middle.
+   - **Sleepy Meadow:** 8 to 13 minutes. Don't start every title with "The Bunny Who…": change the
+     animal, what they want, and the season. Original characters only.
+   - **Sleepy Meadow, once a month:** one long, low-stimulation compilation joined from finished
+     stories, 25 to 60 minutes. It takes the place of that channel's video on the first Friday of the
+     month, once enough finished stories pass today's picture and sound checks. Leave out stories
+     01-03 (old Pip design) and any story made from preview-size pictures. YouTube only takes videos
+     over 15 minutes from a phone-verified channel, and the 95 MB staging limit still applies.
+     Join the finished files with ffmpeg, then run `preflight.py video` and `preflight.py thumb`.
 2. **Narration — free, offline, no API cost.** Piper TTS, installed via
    `pip install piper-tts`. Voice models already set up:
    - Forgotten & Found → `en_US-lessac-medium` (calm, measured male narrator)
    - Sleepy Meadow → `en_US-amy-medium` (warm female narrator)
    Voice models download once from Hugging Face (`rhasspy/piper-voices`) — see
-   `pipeline/setup_tts_voices.sh`. Generate with `pipeline/generate_narration.py`.
+   `pipeline/setup_tts_voices.sh`. Generate with `pipeline/generate_narration.py ... --timings timings.json`.
+   **Then measure it before making a single picture:**
+   `python3 pipeline/preflight.py length <channel> timings.json`. Too short means add story to the
+   script and run it again. Never stretch it with silence or slower speech.
    (Narration stays on Piper always — neither Runway nor Higgsfield can generate speech
    on a free plan, and Katie decided Nov 1, 2026 not to pay to unlock either for this.)
-3. **Visuals — Canva's `generate-image` tool is the primary source**, not plan-gated.
-   For any recurring character (e.g. Pip the bunny), generate one reference image first,
-   then pass its Canva media id as `imageReferences` on every subsequent image of that
-   character for visual consistency.
-   **Runway's free-tier image models (nano-banana-pro, seedream-5-pro, gen-4, etc.) are a
-   secondary source** — Katie has ~530 leftover credits there and image generation
-   (unlike speech/video) isn't plan-gated on Runway's free tier, so it's worth spending
-   those down before they expire/she cancels, rather than leaving them unused. Higgsfield
-   is NOT used for visuals or narration going forward (see "Open items" — image gen is
-   blocked outright on its free plan and its audio credit allowance is too small to be
-   useful); drop it from the pipeline.
-4. **Assembly — ffmpeg, local, no cost.** Ken Burns pan/zoom per still, duration sliced
-   evenly across the image set to match total narration length, then muxed with the
-   narration track. Template in `pipeline/assemble_video.sh`.
+3. **Visuals: at least 1280 px of real picture across the frame.** Smaller ones are allowed only as a
+   small inset. `preflight.py shots` checks this.
+   - **Don't use Canva `generate-image` as the main source.** Here it only returns 112 to 198 px
+     previews, which is why the old videos look blurry.
+   - **Forgotten & Found:** real public-domain photos, maps and documents first (Library of Congress,
+     Internet Archive book plates, Wikimedia Commons, National Archives). Check the rights line on
+     each one and list it in the description. `pipeline/make_map.py` draws maps from free Natural
+     Earth data. AI pictures only where no photo exists, always labeled "AI illustration" on screen.
+   - **Sleepy Meadow, and gaps in F&F: Runway image models, at 2K, on the credits Katie already has.**
+     Check the balance first (about 108 on 2026-12-23) and the cost before each batch. One 2K picture can
+     carry two or three shots with different crops. When the credits can't cover a video, stop and tell
+     Katie. Never buy more.
+   - For any recurring character (e.g. Pip the bunny), make one reference picture first and pass it on
+     every later picture of that character. Look at every AI picture before using it.
+   - Higgsfield is NOT used for visuals or narration (see "Open items").
+4. **Assembly — local, no cost: a shot list with its own timing.** `pipeline/assemble_shots.py SHOTS.json video.mp4`
+   changes each picture on the word it belongs to, adds the on-screen words, and mixes quiet music from
+   `pipeline/make_score.py` (made in code, no license needed; new seed for every video). The format is
+   explained at the top of `pipeline/shotlist.py`. Needs `pip install pillow numpy` and ffmpeg. A full
+   render takes several minutes, so run it in the background.
+   `pipeline/assemble_video.sh` (every picture held equally long) is the old way: don't use it.
+
+   | | Forgotten & Found | Sleepy Meadow |
+   |---|---|---|
+   | New picture | every 6 s or less on average | every 10 to 15 s, gentle movement (our judgment, not measured) |
+   | First 30 seconds | 8 pictures or more | 2 or more |
+   | On-screen words | names, dates, numbers; 4 words or fewer | rare and soft; 4 words or fewer |
+   | Music | quiet, with real silence at the turning point | `lullaby` mood, very quiet |
+
+   Before staging, run `python3 pipeline/preflight.py final SHOTS.json video.mp4 thumbnail.jpg`, fix
+   everything it prints, then watch the finished video from start to end.
 5. **Upload + preview — Postiz, via the shared script.**
    ```
    python3 ~/katie-hq/shared/postiz.py upload --project forgotten-and-found FILE.mp4
@@ -184,12 +216,18 @@ report. It's read-only reporting — no approval needed to refresh it.
 
 ## Packaging rules (titles, thumbnails, hashtags, tags, captions)
 
-- **Title + thumbnail must not repeat each other.** Thumbnail carries the emotional
-  hook, title carries the informational one.
+- **Every long video needs its own thumbnail file** (`thumbnail.jpg`, 1280x720, JPG or PNG, under
+  2 MB). It is staged next to `video.mp4`; the publisher uploads it and refuses a long video without it.
+- **Thumbnail:** one clear subject, 4 words or fewer, readable at phone size (shrink it to 168 px wide
+  and look). It never repeats the title: the thumbnail carries the feeling, the title carries the facts.
+- **Forgotten & Found titles:** people + a number + an outcome you need explained, with the name
+  someone would search for, 70 characters or fewer (the publisher refuses longer ones). Not the topic
+  name first with a colon.
+- **Sleepy Meadow titles:** not always "The Bunny Who…". Name the animal, the want or the season.
 - **Keep a consistent visual template per channel** (palette, art style, character
   model) so returning viewers recognize the video in-feed before reading anything.
-- **Sleepy Meadow specifically: keep thumbnails calm, not exaggerated.** Research on
-  kids-channel trust signals shows exaggerated/clickbait thumbnails on children's
+- **Sleepy Meadow thumbnails: one calm character and 2 to 4 soft words.** No shocked faces, no
+  arrows. Research on kids-channel trust signals shows exaggerated/clickbait thumbnails on children's
   content actively *hurt* recommendations — the opposite of adult-niche advice.
 - **Hashtags:** 3–5 in the description (one in the first 100 characters), 1–2 max in
   the title if any. Hard ceiling of 15 — YouTube may ignore all hashtags on a video past
@@ -342,4 +380,8 @@ hits this before assuming it's systemic.
   tier (unusable), while Runway's image models work on its free tier right now with
   ~530 leftover credits. **Decision: drop Higgsfield, use Canva (primary) + Runway
   (secondary, spend down the leftover credits) for visuals.** Revisit if Runway's free
-  tier changes or the credits run out.
+  tier changes or the credits run out. **Updated 2026-12-23 (Katie's yes):** Canva is no longer the
+  main source because it only returns preview-size pictures here. See pipeline step 3.
+- **Custom thumbnails and videos over 15 minutes need a phone-verified channel**
+  (youtube.com/verify). Nobody has checked whether "Katie Tuell" is verified. If it isn't, the video
+  still goes live, the thumbnail fails, and the publish workflow opens a GitHub issue saying so.

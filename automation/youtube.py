@@ -91,6 +91,22 @@ def upload(p, video_path, token):
     return json.loads(body)["id"]
 
 
+def set_thumbnail(video_id, thumb_path, token):
+    """Set the custom thumbnail. Costs 50 quota units. YouTube answers 403 "forbidden" when the
+    channel is not phone-verified (youtube.com/verify)."""
+    with open(thumb_path, "rb") as f:
+        data = f.read()
+    kind = "image/png" if data[:4] == b"\x89PNG" else "image/jpeg"
+    q = urllib.parse.urlencode({"videoId": video_id, "uploadType": "media"})
+    req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?{q}",
+                                 data=data, method="POST",
+                                 headers={"Authorization": f"Bearer {token}", "Content-Type": kind,
+                                          "Content-Length": str(len(data))})
+    _, _, body = _call(req)
+    if not json.loads(body).get("items"):
+        raise YouTubeError("noThumbnail", "YouTube accepted the picture but returned no thumbnail")
+
+
 def verify(video_id, p, token):
     """Independently re-read the video; never trust the upload response alone."""
     q = urllib.parse.urlencode({"part": "status,snippet", "id": video_id})

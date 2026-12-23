@@ -13,13 +13,17 @@ Playbook doc.
   should split into its own branded channel
 - **Made for kids:** No
 - **Mandatory in every description:** AI-disclosure line + full source list
+- **Every long video (Katie, 2026-12-23):** `docs/FF_SCRIPT_TEMPLATE.md`; title = people + number +
+  open outcome, 70 characters or fewer; a new picture every 6 seconds or less and 8 or more in the
+  first 30 seconds; real public-domain photos first; one comment question near the middle; its own
+  thumbnail with one subject and 4 words or fewer.
 
 ## Shorts queue and test notes
 
-- **Script research (HQ-045):** before drafting any script, pull this month's 500K+ view
-  faceless history/folklore videos, get transcripts with the `watch` / `video-link-watch`
-  skill, then write a better ORIGINAL script (never copy a transcript). Cut each long
-  video into Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
+- **Script research (HQ-045, updated 2026-12-23):** before drafting, use yt-dlp search on small,
+  new history channels whose recent videos got far more views than their size, then write a better
+  ORIGINAL script (never copy a transcript). Cut each long video into Shorts/TikTok/Reels clips that
+  point back to it. See CLAUDE.md pipeline step 1.
 - **Hook test (HQ-043, Katie approved 2026-12-09):** no Short is queued in this repo yet
   (all 10 posts so far are long-form). The NEXT Forgotten & Found Short that is not yet
   made or published must use the hook **"can't believe people are still gatekeeping

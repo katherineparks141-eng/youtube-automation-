@@ -1,5 +1,5 @@
 # Approval-gated publish. The routine dispatches this with a post path and the tag of its
-# video (staged/<tag>/video.mp4 in the private media repo). Job 1 validates and prints exactly what would go live. Job 2 uses
+# video and thumbnail (staged/<tag>/video.mp4 + thumbnail.jpg in the private media repo). Job 1 validates and prints exactly what would go live. Job 2 uses
 # the `publish-approval` environment, which requires Katie's review (GitHub mobile works),
 # re-checks the content hash, then uploads and verifies. No LLM classifier in the loop.
 name: publish
@@ -32,9 +32,12 @@ jobs:
       - name: Validate and summarize
         id: check
         run: |
-          python3 -m automation.publish check "${{ inputs.post }}" media/video.mp4 | tee summary.txt
+          set -o pipefail   # a rule violation must stop here, not after Katie is asked to approve
+          python3 -m automation.publish check "${{ inputs.post }}" media/video.mp4 --thumb media/thumbnail.jpg | tee summary.txt
           echo "hash=$(tail -1 summary.txt)" >> "$GITHUB_OUTPUT"
-          { echo '### Review before approving'; echo '```'; cat summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '### Review before approving'
+            echo "Look at the picture and video first (private): https://github.com/katherineparks141-eng/youtube-automation-media/tree/HEAD/staged/${{ inputs.tag }}"
+            echo; echo '```'; cat summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
   publish:
     needs: prepare
@@ -61,7 +64,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           set +e
-          python3 -m automation.publish publish "${{ inputs.post }}" media/video.mp4 --hash "${{ needs.prepare.outputs.hash }}"
+          python3 -m automation.publish publish "${{ inputs.post }}" media/video.mp4 --thumb media/thumbnail.jpg --hash "${{ needs.prepare.outputs.hash }}"
           echo "code=$?" >> "$GITHUB_OUTPUT"
           exit 0
       - name: Record result in repo (read by the routine and analytics)
@@ -72,6 +75,11 @@ jobs:
           find channels -name '*.result.json' -print0 | xargs -0 git add
           git commit -m "Record publish result for ${{ inputs.post }}" || exit 0
           git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"
+      - name: Alert if the video is live but its thumbnail was not set
+        if: steps.pub.outputs.code == '0' && startsWith(steps.pub.outputs.thumbnail, 'failed')
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh issue create --title "Thumbnail not set: ${{ inputs.post }}" --body "The video is live (https://youtu.be/${{ steps.pub.outputs.video_id }}) but YouTube refused the thumbnail (${{ steps.pub.outputs.thumbnail }}). If it says forbidden, the channel needs phone verification at youtube.com/verify. Then add staged/${{ inputs.tag }}/thumbnail.jpg by hand in YouTube Studio. Do not publish the video again."
       - name: Alert on non-success
         if: steps.pub.outputs.code != '0'
         env: { GH_TOKEN: "${{ github.token }}" }

@@ -1,0 +1,10 @@
+{
+  "note": "Videos that went live before publish.yml wrote result files. Ids read from the channel's public video list on 2026-12-23. Sleepy Meadow 03 is not on the public list, so it has no entry.",
+  "videos": [
+    {"channel": "forgotten-and-found", "title": "The Bell Witch of Tennessee: What Actually Happened", "privacy": "public", "videoId": "TZ7f0baiW5M"},
+    {"channel": "forgotten-and-found", "title": "The Lost Colony of Roanoke: Every Theory, Ranked", "privacy": "public", "videoId": "EoqGeKMZaR8"},
+    {"channel": "forgotten-and-found", "title": "The Dancing Plague of 1518: When a City Danced Itself to Death", "privacy": "public", "videoId": "FyA9RCU578w"},
+    {"channel": "sleepy-meadow-stories", "title": "The Bunny Who Was Afraid of the Dark | A Sleepy Meadow Bedtime Story", "privacy": "public", "videoId": "RncEVyuAS_0"},
+    {"channel": "sleepy-meadow-stories", "title": "The Bunny Who Counted the Stars | A Sleepy Meadow Bedtime Story", "privacy": "public", "videoId": "K1Uysw-7vTs"}
+  ]
+}

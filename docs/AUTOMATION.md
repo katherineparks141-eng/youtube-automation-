@@ -4,10 +4,10 @@ Implements `REBUILD_SPEC.md` on GitHub Actions + the direct YouTube Data API (no
 no Mac bridge, no auto-mode classifier at publish time).
 
 **Split of work**
-- **Produce** (script, Piper, Canva/Runway images, ffmpeg): the scheduled Claude routine, per
-  `CLAUDE.md`. Canva is an MCP tool, so this step stays in Claude. Output: payload JSON
-  committed to `channels/<ch>/posts/`, video committed to the private media repo as
-  `staged/post-<channel>-<NN>/video.mp4`.
+- **Produce** (script, Piper, public-domain photos and Runway images, shot list, ffmpeg): the scheduled Claude routine, per
+  `CLAUDE.md`. Runway is an MCP tool, so this step stays in Claude. Output: payload JSON
+  committed to `channels/<ch>/posts/`; video and thumbnail committed to the private media repo as
+  `staged/post-<channel>-<NN>/video.mp4` and `thumbnail.jpg`.
 - **Approve + publish**: `.github/workflows/publish.yml`. Routine dispatches it
   (`gh workflow run publish.yml -f post=<payload> -f tag=<tag>`). Job 1 prints exactly what
   would go live. Job 2 waits on the `publish-approval` environment (Katie approves in
@@ -17,6 +17,13 @@ no Mac bridge, no auto-mode classifier at publish time).
 **Enforced in code** (`automation/rules.py`, tested): made-for-kids per channel, AI
 disclosure, sources for history, no credentialed-advice wording, hashtag limits, destination
 allow-list. The API call also sets `containsSyntheticMedia`.
+
+**Thumbnails (2026-12-23):** a long video with no `thumbnail.jpg` (1280x720, JPG or PNG, under 2 MB) is
+refused in job 1, before Katie is asked. Shorts may skip it. The approval hash covers the picture,
+so swapping it after review stops the publish. After the upload the publisher sets it on YouTube. If
+YouTube refuses the picture, the video stays live, `<payload>.result.json` says `"thumbnail": "failed: …"`,
+and an issue opens. "forbidden" most likely means the channel isn't phone-verified (youtube.com/verify).
+Fix it by hand in Studio; never publish the video twice.
 
 **Failure handling** (`automation/youtube.py`): `quotaExceeded` -> exit 75, issue opened, retry
 after midnight Pacific. `uploadLimitExceeded` -> human. Rate throttles -> backoff retry.
@@ -43,10 +50,10 @@ Videos live in the private repo `katherineparks141-eng/youtube-automation-media`
 personal access token limited to that one repo, permission Contents: read-only. Create it at
 github.com/settings/personal-access-tokens/new, then run (it prompts, hidden):
 `gh secret set MEDIA_TOKEN --repo katherineparks141-eng/youtube-automation-`
-Routine upload: commit `staged/post-<ch>-<NN>/video.mp4` to that repo and push (under 95 MB; GitHub's hard limit is 100 MB).
+Routine upload: commit `staged/post-<ch>-<NN>/video.mp4` and `thumbnail.jpg` to that repo and push (under 95 MB; GitHub's hard limit is 100 MB).
 Cloud routine sessions get HTTP 403 on creating releases, so releases are no longer used for new
 videos. `automation/fetch_video.sh` reads the staged file and falls back to a release for old tags.
 
 ## How the routine and the code talk
-- Routine -> code: commits the payload, uploads `video.mp4` to the private media repo, starts `publish.yml`.
-- Code -> routine: `publish.yml` commits `<payload>.result.json` (video id, URL, time) after a verified upload; `analytics.yml` commits `data/youtube-analytics.json` daily. The routine reads both from the repo. Failures open a GitHub issue.
+- Routine -> code: commits the payload, uploads `video.mp4` and `thumbnail.jpg` to the private media repo, starts `publish.yml`.
+- Code -> routine: `publish.yml` commits `<payload>.result.json` (video id, URL, time) after a verified upload; `analytics.yml` commits `data/youtube-analytics.json` daily (long videos, Shorts, and the older ones listed in `data/older-videos.json`). The routine reads both from the repo. Failures open a GitHub issue.

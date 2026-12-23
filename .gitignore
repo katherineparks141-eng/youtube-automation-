@@ -27,3 +27,6 @@ node_modules/
 # Local session state
 .claude/
 shorts-drafts/
+
+# Finished videos, thumbnails and their working files, kept on the Mac only
+finished/

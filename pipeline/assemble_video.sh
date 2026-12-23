@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OLD WAY, kept for reference. New videos use assemble_shots.py (CLAUDE.md, pipeline step 4).
 # Assemble a Ken-Burns-style video from a folder of stills + one narration track.
 # No paid tools — ffmpeg only.
 #
