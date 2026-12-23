@@ -14,8 +14,8 @@ Playbook doc.
 - **Thumbnails:** keep calm and true-to-content, not exaggerated — kids-channel trust
   signal research shows exaggerated thumbnails actively hurt recommendations here,
   unlike in most adult niches.
-- **Character consistency:** generate one reference image per character, then pass its
-  Canva media id as `imageReferences` on every later image of that character.
+- **Character consistency:** make one reference picture per character at full size, then pass it
+  as the reference on every later picture of that character. Nothing under 1280 px wide.
 - **Pip redesign (Katie, 2026-11-10):** the old look (brown bunny, blue top, burrow with
   round window, lantern, basket) was too close to Peter Rabbit. Use only the new design in
   `character-reference.json`, and check every image against its `doNot` list. Stories 01-03
@@ -23,7 +23,16 @@ Playbook doc.
 
 ## Script research (HQ-045, Katie approved 2026-12-09)
 
-Before drafting a story, pull this month's 500K+ view faceless kids' bedtime-story videos,
-get transcripts with the `watch` / `video-link-watch` skill, then write a better ORIGINAL
-story (new hook, better arc; original characters only, never copy a transcript). Cut the
-long video into Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
+Before drafting a story, use yt-dlp search on small, new bedtime-story channels whose recent
+videos got far more views than their size, then write a better ORIGINAL story (new hook, better
+arc; original characters only, never copy a transcript). Cut the long video into
+Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
+
+## Story and picture rules (Katie, 2026-12-23)
+
+- Stop starting every title with "The Bunny Who…". Change the animal, what they want, and the season.
+- 8 to 13 minutes a story, measured from the real narration. Add story, never silence.
+- Once a month, one long low-stimulation compilation from finished stories (25 to 60 minutes).
+  Leave out stories 01-03 (old Pip design) and any made from preview-size pictures.
+- A new picture every 10 to 15 seconds with gentle movement. That pace is our judgment, not measured.
+- Thumbnail: one calm character and 2 to 4 soft words. No shocked faces, no arrows.

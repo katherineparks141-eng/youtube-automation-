@@ -12,12 +12,17 @@ from automation import youtube
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def published():
-    out = []
-    for f in sorted(ROOT.glob("channels/*/posts/*.result.json")):
-        r = json.loads(f.read_text())
-        if r.get("videoId"):
-            out.append(r)
+def published(root=ROOT):
+    """Every video we know is live: long videos, Shorts, and the few from before result files."""
+    out, seen = [], set()
+    older = root / "data" / "older-videos.json"
+    rows = [(r, "long") for r in json.loads(older.read_text())["videos"]] if older.exists() else []
+    for folder, kind in (("posts", "long"), ("shorts", "short")):
+        rows += [(json.loads(f.read_text()), kind) for f in sorted(root.glob(f"channels/*/{folder}/*.result.json"))]
+    for r, kind in rows:
+        if r.get("videoId") and r["videoId"] not in seen:
+            seen.add(r["videoId"])
+            out.append({**r, "format": kind})
     return out
 
 
@@ -33,7 +38,7 @@ def build(videos, video_stats, channel):
     for v in videos:
         s = video_stats.get(v["videoId"])
         per.append({"title": v["title"], "channel": v["channel"], "videoId": v["videoId"],
-                    "privacy": v["privacy"],
+                    "privacy": v["privacy"], "format": v.get("format", "long"),
                     "views": int(s["viewCount"]) if s else None,
                     "likes": int(s["likeCount"]) if s and "likeCount" in s else None,
                     "comments": int(s["commentCount"]) if s and "commentCount" in s else None})

@@ -1,5 +1,7 @@
 # Scheduled routine prompt (new publish flow)
 
+Updated 2026-12-23: research, repeat check, pictures, shot list, length check and thumbnail (16 rule changes, Katie's yes).
+
 Paste this as the prompt of the routine "YouTube automation — video production v2 (4/week)" (trigger trig_012ew37Hpa53gcRdTRL4TZ3q; has both repos attached. The old trigger trig_01Cqhoxe6NxbohqsMRQrPLgb is paused). Needs: `gh` in the routine session with write access to the private repo `youtube-automation-media` and workflow dispatch on this repo.
 
 ---
@@ -24,15 +26,22 @@ STEP 1.5 — Refresh the dashboard analytics from the repo (read-only, no approv
 
 STEP 2 — Decide which channel is due today and produce ONE new video end-to-end.
 - Forgotten & Found posts Monday and Thursday; Sleepy Meadow Stories posts Tuesday and Friday. Check today's weekday.
-- Check that channel's `scripts/` and `posts/` folders so you don't repeat a topic or title.
-- Research before drafting (HQ-045): pull this month's 500K+ view faceless videos in that niche, get transcripts with the `watch` / `video-link-watch` skill, then write a better ORIGINAL script (new hook, updated facts, better story). Never copy or clone a transcript. After the long video is made, plan Shorts/TikTok/Reels clips that point back to it. Do not use Higgsfield.
-- Follow CLAUDE.md's production pipeline exactly: script with sources (F&F) or original-character story (Sleepy Meadow) → Piper narration (free, always — never Higgsfield or Runway for speech, both are plan-gated on free tier) → visuals via Canva `generate-image` (primary) plus Runway's free-tier image models (nano-banana-pro, seedream-5-pro, etc. — secondary, spend down Katie's ~530 leftover credits; never Higgsfield for visuals, it's dropped) plus one dedicated thumbnail → ffmpeg assembly (`pipeline/assemble_video.sh`) → title/description (AI-disclosure line mandatory; F&F also needs full source citations)/hashtags/tags per the packaging rules.
+- Check that channel's `scripts/`, `posts/`, `drafts/` and `shorts/` folders so you don't repeat a topic, title or number. A topic in `drafts/` is taken: never make it, publish it or give away its number.
+- Research before drafting (HQ-045): read `research/2026-12-23-breakout-research.md` first. Then `pip install yt-dlp` and use its search (command in CLAUDE.md pipeline step 1) to find small, new channels in that niche whose recent videos got far more views than their size. Don't use WebSearch for this: it returns marketing blogs. If YouTube refuses yt-dlp, don't work around it: use the research file and say so. Copy the pattern, never the words. Then write a better ORIGINAL script. After the long video is made, plan Shorts/TikTok/Reels clips that point back to it. Do not use Higgsfield.
+- Follow CLAUDE.md's production pipeline steps 1 to 4 exactly, in this order:
+  1. Script. Forgotten & Found: `docs/FF_SCRIPT_TEMPLATE.md`, 8 to 9 minutes, every fact sourced, no "By the end of this video" block, one comment question near the middle. Sleepy Meadow: original characters, 8 to 13 minutes, title not starting with "The Bunny Who" every time. First Friday of the month: the long compilation instead, if enough finished stories pass today's checks (see CLAUDE.md).
+  2. Narration with Piper (free, always; never Higgsfield or Runway for speech), using `--timings timings.json`. Then `python3 pipeline/preflight.py length <channel> timings.json`. Too short = add story and redo it. No pictures until this passes.
+  3. Pictures at least 1280 px wide. Never Canva `generate-image` as the main source (it returns 112 to 198 px previews). F&F: real public-domain photos first, then Runway 2K images labeled "AI illustration". Sleepy Meadow: Runway 2K images with the character reference. Check the Runway balance and cost first. If the credits can't cover it, stop and report. Never buy credits.
+  4. Shot list, music and render: `pipeline/make_score.py`, then `pipeline/assemble_shots.py` (run it as a background Bash command, it takes several minutes). Don't use `pipeline/assemble_video.sh`.
+  5. `thumbnail.jpg`: 1280x720, under 2 MB, one clear subject, 4 words or fewer, readable at phone size, never repeating the title. Sleepy Meadow: one calm character, 2 to 4 soft words.
+  6. Title, description (AI-disclosure line mandatory; F&F also needs full source and picture citations), hashtags and tags per the packaging rules. F&F titles: people + number + open outcome, 70 characters or fewer.
+  7. `python3 pipeline/preflight.py final SHOTS.json video.mp4 thumbnail.jpg`. Fix everything it prints. Then look at frames from the whole video, start to end.
 - Save the script into that channel's `scripts/` folder.
 
 STEP 3 — Stage the video in PRIVATE storage (never a public repo, never Postiz).
 - Build the payload JSON per the existing examples in `channels/*/posts/` (Postiz-format fields are still used by the validator): correct `selfDeclaredMadeForKids` per channel, `"type": "public"`, AI-disclosure line, 3-5 hashtags, sources for Forgotten & Found. Save it as the next-numbered `channels/<channel>/posts/<NN>-<slug>-payload.json`.
-- Validate locally: `python3 -m automation.publish check <payload> <video.mp4>`. If it reports RULE VIOLATIONS, fix the payload and re-run; do not stage a video that fails.
-- Upload the video to the PRIVATE media repo by committing it (cloud sessions can't create GitHub Releases). It must be under 95 MB; if it is bigger, stop and report. In the `youtube-automation-media` checkout (cloned next to this repo): `mkdir -p staged/post-<channel>-<NN> && cp <video.mp4> staged/post-<channel>-<NN>/video.mp4 && git add staged && git commit -m "Stage post-<channel>-<NN>" && git push`. Never put the video in the public repo.
+- Validate locally: `python3 -m automation.publish check <payload> <video.mp4> --thumb <thumbnail.jpg>`. If it reports RULE VIOLATIONS, fix the payload and re-run; do not stage a video that fails.
+- Upload the video AND its thumbnail to the PRIVATE media repo by committing them (cloud sessions can't create GitHub Releases). It must be under 95 MB; if it is bigger, stop and report. In the `youtube-automation-media` checkout (cloned next to this repo): `mkdir -p staged/post-<channel>-<NN> && cp <video.mp4> staged/post-<channel>-<NN>/video.mp4 && cp <thumbnail.jpg> staged/post-<channel>-<NN>/thumbnail.jpg && git add staged && git commit -m "Stage post-<channel>-<NN>" && git push`. The publish run refuses a long video with no `thumbnail.jpg`. Never put the video or pictures in the public repo.
 - Commit and push the payload + script to `main` of `katherineparks141-eng/youtube-automation-`.
 
 STEP 4 — Ask Katie to approve on GitHub (the approval is the environment review, not a dashboard tap).
