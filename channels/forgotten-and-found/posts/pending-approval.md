@@ -1,5 +1,13 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-23 — 15, "5 People Landed on Wrangel Island in 1921. Only She Came Home." HELD FOR MONDAY 12/28
+- Katie said yes in chat to publishing this video, title and thumbnail on Monday 12/28. She still approves the run on GitHub.
+- Payload `posts/15-wrangel-island-ada-blackjack-payload.json`, script `scripts/15-wrangel-island-ada-blackjack.md`, staged as
+  `post-forgotten-and-found-15` (video + thumbnail).
+- **Production routine: don't make, change or dispatch number 15.** Your next Forgotten & Found number is 16.
+- Start the publish run on 12/28, not earlier: GitHub runs one publish at a time, so a waiting run would block the videos
+  before it. It has to be started by Katie or by a session or task she OKs for it. Not started yet.
+
 ## 2026-12-22 (scheduled run) — STEP 1 check: nothing new waiting
 - Re-checked publish status: last run (50862011749, "The Isdal Woman") already confirmed
   success and logged (this file + result.json) by the session that dispatched it on
