@@ -42,3 +42,26 @@
 **Flag for Katie:** the `lessac` voice (Forgotten & Found) is trained on recordings licensed for "Research Purposes only". Check before monetizing.
 **Next:** check the 12:30 run (`list_runs` on the routine, then `publish.yml` runs). Sleepy Meadow 04 video from last night was not saved; today's run makes a new one.
 **Branch/uncommitted:** main · runs to check: routine run 2026-11-10 12:30 ET
+
+## 2026-12-22 09:00 · F&F 14 published, repo tidied
+**Done:** Katie approved in chat; run 50862011749 published "The Isdal Woman" public: https://youtu.be/S_cuj9o-Z6w (oEmbed confirmed). HQ to-do r20261221-youtube-production-01 ticked. Old Shorts drafts and review stamps moved to `~/youtube-automation-archive/2026-12-22/shorts-drafts/`; stale worktree epic-benz-cd8239 removed; `.claude/` and `shorts-drafts/` now gitignored.
+**Decided by Katie:** "Clean up everything and approve publishing".
+**Next:** pull Short 01 views (48 h pull was due 12/21, no record of it; 7-day pull due 12/26); publish 3 more F&F Shorts with ordinary hooks to compare.
+**Waiting on:** Katie: `lessac` voice license before monetizing.
+**Branch/uncommitted:** main · 0 uncommitted · 0 unpushed · runs to check: none
+
+## 2026-12-19 22:50 · Shorts published
+**Done:** Katie said "yes to both" in chat; both Shorts went out through `publish.yml` (staged in the media repo, each run's approval given on her chat yes). Short 01 hook test (Flannan Isles): https://youtu.be/g29CFkJE6WM. Short 02 Dutchman teaser: https://youtu.be/hM5Ae8C4UEA. Both public, made-for-kids no. Result files in `channels/forgotten-and-found/shorts/`; `publish.yml` now also records `shorts/*.result.json`.
+**Next:** hook test clock starts 12/19 (Short 01). Pull views at 48 h and 7 days; publish at least 3 more F&F Shorts with ordinary hooks, then compare (plan in the entry below). Blender (HQ-032) installed on her yes and tested: works, but plain-looking; see `research/blender-python-test.md` and `pipeline/blender_scene_test.py`.
+**Watch out:** the old `.result.json` glob only covered `posts/`; fixed.
+**Watch out:** the old `.result.json` glob only covered `posts/`; fixed. Both Shorts confirmed live (oEmbed returns the right titles, author Katie Tuell). Script 12 header said "1920s poem"; corrected to 1912.
+
+## 2026-12-19 22:14 · Group E: Shorts drafts (HQ-043, HQ-040), skill review (HQ-057)
+**Done:** Two F&F Shorts drafted, **nothing uploaded, scheduled or published.** Short 01 (HQ-043): "Can't believe people are still gatekeeping this" Flannan Isles, 9:16, 43 s, cut from long-form post 12 (stills re-framed, new original script, captions burned in). Short 02 (HQ-040 free path): 12 s Flying Dutchman teaser from 3 Runway stills (21 leftover credits, no paid video). Both built by new `pipeline/make_short.py` (Piper + Pillow + ffmpeg, $0). Files: `channels/forgotten-and-found/shorts/` (script md, spec, payload); videos untracked in `~/youtube-automation/shorts-drafts/` (gitignored). HQ-057: read `Jakeschincariol/youtube-agent-skill` yt-script/yt-package/yt-retention/yt-edit: safe (stdlib only, no network), nothing worth installing now (`research/youtube-agent-skill-review.md`). HQ-032: blocked, Blender not installed (`research/blender-python-test.md`).
+**Review stamps:** `tiktok-reviewer` final: both videos and both payloads are **HOLD** (every check passes; only Katie's yes is missing). Stamps sit beside the files in `shorts-drafts/` (untracked). Short 01 first FAILED on an overstated "poem" claim; fixed ("likely inspired by a poem") and re-reviewed. Known soft spots: stills are upscaled/soft; two figures on the west landing look like they hold hands; `scripts/12` header says "1920s poem" but its body (and the Short) say 1912.
+**Compare-views plan (HQ-043):** no earlier F&F Shorts exist (all 13 posts are long-form), so there is nothing to compare Short 01 against yet. After Katie approves and Short 01 publishes: (1) log publish time in `shorts/01-...payload.result.json`; (2) at 48 h and 7 days pull views with `postiz.py analytics`/`automation/analytics.py`; (3) publish Short 02 (no hook phrase) and at least 2 more F&F Shorts with ordinary hooks; (4) when 3 other Shorts have 7 days of data, compare Short 01's 7-day views and average view % against the mean of those 3 (hook test = ahead by 25%+ on both); note the result here and in CHANNEL.md. Until 3 other Shorts exist this stays "no data".
+**Decided by Katie:** hook test approved 2026-12-09 (CHANNEL.md); YouTube budget $0.
+**Next:** Katie approves a Short (or not). To publish: stage `staged/post-forgotten-and-found-short-01/video.mp4` in the private media repo, set payload `date`/`type`, dispatch `publish.yml`, she approves the `publish-approval` review. Titles/descriptions use placeholder dates (12/22, 12/24).
+**Waiting on:** Katie: yes to a Short; yes to install Blender (HQ-032); `lessac` voice license before monetizing (Short narration uses it too).
+**Watch out:** `make_short.py` needs Python 3.11-3.14 with `piper-tts` + `pillow` (not 3.15). Canva `generate-image` only returns 112 px thumbnails here; use Runway stills. Short titles run 60-71 chars.
+**Branch/uncommitted:** claude/yt-ideas-e-dcc014 -> PR (merging cannot publish: `publish.yml` is manual-dispatch only; analytics.yml is a schedule that only reads)
