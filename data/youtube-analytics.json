@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-22T17:48:58+00:00",
+  "lastRefreshed": "2026-12-23T17:42:07+00:00",
   "channel": {
     "subscribers": 2,
-    "totalViews": 4316,
-    "videoCount": 30
+    "totalViews": 4320,
+    "videoCount": 31
   },
   "perVideo": [
     {
@@ -101,7 +101,7 @@
       "channel": "forgotten-and-found",
       "videoId": "S_cuj9o-Z6w",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0
     },
@@ -199,6 +199,15 @@
       "title": "The Bunny Who Worried There Wasn't Enough Love | A Sleepy Meadow Bedtime Story",
       "channel": "sleepy-meadow-stories",
       "videoId": "U7ceaneLO0o",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "title": "The Bunny Who Was Scared to Make a New Friend | A Sleepy Meadow Bedtime Story",
+      "channel": "sleepy-meadow-stories",
+      "videoId": "tc-G0-HqNNk",
       "privacy": "public",
       "views": 0,
       "likes": 0,
