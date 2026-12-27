@@ -1,8 +1,8 @@
 {
-  "lastRefreshed": "2026-12-26T16:44:44+00:00",
+  "lastRefreshed": "2026-12-27T17:14:40+00:00",
   "channel": {
     "subscribers": 2,
-    "totalViews": 4321,
+    "totalViews": 4323,
     "videoCount": 31
   },
   "perVideo": [
@@ -152,7 +152,7 @@
       "videoId": "sgc7lbNNqRw",
       "privacy": "public",
       "format": "long",
-      "views": 20,
+      "views": 24,
       "likes": 0,
       "comments": 0
     },
@@ -302,7 +302,7 @@
       "videoId": "hM5Ae8C4UEA",
       "privacy": "public",
       "format": "short",
-      "views": 9,
+      "views": 10,
       "likes": 1,
       "comments": 0
     }
