@@ -1,12 +1,13 @@
-## 2026-12-30 · Catch-up: Ada Blackjack live, thumbnail live, routine prompt fixed
-**Done:** Ada Blackjack (F&F 15) public since 12/30 19:09 UTC: https://youtu.be/wW3dt9j3l1Q, with its approved thumbnail (Katie phone-verified the channel; issue #32 closed). Live routine has the current prompt. `docs/CHECKLIST.md` created. Health score 31/100. Full list: `docs/CATCHUP-2026-12-30.md`. $0 spent.
-**Decided by Katie:** approved the Ada Blackjack publish on GitHub.
+## 2026-12-30 16:35 · Catch-up wrapped, two videos live
+**Done:** F&F 15 Ada Blackjack (https://youtu.be/wW3dt9j3l1Q) and F&F 16 Ross Sea party (https://youtu.be/et7BeKl5rh8) approved by Katie and public 12/30, both with thumbnails. Channel phone-verified, issue #32 closed. Live routine has the current prompt. Checklist created; full list in `docs/CATCHUP-2026-12-30.md`. Health 41/100. Dashboard card, YouTube numbers and to-dos updated. $0 spent.
+**Decided by Katie:** publish both videos. Runway: not decided.
 **Next:**
-1. F&F 16 (Ross Sea party) is live since 12/30 21:16 UTC with its thumbnail: https://youtu.be/et7BeKl5rh8 (run 52841345086, approved by Katie). Nothing left to do.
-2. Read the Thu 12/31 12:30 PM ET routine run. It should take number 17, use yt-dlp and the 2K render for the first time in the cloud.
-3. Ada Blackjack and F&F 16 views against the F&F median (2): 48 hours on 1/1, 7 days on 1/6/2027.
-**Waiting on:** Katie: Runway credits (YT-003), new F&F voice (YT-002), the 6/30 keep-alive number (YT-021), Flannan fix (YT-009).
-**Watch out:** routine runs on 12/24 and 12/28 failed at launch, and none is listed for 12/25 or 12/29. This repo has no STATUS.md; the checklist and this file are the status.
+1. Read the Thu 12/31 12:30 PM ET routine run (YT-005, YT-007). It should make number 17, with the first cloud use of yt-dlp and the 2K render. If it is waiting, Katie approves it; approving makes it public right away.
+2. Views of 15 and 16 against the F&F median (2): 48 hours on 1/1, 7 days on 1/6/2027 (YT-008).
+3. Sleepy Meadow is due Fri 1/1 and has no video; its pictures need Runway credits (YT-003, YT-025).
+**Waiting on:** Katie: Runway pay or drop (YT-003), new F&F voice (YT-002), the 6/30 keep-alive number (YT-021), Flannan fix (YT-009).
+**Watch out:** routine runs on 12/24 and 12/28 failed at launch; none is listed for 12/25 or 12/29. Two Ada Blackjack Shorts are outlined in her script file; each needs its own yes. This repo has no STATUS.md: the checklist and this file are the status.
+**Branch/uncommitted:** main · 0 uncommitted · 0 unpushed · runs to check: none today
 
 ## 2026-12-23 16:50 · Ada Blackjack set for Monday 12/28 (wrap)
 **Done:** Ada Blackjack video (F&F 15, 9:31) and thumbnail made, checked and staged in the private media repo as `post-forgotten-and-found-15`. All 16 rule changes merged and the live routine has the new prompt. One-time Mac task `youtube-publish-15-dec28` is set. PRs 27 to 30 merged. $0 spent, about 108 Runway credits left. Nothing published.
@@ -27,11 +28,3 @@
 **Waiting on:** see the entry above.
 **Watch out:** nobody has checked whether the channel is phone-verified; if not, the video goes live, the thumbnail is refused and an issue opens. The thumbnail upload has only been tested against a fake YouTube, so the first real publish is its first real test. First routine run on the new rules: Thu 12/24 12:30 PM ET; read its log. Sleepy Meadow now needs 2K Runway pictures, so credits limit how many can be made. The monthly compilation needs enough stories made with sharp pictures, so not yet. Sleepy Meadow 03 isn't on the public video list, so analytics leaves it out. Live Flannan video still says a ship "radioed" the light was out (it was reported after docking); changing it needs Katie's yes. Short 01 7-day pull is due 12/26.
 **Branch/uncommitted:** feat/thumbnails-shot-assembly-wrangel-video -> PR · nothing staged, uploaded, scheduled or published
-
-## 2026-12-23 16:00 · Breakout research + Ada Blackjack package drafted
-**Done:** Found why strangers don't watch (no real thumbnail, 1.3% click rate; one still held 41-65 s, average view 0:53; topic-style titles). Explained the 4,320 total: 4,242 are one 2017 sorority video. Saved `research/2026-12-23-breakout-research.md`, `docs/FF_SCRIPT_TEMPLATE.md`, and a full unnumbered package in `channels/forgotten-and-found/drafts/wrangel-island-ada-blackjack-package.md` (1,620 words, measured 8:54 with the real narrator; 126 shots). Nothing made, staged, scheduled or published. $0 spent.
-**Decided by Katie:** nothing yet. Her brief: publishing stays a separate yes.
-**Next:** if she says yes: (1) build thumbnail upload + shot-timed assembly, (2) make the video, (3) apply the 16 rule changes in section 6 of the research file. Then compare with the F&F median (2 views): **check 1 = 48 hours after go-live, check 2 = 7 days after go-live.** If it goes live on the next open F&F slot, Mon 12/28, that is **12/30 and 1/4/2027**; move both if the date moves. One video is a hint, not proof.
-**Waiting on:** Katie: one yes to make this video and apply the rule changes; later, a separate yes to publish. `lessac` voice license before monetizing.
-**Watch out:** the routine runs Thu 12/24 and will take F&F number 15, so number this one when it's made. It doesn't check `drafts/` yet, so it could pick Wrangel Island by chance. Live Flannan video (P1K-Ja9vN6w) says a ship "radioed" that the light was out; its own script says it was only reported after docking. Changing or commenting on it needs Katie's yes. Short 01 7-day pull is still due 12/26.
-**Branch/uncommitted:** research/breakout-formulas-wrangel-package -> PR · docs only, no live change
