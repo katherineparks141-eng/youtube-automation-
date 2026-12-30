@@ -152,7 +152,7 @@
   https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/49605014356.
   `prepare` job completed success; `publish` job is `waiting` on Katie's `publish-approval`
   environment review. Katie HQ to-do `r20261215-youtube-production-01` created on the
-  dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
+  dashboard. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note).**
 
 ## 2026-12-11 (scheduled run) — "The Bunny Who Wished His Ears Matched" (story 13): script + narration done, PRODUCTION STOPPED — Canva connector outage
 - STEP 1: re-checked publish status first. F&F 11 ("Thonis-Heracleion", ZXYVVmp5qMo) confirmed
@@ -264,7 +264,7 @@
   -f tag=post-sleepy-meadow-stories-12` → run
   https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/48123864697.
   `prepare` job passed (validation clean); `publish` job is `waiting` on Katie's GitHub
-  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing
+  `publish-approval` environment review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing
   will go live until she reviews and approves it.
 - Dashboard to-do `r20261208-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -426,7 +426,7 @@
   run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/46713617675,
   queued behind F&F's still-waiting Green Children of Woolpit run (shared `concurrency:
   publish` group) — expected, same as every prior run with two runs in flight.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending
   `46478661986`, in order) — nothing will go live until she reviews and approves them.
 - Dashboard to-do `r20261201-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -498,7 +498,7 @@
   `publish.yml` declares one shared `concurrency: publish` group and that run is still `waiting` on
   Katie's review — same expected queueing behavior as every prior run with two runs in flight, not a
   new fault. It will start its own `prepare` job once that run is approved, rejected, or cancelled.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `45871546158`, in
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `45871546158`, in
   order) — nothing will go live until she reviews and approves them.
 
 ## 2026-11-26 (scheduled run) — STEP 1 check: stories 07 and 08 both confirmed PUBLISHED
@@ -557,7 +557,7 @@
   `publish.yml` declares one shared `concurrency: publish` group and that run is still `waiting` on
   Katie's review — same expected queueing behavior as every prior run with two runs in flight, not a
   new fault. It will start its own `prepare` job once that run is approved, rejected, or cancelled.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `44787449303`, in
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `44787449303`, in
   order) — nothing will go live until she reviews and approves them.
 - Dashboard to-do `r20261124-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -623,7 +623,7 @@
   run is still `waiting` on Katie's review — same expected queueing behavior as every prior run with
   two runs in flight, not a new fault. It will start its own `prepare` job once that run is approved,
   rejected, or cancelled.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `44581764533`, in
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `44581764533`, in
   order) — nothing will go live until she reviews and approves them.
 - Dashboard to-do `r20261120-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -685,7 +685,7 @@
   declares one shared `concurrency: publish` group and that run is still waiting on Katie's review —
   same expected queueing behavior documented on the 11/12 run, not a new fault. It will start its
   own `prepare` job once that run is approved, rejected, or cancelled.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `43922804382`,
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `43922804382`,
   in order) — nothing will go live until she reviews and approves them.
 - Dashboard to-do `r20261117-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -749,7 +749,7 @@
 - **Dispatched**: `gh workflow run publish.yml -f post=channels/sleepy-meadow-stories/posts/05-sleepy-meadow-payload.json -f tag=post-sleepy-meadow-stories-05` →
   run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/43477718427.
   `prepare` job passed; `publish` job is waiting on the `publish-approval` environment
-  review. **AWAITING KATIE'S APPROVAL on GitHub.**
+  review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note).**
 - Dashboard to-do `r20261113-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the same run URL.
 - Issue #14 (Peter Rabbit resemblance, stories 01-03) still open, no Katie comment — not
@@ -774,7 +774,7 @@
   as open and unresolved on the 01-03 question specifically.
 - No "Publish blocked" issues open for this channel.
 
-## 2026-11-10 (12:30 ET scheduled run) — "The Bunny Who Was Afraid to Dream" PRODUCED with the new Pip design, staged, AWAITING KATIE'S APPROVAL on GitHub
+## 2026-11-10 (12:30 ET scheduled run) — "The Bunny Who Was Afraid to Dream" PRODUCED with the new Pip design, staged, WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)
 - STEP 1 (read-only): no `publish.yml` runs waiting for Katie (only the 3 `test/private-upload`
   test dispatches from 2026-11-09 existed). No `*.result.json` files for either channel —
   nothing has actually published under the new flow yet. Issue #14 (possible Peter Rabbit
@@ -826,7 +826,7 @@
 - **Dispatched**: `gh workflow run publish.yml -f post=channels/sleepy-meadow-stories/posts/04-sleepy-meadow-payload.json -f tag=post-sleepy-meadow-stories-04b` →
   run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/42869962397.
   `prepare` job passed (content validated, hash matches); `publish` job is waiting on the
-  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing
+  `publish-approval` environment review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing
   will go live until she reviews and approves that run.
 - **Known gap flagged this run**: `automation/youtube.py`'s `build_body()`/`upload()` never
   calls the YouTube `thumbnails.set` endpoint, so the dedicated calm thumbnail this run
@@ -1112,3 +1112,7 @@ once a compliant character design exists.
   2026-12-09T13:52:00Z. No open "Publish blocked" issues (`gh api .../issues?state=open` -> 0).
   Nothing else waiting in the publish queue. Today is Thursday — Forgotten & Found's turn;
   producing the next history video below (logged on that channel's own file).
+
+## 2026-12-30 — catch-up status (from result files, run logs and YouTube Studio)
+- 01, 02 and 04-15 are live. Story 03 ("Didn't Want to Miss Anything") is not on the channel: its 11/07 publish failed on quota and it was never re-sent. It uses the old Pip design, so it stays unsent.
+- Nothing is staged or waiting. No video was made for 12/25 or 12/29 (none since 15, published 12/23).
