@@ -28,6 +28,9 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-021 | P2 | open, needs Katie | Pick the number that keeps the channel alive on 6/30/2027. Now: 2 subscribers, 1 watch hour, 69 views in 30 days. | project-health profile |
 | YT-022 | P3 | open | Analytics file has views, likes and comments only: no watch time, click rate or retention. Read those in Studio until the API pull covers them. | session A, 12/30 |
 | YT-023 | P3 | open, needs Katie | Sleepy Meadow 03 never uploaded (quota, 11/7) and uses the old Pip design. Drop it for good or remake it. | session A, 12/30 |
+| YT-024 | P1 | open, needs Katie | Publish F&F 16 (Ross Sea party). Staged as `post-forgotten-and-found-16`, checked 12/30, no run started. Local hash `a5588c35baf5c5673985a67a3956f51f56df3abef25e677f2278e09ae41896a2`. | media repo 4f1a0f4 |
+| YT-025 | P2 | blocked by YT-003 | Make the Sleepy Meadow story missed on 12/25: about 120 Runway credits for 10 minutes. | Runway estimate 12/30 |
+| YT-026 | P2 | open | F&F video missed on 12/28 has no replacement yet; the 12/31 routine run should make number 17. | routine run logs |
 
 Done, for the record: HQ-032 (Blender test, 12/19, `research/blender-python-test.md`), HQ-074 (TokScript connector is
 connected), 16 breakout rule changes (12/23), approval gate and publisher setup (11/9).
