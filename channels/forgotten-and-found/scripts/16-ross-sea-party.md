@@ -144,7 +144,7 @@ And if you want another story about people who waited for a ship that didn't com
 ## Production (2026-12-30)
 
 Video made: 9:32, -14 LUFS, `preflight.py length` and `final` = OK, `automation.publish check` passes. $0 spent, no AI pictures, no Runway/Canva/Higgsfield.
-Upload package: `channels/forgotten-and-found/posts/16-ross-sea-party-payload.json`. Thumbnail: "THEIR SHIP LEFT" (R. W. Richards group portrait, from The South Polar Trail).
+Upload package: `channels/forgotten-and-found/posts/16-ross-sea-party-payload.json`. Thumbnail: "THEIR SHIP LEFT" (Irvine Gaze, one of the ten, from The South Polar Trail).
 Staged in the private media repo as `post-forgotten-and-found-16`. Publish run NOT started.
 Working files on the Mac: `finished/ross-sea-party/source/` (in worktree `catchup-a-videos-d874ff`; `build.py` rebuilds the shot list).
 
