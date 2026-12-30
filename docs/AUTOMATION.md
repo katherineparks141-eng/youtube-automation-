@@ -9,7 +9,7 @@ no Mac bridge, no auto-mode classifier at publish time).
   committed to `channels/<ch>/posts/`; video and thumbnail committed to the private media repo as
   `staged/post-<channel>-<NN>/video.mp4` and `thumbnail.jpg`.
 - **Approve + publish**: `.github/workflows/publish.yml`. Routine dispatches it
-  (`gh workflow run publish.yml -f post=<payload> -f tag=<tag>`). Job 1 prints exactly what
+  (`gh workflow run publish.yml --ref main -f post=<payload> -f tag=<tag>`; `--ref` is required in cloud sessions). Job 1 prints exactly what
   would go live. Job 2 waits on the `publish-approval` environment (Katie approves in
   GitHub web or mobile), re-checks the content hash, uploads, then re-reads the live video
   to verify title/privacy/made-for-kids.
@@ -28,7 +28,7 @@ Fix it by hand in Studio; never publish the video twice.
 **Failure handling** (`automation/youtube.py`): `quotaExceeded` -> exit 75, issue opened, retry
 after midnight Pacific. `uploadLimitExceeded` -> human. Rate throttles -> backoff retry.
 
-## One-time setup (Katie)
+## One-time setup (done 2026-11-09, kept for reference)
 1. Google Cloud: new project, enable YouTube Data API v3, OAuth client, authorize the
    channel once to get a refresh token. File the quota extension audit if usage nears 6
    uploads/day.
@@ -41,8 +41,9 @@ Tests: `python3 -m unittest discover -s tests -t .`
 ## Approval gate (important)
 Required reviewers on environments are not available for private repos on GitHub Free.
 Until the `publish-approval` environment really has you as a required reviewer, the publish job
-refuses to run (fails closed). Once it does, set repo variable `APPROVAL_GATE_CONFIRMED=true`.
-Options: GitHub Pro/Team (paid, needs Katie's dollar yes) or make the repo public.
+refuses to run (fails closed). Status, checked 2026-12-30: the repo is public, `publish-approval` has
+Katie as required reviewer, and repo variable `APPROVAL_GATE_CONFIRMED=true`. If the repo is ever made
+private on GitHub Free, required reviewers stop working: set that variable to `false` first.
 
 ## Private media
 Videos live in the private repo `katherineparks141-eng/youtube-automation-media`

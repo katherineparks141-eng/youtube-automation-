@@ -16,7 +16,7 @@ STEP 0 — Load the rules.
 
 STEP 1 — Check publish status from prior runs (read-only). Publishing is NOT done by this routine any more.
 - Katie approves on GitHub (the `publish-approval` environment review on the `publish` workflow in `katherineparks141-eng/youtube-automation-`). Never run `postiz.py ... --yes`, never publish by any other route, never approve a deployment yourself.
-- Run `gh run list --repo katherineparks141-eng/youtube-automation- --workflow publish.yml --limit 10` and `gh issue list --repo katherineparks141-eng/youtube-automation- --state open`. Report: runs still waiting for Katie, runs that succeeded (read `channels/*/posts/*.result.json` for the video URL and publish time; the publisher writes these), and any open "Publish blocked" issue (quota exhausted = retry after midnight Pacific; do not retry blindly).
+- Run `gh run list --repo katherineparks141-eng/youtube-automation- --workflow publish.yml --limit 10` and `gh api 'repos/katherineparks141-eng/youtube-automation-/issues?state=open'` (cloud sessions can't use `gh issue list` or anything else on GitHub GraphQL). Report: runs still waiting for Katie, runs that succeeded (read `channels/*/posts/*.result.json` for the video URL and publish time; the publisher writes these), and any open "Publish blocked" issue (quota exhausted = retry after midnight Pacific; do not retry blindly).
 - Append a one-line note to the channel's `posts/pending-approval.md` for any run that finished since the last note, then commit/push.
 
 STEP 1.5 — Refresh the dashboard analytics from the repo (read-only, no approval needed).
@@ -45,7 +45,7 @@ STEP 3 — Stage the video in PRIVATE storage (never a public repo, never Postiz
 - Commit and push the payload + script to `main` of `katherineparks141-eng/youtube-automation-`.
 
 STEP 4 — Ask Katie to approve on GitHub (the approval is the environment review, not a dashboard tap).
-- Dispatch: `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- -f post=channels/<channel>/posts/<NN>-<slug>-payload.json -f tag=post-<channel>-<NN>`. Then `gh run list --repo katherineparks141-eng/youtube-automation- --workflow publish.yml --limit 1` to get the run URL and confirm the `prepare` job passed (the job then waits for Katie).
+- Dispatch: `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f post=channels/<channel>/posts/<NN>-<slug>-payload.json -f tag=post-<channel>-<NN>`. Then `gh run list --repo katherineparks141-eng/youtube-automation- --workflow publish.yml --limit 1` to get the run URL and confirm the `prepare` job passed (the job then waits for Katie).
 - `ArtifactData` `set` on https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL, collection `todos`, doc_id `r<YYYYMMDD>-youtube-production-01` (increment suffix if more than one item today):
   ```json
   {
