@@ -2,10 +2,10 @@
 **Done:** Ada Blackjack (F&F 15) public since 12/30 19:09 UTC: https://youtu.be/wW3dt9j3l1Q, with its approved thumbnail (Katie phone-verified the channel; issue #32 closed). Live routine has the current prompt. `docs/CHECKLIST.md` created. Health score 31/100. Full list: `docs/CATCHUP-2026-12-30.md`. $0 spent.
 **Decided by Katie:** approved the Ada Blackjack publish on GitHub.
 **Next:**
-1. Finish F&F 16 (Ross Sea party): script is merged; video and thumbnail are being made in the "catch-up A" session. Stage as `post-forgotten-and-found-16`, check it, then ask Katie before starting a publish run.
+1. F&F 16 (Ross Sea party) is made, checked and staged. After Katie's yes: `gh workflow run publish.yml -f post=channels/forgotten-and-found/posts/16-ross-sea-party-payload.json -f tag=post-forgotten-and-found-16`; the hash in the `prepare` log must be `a5588c35baf5c5673985a67a3956f51f56df3abef25e677f2278e09ae41896a2`. She then approves on GitHub.
 2. Read the Thu 12/31 12:30 PM ET routine run. It should take number 17, use yt-dlp and the 2K render for the first time in the cloud.
 3. Ada Blackjack views against the F&F median (2): 48 hours on 1/1, 7 days on 1/6/2027.
-**Waiting on:** Katie: Runway credits (YT-003), new F&F voice (YT-002), the 6/30 keep-alive number (YT-021), Flannan fix (YT-009).
+**Waiting on:** Katie: publish yes for F&F 16 (YT-024), Runway credits (YT-003), new F&F voice (YT-002), the 6/30 keep-alive number (YT-021), Flannan fix (YT-009).
 **Watch out:** routine runs on 12/24 and 12/28 failed at launch, and none is listed for 12/25 or 12/29. This repo has no STATUS.md; the checklist and this file are the status.
 
 ## 2026-12-23 16:50 · Ada Blackjack set for Monday 12/28 (wrap)
