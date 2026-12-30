@@ -119,13 +119,16 @@ generation time still comfortably supports 2/week per channel before pushing fur
      Internet Archive book plates, Wikimedia Commons, National Archives). Check the rights line on
      each one and list it in the description. `pipeline/make_map.py` draws maps from free Natural
      Earth data. AI pictures only where no photo exists, always labeled "AI illustration" on screen.
-   - **Sleepy Meadow, and gaps in F&F: Runway image models, at 2K, on the credits Katie already has.**
-     Check the balance first (about 108 on 2026-12-23) and the cost before each batch. One 2K picture can
-     carry two or three shots with different crops. When the credits can't cover a video, stop and tell
-     Katie. Never buy more.
+   - **Sleepy Meadow, and gaps in F&F: Higgsfield image models, at 2K** (Katie, 2026-12-30: Higgsfield
+     replaces Runway; wherever this file or the routine prompt says Runway for pictures, use Higgsfield).
+     This project's share is 150 credits a month (`youtube` in `~/katie-hq/shared/HIGGSFIELD_CREDIT_SPLIT.md`).
+     Check the balance and the cost before each batch. One 2K picture can carry two or three shots with
+     different crops. On Katie's Mac, run `higgsfield_credits.py can` before and `log` after. In a cloud run,
+     write the credits used in the log. When the share or balance can't cover a video, or the Higgsfield
+     tools aren't available, stop and tell Katie. Never buy more.
    - For any recurring character (e.g. Pip the bunny), make one reference picture first and pass it on
      every later picture of that character. Look at every AI picture before using it.
-   - Higgsfield is NOT used for visuals or narration (see "Open items").
+   - Higgsfield is not used for narration.
 4. **Assembly — local, no cost: a shot list with its own timing.** `pipeline/assemble_shots.py SHOTS.json video.mp4`
    changes each picture on the word it belongs to, adds the on-screen words, and mixes quiet music from
    `pipeline/make_score.py` (made in code, no license needed; new seed for every video). The format is
@@ -379,7 +382,8 @@ The full list, with IDs and status, is `docs/CHECKLIST.md`.
   documented safe API path through Postiz — do it manually in YouTube Studio
   (Content → privacy dropdown). Don't guess at the API here; a wrong call risks
   duplicate-posting to a live channel.
-- **Higgsfield vs. Runway (decided Nov 1, 2026):** Katie was weighing whether to keep
+- **Replaced Dec 30, 2026: Katie now pays for Higgsfield, not Runway (see pipeline step 3).** Old note:
+  **Higgsfield vs. Runway (decided Nov 1, 2026):** Katie was weighing whether to keep
   paying for Runway vs. Higgsfield and use only one. Neither can generate speech or video
   without a paid-plan upgrade (both checked on free-tier connections), so narration stays
   on Piper regardless. For images, Higgsfield's model is fully plan-gated on the free
