@@ -1,6 +1,11 @@
 # Forgotten & Found — pending approval log
 
-## 2026-12-23 — 15, "5 People Landed on Wrangel Island in 1921. Only She Came Home." HELD FOR MONDAY 12/28
+## 2026-12-30 — catch-up status (from result files, run logs and YouTube Studio)
+- 15 (Wrangel Island) published 2026-12-30 19:09 UTC, run 52819724247, https://youtu.be/wW3dt9j3l1Q. Thumbnail failed: "forbidden" (issue #32); Studio shows intermediate features "Eligible", not enabled, so the channel is not phone-verified.
+- 01-14 and Shorts 01-02 are live. Nothing else is staged or waiting. Run 50118073578 (13) is marked failed, but its result file shows it went live 2026-12-19.
+- Routine runs 12/24 and 12/28 failed at launch (subscription error) and 12/25 has no run: nothing was made those days.
+
+## 2026-12-23 — 15, "5 People Landed on Wrangel Island in 1921. Only She Came Home." HELD FOR MONDAY 12/28 (PUBLISHED 12/30, thumbnail refused)
 - Katie said yes in chat to publishing this video, title and thumbnail on Monday 12/28. She still approves the run on GitHub.
 - Payload `posts/15-wrangel-island-ada-blackjack-payload.json`, script `scripts/15-wrangel-island-ada-blackjack.md`, staged as
   `post-forgotten-and-found-15` (video + thumbnail).
@@ -124,7 +129,7 @@
   https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/50118073578.
   `prepare` job completed success; `publish` job is `waiting` on Katie's `publish-approval`
   environment review. Katie HQ to-do `r20261217-youtube-production-01` created on the
-  dashboard. **AWAITING KATIE'S APPROVAL on GitHub.**
+  dashboard. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note).**
 
 ## 2026-12-15 (scheduled run) — STEP 1 check: "The Flannan Isles Lighthouse" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10` and `gh api .../actions/runs/49352113001/jobs`:
@@ -196,7 +201,7 @@
   `prepare` job completed success; `publish` job is `waiting` on Katie's
   `publish-approval` environment review. Katie HQ to-do
   `r20261214-youtube-production-01` created on the dashboard.
-  **AWAITING KATIE'S APPROVAL on GitHub.**
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note).**
 
 ## 2026-12-11 (scheduled run) — STEP 1 check: "Thonis-Heracleion" confirmed PUBLISHED
 - `gh run list --workflow publish.yml --limit 10`: run `48609441454` (dispatched
@@ -257,7 +262,7 @@
   tag=post-forgotten-and-found-11` → run
   https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/48609441454.
   `prepare` job passed (validation clean); `publish` job is `waiting` on Katie's GitHub
-  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing
+  `publish-approval` environment review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing
   will go live until she reviews and approves it.
 - Dashboard to-do `r20261210-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -406,7 +411,7 @@
   about either video's staged content changed; this was a queueing side effect, not a
   content or approval issue. `prepare` job for F&F 09's run hasn't started yet (queued behind
   Woolpit, 0 jobs so far) — local validation already came back clean.
-  **AWAITING KATIE'S APPROVAL on GitHub** — nothing will go live until she reviews and
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing will go live until she reviews and
   approves Woolpit, then this one.
 - Dashboard to-do `r20261203-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -466,7 +471,7 @@
 - **Dispatched**: `gh workflow run publish.yml --repo katherineparks141-eng/youtube-automation- --ref main -f post=channels/forgotten-and-found/posts/08-green-children-payload.json -f tag=post-forgotten-and-found-08` →
   run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/46478661986.
   `prepare` job passed (validation clean); `publish` job is now `waiting` on Katie's GitHub
-  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing will
+  `publish-approval` environment review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing will
   go live until she reviews and approves it.
 - Dashboard to-do `r20261130-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -524,7 +529,7 @@
 - **Dispatched**: `gh workflow run publish.yml --ref main -f post=channels/forgotten-and-found/posts/07-dyatlov-pass-payload.json -f tag=post-forgotten-and-found-07` →
   run https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/45871546158.
   `prepare` job passed (validation clean); `publish` job is now `waiting` on Katie's GitHub
-  `publish-approval` environment review. **AWAITING KATIE'S APPROVAL on GitHub** — nothing will
+  `publish-approval` environment review. **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing will
   go live until she reviews and approves it.
 - Dashboard to-do `r20261126-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -595,7 +600,7 @@
   is still `waiting` on Katie's review, now ~2 days — same expected queueing behavior documented on
   every prior run with two runs in flight, not a new fault. It will start its own `prepare` job once
   that run is approved, rejected, or cancelled.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `44142087104`, in order)
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `44142087104`, in order)
   — nothing will go live until she reviews and approves them.
 - Dashboard to-do `r20261119-youtube-production-01` created on
   https://claude.ai/artifact/KPm8DRRk9RrVT9JH3YtcQL pointing at the run URL above.
@@ -650,7 +655,7 @@
 - **Staged**: video committed as `staged/post-forgotten-and-found-05/video.mp4` in the private
   media repo (commit `9f1dd19`). Payload + script committed to `youtube-automation-` main.
 - **Dispatched**: `gh workflow run publish.yml -f post=channels/forgotten-and-found/posts/05-port-royal-payload.json -f tag=post-forgotten-and-found-05`.
-  **AWAITING KATIE'S APPROVAL on GitHub** — nothing will go live until she reviews and approves
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** — nothing will go live until she reviews and approves
   the `publish-approval` environment review on that run.
 - **Known gap carried over**: `automation/youtube.py` still has no `thumbnails.set` call, so this
   video's dedicated thumbnail won't upload automatically — Katie will need to set it by hand in
@@ -724,7 +729,7 @@
   out the Actions-budget guess I first wrote here. Created the GitHub-approval to-do on the
   Katie HQ dashboard for this video regardless, since the dispatch itself succeeded and will
   run once its turn comes.
-  **AWAITING KATIE'S APPROVAL on GitHub** (both this run and the still-pending `42869962397`)
+  **WAS AWAITING APPROVAL (resolved, see the 2026-12-30 status note)** (both this run and the still-pending `42869962397`)
   — nothing will go live until she reviews and approves them, in order.
 - **Known gap carried over from the 11/10 run**: `automation/youtube.py` still has no
   `thumbnails.set` call, so this video's dedicated thumbnail (saved this session; not part of
