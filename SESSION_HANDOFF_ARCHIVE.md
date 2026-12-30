@@ -65,3 +65,11 @@
 **Waiting on:** Katie: yes to a Short; yes to install Blender (HQ-032); `lessac` voice license before monetizing (Short narration uses it too).
 **Watch out:** `make_short.py` needs Python 3.11-3.14 with `piper-tts` + `pillow` (not 3.15). Canva `generate-image` only returns 112 px thumbnails here; use Runway stills. Short titles run 60-71 chars.
 **Branch/uncommitted:** claude/yt-ideas-e-dcc014 -> PR (merging cannot publish: `publish.yml` is manual-dispatch only; analytics.yml is a schedule that only reads)
+
+## 2026-12-23 16:00 · Breakout research + Ada Blackjack package drafted
+**Done:** Found why strangers don't watch (no real thumbnail, 1.3% click rate; one still held 41-65 s, average view 0:53; topic-style titles). Explained the 4,320 total: 4,242 are one 2017 sorority video. Saved `research/2026-12-23-breakout-research.md`, `docs/FF_SCRIPT_TEMPLATE.md`, and a full unnumbered package in `channels/forgotten-and-found/drafts/wrangel-island-ada-blackjack-package.md` (1,620 words, measured 8:54 with the real narrator; 126 shots). Nothing made, staged, scheduled or published. $0 spent.
+**Decided by Katie:** nothing yet. Her brief: publishing stays a separate yes.
+**Next:** if she says yes: (1) build thumbnail upload + shot-timed assembly, (2) make the video, (3) apply the 16 rule changes in section 6 of the research file. Then compare with the F&F median (2 views): **check 1 = 48 hours after go-live, check 2 = 7 days after go-live.** If it goes live on the next open F&F slot, Mon 12/28, that is **12/30 and 1/4/2027**; move both if the date moves. One video is a hint, not proof.
+**Waiting on:** Katie: one yes to make this video and apply the rule changes; later, a separate yes to publish. `lessac` voice license before monetizing.
+**Watch out:** the routine runs Thu 12/24 and will take F&F number 15, so number this one when it's made. It doesn't check `drafts/` yet, so it could pick Wrangel Island by chance. Live Flannan video (P1K-Ja9vN6w) says a ship "radioed" that the light was out; its own script says it was only reported after docking. Changing or commenting on it needs Katie's yes. Short 01 7-day pull is still due 12/26.
+**Branch/uncommitted:** research/breakout-formulas-wrangel-package -> PR · docs only, no live change
