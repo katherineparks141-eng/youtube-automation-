@@ -140,3 +140,17 @@ And if you want another story about people who waited for a ship that didn't com
 | Ada Blackjack: hired to sew, alone on an Arctic island with a cat | Our script 15 and its sources |
 
 **Dates that disagree:** ship lost May 6 (Stenhouse's log) or May 7 (Wiki); the script uses the log. Time on the march: 160 days (Joyce, Richards) or 198 (Wiki, counted from a later arrival); the script gives neither.
+
+## Production (2026-12-30)
+
+Video made: 9:32, -14 LUFS, `preflight.py length` and `final` = OK, `automation.publish check` passes. $0 spent, no AI pictures, no Runway/Canva/Higgsfield.
+Upload package: `channels/forgotten-and-found/posts/16-ross-sea-party-payload.json`. Thumbnail: "THEIR SHIP LEFT" (Irvine Gaze, one of the ten, from The South Polar Trail).
+Staged in the private media repo as `post-forgotten-and-found-16`. Publish run NOT started.
+Working files on the Mac: `finished/ross-sea-party/source/` (in worktree `catchup-a-videos-d874ff`; `build.py` rebuilds the shot list).
+
+### Picture sources and rights
+- Ernest Joyce, *The South Polar Trail* (1929), https://archive.org/details/southpolartrail00Joyc, marked NOT_IN_COPYRIGHT by the Internet Archive: the sledging, hut, dog, ship, ice and portrait plates.
+- Shackleton, *South* (1920 printing), https://archive.org/details/cu31924032382529, public domain: the Aurora's jury rudder, smashed rudder and deck.
+- Wikimedia Commons, public domain: "Aurora 1914 Sydney Harbour", "Aurora anchored to floe-ice off the West Base", "H112 The Aurora, ice encased Frank Hurley", "H116 Iceing ship Frank Hurley", "Ernest Joyce 1925"; the Ada Blackjack portrait used in video 15.
+- Maps: drawn by `pipeline/make_map.py` from Natural Earth (public domain).
+- Music: `pipeline/make_score.py`, seed 1917. Narration: Piper `en_US-lessac-medium` (license question still open, YT-002).
