@@ -367,8 +367,8 @@ hits this before assuming it's systemic.
 
 The full list, with IDs and status, is `docs/CHECKLIST.md`.
 
-- **2026-12-30 facts:** the channel is not phone-verified (YT-001). The `lessac` voice license is
-  research-only (YT-002). Runway's Pro plan payment failed on 12/26; 131 credits show (YT-003).
+- **2026-12-30 facts:** the channel is phone-verified (YT-001). The `lessac` voice license is
+  research-only (YT-002). Runway shows 131 credits but emailed on 12/27 that they are paused (YT-003).
 
 - **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
   Posting folklore/history and toddler bedtime stories to the same channel works for
@@ -389,5 +389,5 @@ The full list, with IDs and status, is `docs/CHECKLIST.md`.
   tier changes or the credits run out. **Updated 2026-12-23 (Katie's yes):** Canva is no longer the
   main source because it only returns preview-size pictures here. See pipeline step 3.
 - **Custom thumbnails and videos over 15 minutes need a phone-verified channel**
-  (youtube.com/verify). Nobody has checked whether "Katie Tuell" is verified. If it isn't, the video
-  still goes live, the thumbnail fails, and the publish workflow opens a GitHub issue saying so.
+  (youtube.com/verify). "Katie Tuell" was verified on 2026-12-30. If a
+  thumbnail still fails, the video goes live anyway and the publish workflow opens a GitHub issue.
