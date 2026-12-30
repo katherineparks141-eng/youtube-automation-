@@ -25,7 +25,7 @@ jobs:
     outputs:
       hash: ${{ steps.check.outputs.hash }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fetch video
         env: { GH_TOKEN: "${{ secrets.MEDIA_TOKEN }}" }   # read-only token for the PRIVATE media repo
         run: automation/fetch_video.sh "${{ inputs.tag }}"
@@ -52,7 +52,7 @@ jobs:
         run: |
           echo "::error::Approval gate not confirmed. See docs/AUTOMATION.md (Approval gate)."
           exit 1
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fetch video
         env: { GH_TOKEN: "${{ secrets.MEDIA_TOKEN }}" }   # read-only token for the PRIVATE media repo
         run: automation/fetch_video.sh "${{ inputs.tag }}"

@@ -51,7 +51,8 @@ Publishing moved to GitHub Actions + direct YouTube API. Routine: produce, commi
 commit `video.mp4` **and `thumbnail.jpg`** to `staged/post-<channel>-<NN>/` in the PRIVATE repo `youtube-automation-media` (never a public repo; a long video with no thumbnail is refused), run `gh workflow run publish.yml -f
 post=<payload> -f tag=<tag>`. Katie's approval is the `publish-approval` environment
 review on GitHub, not a dashboard tap. Never run `--yes` or publish any other way. See
-`docs/AUTOMATION.md`. The Postiz/dashboard sections below are legacy until setup is done.
+`docs/AUTOMATION.md`. Setup is done (checked 2026-12-30), so the Postiz/dashboard sections below (pipeline
+steps 5-6, "Approval flow", the two "Known limitation" sections) are legacy, kept for history.
 
 ## Cadence target
 
@@ -104,7 +105,7 @@ generation time still comfortably supports 2/week per channel before pushing fur
    - Forgotten & Found → `en_US-lessac-medium` (calm, measured male narrator)
    - Sleepy Meadow → `en_US-amy-medium` (warm female narrator)
    Voice models download once from Hugging Face (`rhasspy/piper-voices`) — see
-   `pipeline/setup_tts_voices.sh`. Generate with `pipeline/generate_narration.py ... --timings timings.json`.
+   `pipeline/setup_tts_voices.sh` (cloud runs copy them from the private media repo). Generate with `pipeline/generate_narration.py ... --timings timings.json`.
    **Then measure it before making a single picture:**
    `python3 pipeline/preflight.py length <channel> timings.json`. Too short means add story to the
    script and run it again. Never stretch it with silence or slower speech.
@@ -363,6 +364,11 @@ logic for larger files specifically? Worth a quick recheck next time a run
 hits this before assuming it's systemic.
 
 ## Open items / needs Katie's call
+
+The full list, with IDs and status, is `docs/CHECKLIST.md`.
+
+- **2026-12-30 facts:** the channel is not phone-verified (YT-001). The `lessac` voice license is
+  research-only (YT-002). Runway's Pro plan payment failed on 12/26; 131 credits show (YT-003).
 
 - **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
   Posting folklore/history and toddler bedtime stories to the same channel works for
