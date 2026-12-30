@@ -5,17 +5,17 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 
 | ID | P | Status | Item | Source |
 |---|---|---|---|---|
-| YT-001 | P1 | open, needs Katie | Phone-verify the "Katie Tuell" channel at youtube.com/verify. Without it custom thumbnails and videos over 15 minutes are refused. | youtube.com/verify, 12/30 |
+| YT-001 | P1 | done 12/30 | Channel phone-verified by Katie. The approved Ada Blackjack thumbnail is live on https://youtu.be/wW3dt9j3l1Q (set in Studio, not republished). Issue #32 closed. | youtube.com/verify, public thumbnail |
 | YT-002 | P1 | open, needs Katie | Replace the F&F voice `en_US-lessac-medium`: its training data license is research-only, no commercial use. Pick from the voices below. | Lessac license, HF model card, 12/30 |
-| YT-003 | P1 | open, needs Katie | Runway Pro ($35) payment failed 12/26, credits paused notice 12/27. 131 credits show on 12/30 (108 bought, 23 plan); whether pictures still generate is untested. Pay or drop the plan. | Runway email, Runway connector |
-| YT-004 | P1 | open | Publish F&F 15 (Ada Blackjack): run 52819724247 waits for approval. Then check the video and thumbnail are live. | GitHub, `SESSION_HANDOFF.md` |
+| YT-003 | P1 | open, needs Katie | Runway credits: 131 show, but Runway emailed on 12/27 that they are paused. Sleepy Meadow pictures depend on them. Untested, because a test costs credits. | Runway email, Runway connector |
+| YT-004 | P1 | done 12/30 | F&F 15 (Ada Blackjack) approved by Katie and live: https://youtu.be/wW3dt9j3l1Q (run 52819724247). Thumbnail live too (YT-001). | GitHub |
 | YT-005 | P1 | open | Routine made nothing on 12/24, 12/25, 12/28, 12/29. 12/24 and 12/28 failed before Claude started; no run exists for the other two (cause: no data). Read the log of the next run (Thu 12/31 12:30 PM ET). | routine run logs |
-| YT-006 | P2 | open, needs Katie | Paste the current `docs/ROUTINE_PROMPT.md` into the routine (fixes `gh issue list`, which fails in cloud, and adds `--ref main`). | 12/22 run log |
+| YT-006 | P2 | done 12/30 | Current `docs/ROUTINE_PROMPT.md` loaded into the routine (`gh api` for issues, `--ref main`). | trig_012ew37Hpa53gcRdTRL4TZ3q |
 | YT-007 | P2 | open | Confirm yt-dlp search and the new 2K render work in a cloud run; neither has run there yet. | routine run logs |
-| YT-008 | P2 | open | Ada Blackjack views against the F&F median (2 views): 48 hours and 7 days after it goes live (the 12/30 and 1/4 dates no longer apply). | `SESSION_HANDOFF.md` |
+| YT-008 | P2 | waiting | Ada Blackjack views against the F&F median (2 views): 48 hours on 1/1, 7 days on 1/6/2027. | went live 12/30 |
 | YT-009 | P2 | open, needs Katie | Flannan Isles video says a ship "radioed" the light was out; it was reported after docking. Fix or comment. | `SESSION_HANDOFF.md` |
 | YT-010 | P3 | open, needs Katie | Two Shorts for Ada Blackjack are outlined; each needs its own yes. | script 15 |
-| YT-011 | P2 | open | Compare views of the hook Short (HQ-043). 12/30: Flannan hook 12 views, Dutchman 10. Only 2 Shorts exist, the plan wanted 3 to compare against. | `data/youtube-analytics.json` |
+| YT-011 | P2 | done 12/30 | Hook Short read (HQ-043). About 7 days (12/26 snapshot): Flannan hook 12 views, Dutchman 9. 12/30: 12 and 10; 60% and 37.5% stayed. Too few views to call a winner; the plan wanted 3 Shorts to compare against and only 2 exist. | `data/youtube-analytics.json`, Studio |
 | YT-012 | P3 | open, needs Katie | Short AI video clips for Shorts (HQ-040). Needs a dollar amount; stills with pans and zooms work now. | `~/katie-hq/CHECKLIST.md` |
 | YT-013 | P3 | open, needs Katie | Try the youtube-agent-skill skills (HQ-057). Not installed; needs a yes to download. | `~/katie-hq/CHECKLIST.md` |
 | YT-014 | P3 | open, needs Katie | Decide whether Sleepy Meadow gets its own channel. | `CLAUDE.md` open items |
@@ -25,6 +25,9 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-018 | P3 | open | Private media repo is about 600 MB and grows with each video. Plan an archive step before 1 GB. | `gh api`, 12/30 |
 | YT-019 | P3 | open, needs Katie | Dependabot, secret scanning and code scanning are off for the public repo. Turning them on is a settings change. | `gh api`, 12/30 |
 | YT-020 | P3 | open | Revisit the quota extension audit only if uploads near 6 a day. | `docs/AUTOMATION.md` |
+| YT-021 | P2 | open, needs Katie | Pick the number that keeps the channel alive on 6/30/2027. Now: 2 subscribers, 1 watch hour, 69 views in 30 days. | project-health profile |
+| YT-022 | P3 | open | Analytics file has views, likes and comments only: no watch time, click rate or retention. Read those in Studio until the API pull covers them. | session A, 12/30 |
+| YT-023 | P3 | open, needs Katie | Sleepy Meadow 03 never uploaded (quota, 11/7) and uses the old Pip design. Drop it for good or remake it. | session A, 12/30 |
 
 Done, for the record: HQ-032 (Blender test, 12/19, `research/blender-python-test.md`), HQ-074 (TokScript connector is
 connected), 16 breakout rule changes (12/23), approval gate and publisher setup (11/9).

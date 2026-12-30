@@ -1,3 +1,13 @@
+## 2026-12-30 · Catch-up: Ada Blackjack live, thumbnail live, routine prompt fixed
+**Done:** Ada Blackjack (F&F 15) public since 12/30 19:09 UTC: https://youtu.be/wW3dt9j3l1Q, with its approved thumbnail (Katie phone-verified the channel; issue #32 closed). Live routine has the current prompt. `docs/CHECKLIST.md` created. Health score 31/100. Full list: `docs/CATCHUP-2026-12-30.md`. $0 spent.
+**Decided by Katie:** approved the Ada Blackjack publish on GitHub.
+**Next:**
+1. Finish F&F 16 (Ross Sea party): script is merged; video and thumbnail are being made in the "catch-up A" session. Stage as `post-forgotten-and-found-16`, check it, then ask Katie before starting a publish run.
+2. Read the Thu 12/31 12:30 PM ET routine run. It should take number 17, use yt-dlp and the 2K render for the first time in the cloud.
+3. Ada Blackjack views against the F&F median (2): 48 hours on 1/1, 7 days on 1/6/2027.
+**Waiting on:** Katie: Runway credits (YT-003), new F&F voice (YT-002), the 6/30 keep-alive number (YT-021), Flannan fix (YT-009).
+**Watch out:** routine runs on 12/24 and 12/28 failed at launch, and none is listed for 12/25 or 12/29. This repo has no STATUS.md; the checklist and this file are the status.
+
 ## 2026-12-23 16:50 · Ada Blackjack set for Monday 12/28 (wrap)
 **Done:** Ada Blackjack video (F&F 15, 9:31) and thumbnail made, checked and staged in the private media repo as `post-forgotten-and-found-15`. All 16 rule changes merged and the live routine has the new prompt. One-time Mac task `youtube-publish-15-dec28` is set. PRs 27 to 30 merged. $0 spent, about 108 Runway credits left. Nothing published.
 **Decided by Katie:** "Publish Monday" (this video, title and thumbnail, public, 12/28) and "Create the Monday task". She still approves on GitHub.
