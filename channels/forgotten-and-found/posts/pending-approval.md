@@ -827,3 +827,7 @@
   a later session, so narration, all 9 images, and video assembly were
   redone from the surviving script on 2026-11-03. No content changes from
   the original plan — same script, same shot list, same settings.
+
+## 2026-12-30 — 16, Ross Sea party (made, not dispatched)
+
+"10 Men Were Stranded in Antarctica for a Man Who Never Came" (public, not made for kids). Replaces the video the 12/24 run should have made. Payload `16-ross-sea-party-payload.json`; video and thumbnail staged as `post-forgotten-and-found-16`. No publish run started. Publishing needs Katie's approval on GitHub.
