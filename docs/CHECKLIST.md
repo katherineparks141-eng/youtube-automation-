@@ -12,7 +12,7 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-005 | P1 | open | Routine made nothing on 12/24, 12/25, 12/28, 12/29. 12/24 and 12/28 failed before Claude started; no run exists for the other two (cause: no data). Read the log of the next run (Thu 12/31 12:30 PM ET). | routine run logs |
 | YT-006 | P2 | done 12/30 | Current `docs/ROUTINE_PROMPT.md` loaded into the routine (`gh api` for issues, `--ref main`). | trig_012ew37Hpa53gcRdTRL4TZ3q |
 | YT-007 | P2 | open | Confirm yt-dlp search and the new 2K render work in a cloud run; neither has run there yet. | routine run logs |
-| YT-008 | P2 | waiting | Ada Blackjack views against the F&F median (2 views): 48 hours on 1/1, 7 days on 1/6/2027. | went live 12/30 |
+| YT-008 | P2 | waiting | Ada Blackjack (F&F 15) and Ross Sea party (F&F 16) views against the F&F median (2 views): 48 hours on 1/1, 7 days on 1/6/2027. | both went live 12/30 |
 | YT-009 | P2 | open, needs Katie | Flannan Isles video says a ship "radioed" the light was out; it was reported after docking. Fix or comment. | `SESSION_HANDOFF.md` |
 | YT-010 | P3 | open, needs Katie | Two Shorts for Ada Blackjack are outlined; each needs its own yes. | script 15 |
 | YT-011 | P2 | done 12/30 | Hook Short read (HQ-043). About 7 days (12/26 snapshot): Flannan hook 12 views, Dutchman 9. 12/30: 12 and 10; 60% and 37.5% stayed. Too few views to call a winner; the plan wanted 3 Shorts to compare against and only 2 exist. | `data/youtube-analytics.json`, Studio |
@@ -28,7 +28,7 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-021 | P2 | open, needs Katie | Pick the number that keeps the channel alive on 6/30/2027. Now: 2 subscribers, 1 watch hour, 69 views in 30 days. | project-health profile |
 | YT-022 | P3 | open | Analytics file has views, likes and comments only: no watch time, click rate or retention. Read those in Studio until the API pull covers them. | session A, 12/30 |
 | YT-023 | P3 | open, needs Katie | Sleepy Meadow 03 never uploaded (quota, 11/7) and uses the old Pip design. Drop it for good or remake it. | session A, 12/30 |
-| YT-024 | P1 | open, needs Katie | Publish F&F 16 (Ross Sea party). Staged as `post-forgotten-and-found-16`, checked 12/30, no run started. Local hash `a5588c35baf5c5673985a67a3956f51f56df3abef25e677f2278e09ae41896a2`. | media repo 4f1a0f4 |
+| YT-024 | P1 | done 12/30 | F&F 16 (Ross Sea party) approved by Katie and live with its thumbnail: https://youtu.be/et7BeKl5rh8 (run 52841345086). | GitHub |
 | YT-025 | P2 | blocked by YT-003 | Make the Sleepy Meadow story missed on 12/25: about 120 Runway credits for 10 minutes. | Runway estimate 12/30 |
 | YT-026 | P2 | open | F&F video missed on 12/28 has no replacement yet; the 12/31 routine run should make number 17. | routine run logs |
 
