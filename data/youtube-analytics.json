@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-12-30T19:13:00+00:00",
+  "lastRefreshed": "2026-12-31T14:05:57+00:00",
   "channel": {
-    "subscribers": 2,
-    "totalViews": 4332,
-    "videoCount": 32
+    "subscribers": 3,
+    "totalViews": 4347,
+    "videoCount": 34
   },
   "perVideo": [
     {
@@ -14,7 +14,10 @@
       "format": "long",
       "views": 1,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Lost Colony of Roanoke: Every Theory, Ranked",
@@ -24,7 +27,10 @@
       "format": "long",
       "views": 7,
       "likes": 1,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Dancing Plague of 1518: When a City Danced Itself to Death",
@@ -34,7 +40,10 @@
       "format": "long",
       "views": 3,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Afraid of the Dark | A Sleepy Meadow Bedtime Story",
@@ -44,7 +53,10 @@
       "format": "long",
       "views": 1,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Counted the Stars | A Sleepy Meadow Bedtime Story",
@@ -54,7 +66,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Pied Piper of Hamelin: The Real History Behind the Legend",
@@ -64,7 +79,10 @@
       "format": "long",
       "views": 3,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "Port Royal: The Pirate City the Sea Swallowed in Two Minutes",
@@ -74,7 +92,10 @@
       "format": "long",
       "views": 2,
       "likes": 1,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Mary Celeste: The Ship Found Empty at Sea",
@@ -84,7 +105,10 @@
       "format": "long",
       "views": 6,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Dyatlov Pass Incident: Nine Hikers, One Unexplained Night",
@@ -94,7 +118,10 @@
       "format": "long",
       "views": 1,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Green Children of Woolpit: A Medieval Mystery No One Ever Solved",
@@ -104,7 +131,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "Dunwich: The Medieval City England Lost to the Sea",
@@ -112,9 +142,12 @@
       "videoId": "AxN1m2zYVHs",
       "privacy": "public",
       "format": "long",
-      "views": 7,
+      "views": 8,
       "likes": 1,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Great Molasses Flood: The Day Boston Drowned in Sugar",
@@ -124,7 +157,10 @@
       "format": "long",
       "views": 1,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years",
@@ -134,7 +170,10 @@
       "format": "long",
       "views": 2,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Flannan Isles Lighthouse: Three Keepers Vanished Without a Trace",
@@ -144,7 +183,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Flying Dutchman: A Future King's Ghost Ship Story, and the Logbook That Doesn't Match",
@@ -154,7 +196,10 @@
       "format": "long",
       "views": 27,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Isdal Woman: The \"Unbreakable Code\" That Was Actually Solved in Days",
@@ -164,7 +209,10 @@
       "format": "long",
       "views": 2,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "5 People Landed on Wrangel Island in 1921. Only She Came Home.",
@@ -172,9 +220,38 @@
       "videoId": "wW3dt9j3l1Q",
       "privacy": "public",
       "format": "long",
+      "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
+    },
+    {
+      "title": "10 Men Were Stranded in Antarctica for a Man Who Never Came",
+      "channel": "forgotten-and-found",
+      "videoId": "et7BeKl5rh8",
+      "privacy": "public",
+      "format": "long",
+      "views": 4,
+      "likes": 1,
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
+    },
+    {
+      "title": "3 Men Flew a Leaking Balloon at the North Pole. The 4th Refused.",
+      "channel": "forgotten-and-found",
+      "videoId": "dvS46MJik5A",
+      "privacy": "public",
+      "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Afraid to Dream | A Sleepy Meadow Bedtime Story",
@@ -184,7 +261,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Worried About Tomorrow | A Sleepy Meadow Bedtime Story",
@@ -194,7 +274,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Scared of the Storm | A Sleepy Meadow Bedtime Story",
@@ -204,7 +287,10 @@
       "format": "long",
       "views": 1,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Afraid to Try | A Sleepy Meadow Bedtime Story",
@@ -214,7 +300,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Afraid to Say Sorry | A Sleepy Meadow Bedtime Story",
@@ -224,7 +313,10 @@
       "format": "long",
       "views": 2,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Afraid to Ask for Help | A Sleepy Meadow Bedtime Story",
@@ -234,7 +326,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Wished He Could Glow | A Sleepy Meadow Bedtime Story",
@@ -244,7 +339,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Couldn't Wait | A Sleepy Meadow Bedtime Story",
@@ -254,7 +352,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Missed Mama | A Sleepy Meadow Bedtime Story",
@@ -264,7 +365,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Wished His Ears Matched | A Sleepy Meadow Bedtime Story",
@@ -274,7 +378,10 @@
       "format": "long",
       "views": 2,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Worried There Wasn't Enough Love | A Sleepy Meadow Bedtime Story",
@@ -284,7 +391,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Bunny Who Was Scared to Make a New Friend | A Sleepy Meadow Bedtime Story",
@@ -294,7 +404,10 @@
       "format": "long",
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "Can't believe people are still gatekeeping this (Flannan Isles) #Shorts",
@@ -304,7 +417,10 @@
       "format": "short",
       "views": 12,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     },
     {
       "title": "The Flying Dutchman's \"royal proof\" doesn't hold up #Shorts",
@@ -314,7 +430,10 @@
       "format": "short",
       "views": 10,
       "likes": 1,
-      "comments": 0
+      "comments": 0,
+      "minutesWatched": null,
+      "avgViewSeconds": null,
+      "avgViewPercent": null
     }
   ],
   "spendUsd": 0,
