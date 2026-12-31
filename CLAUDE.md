@@ -156,8 +156,9 @@ generation time still comfortably supports 2/week per channel before pushing fur
    Katie's yes. Facts, sources, AI labels, made-for-kids rules and her approval before publishing never change this way.
    After a long video is made, cut it into Shorts / TikTok / Reels clips that point back to it.
    (Higgsfield is explicitly excluded from this step.)
-   - **Forgotten & Found:** follow `docs/FF_SCRIPT_TEMPLATE.md` for every script. 8 to 9 minutes,
-     about 1,550 to 1,700 words. No "By the end of this video" block. One comment question near the middle.
+   - **Forgotten & Found:** follow `docs/FF_SCRIPT_TEMPLATE.md` for every script. 8 to 14 minutes,
+     about 1,250 to 2,150 words, only as long as the story keeps opening new questions (Katie, 2026-12-31;
+     it replaces the "8 to 9" in the routine prompt). No "By the end of this video" block. One comment question near the middle.
    - **Sleepy Meadow:** 8 to 13 minutes. Don't start every title with "The Bunny Who…": change the
      animal, what they want, and the season. Original characters only.
    - **Sleepy Meadow, once a month:** one long, low-stimulation compilation joined from finished

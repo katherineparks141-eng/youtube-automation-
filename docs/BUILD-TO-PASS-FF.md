@@ -30,7 +30,7 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 - [ ] 0:15 the title's promise is said again.
 - [ ] One question left open that only watching answers. 8 pictures or more.
 
-## 5. Story (8 to 9 minutes, follow `docs/FF_SCRIPT_TEMPLATE.md`)
+## 5. Story (8 to 14 minutes, as long as it keeps opening questions; follow `docs/FF_SCRIPT_TEMPLATE.md`)
 - [ ] A new problem or question every 2 to 3 minutes. Answer held late.
 - [ ] One object planted early comes back at the end (strong ones used oranges, a boat, water).
 - [ ] Every claim has a source row. Unknown things are called unknown.
