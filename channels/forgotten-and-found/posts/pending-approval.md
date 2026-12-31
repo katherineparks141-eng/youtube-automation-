@@ -27,6 +27,12 @@
 - Today (Thu) is Forgotten & Found's day; next F&F slot is Mon 1/4 (script 18, "Carroll A.
   Deering", is already researched and ready in `channels/forgotten-and-found/ready/18-carroll-deering/`).
 
+## 2026-12-31 — "Andrée's balloon" (17) PUBLISHED
+- Katie approved on GitHub within minutes of dispatch. Run 52975793231 succeeded.
+  Public: https://youtu.be/dvS46MJik5A, thumbnail set. Per CLAUDE.md's 12/31 "today's video
+  already sent" rule, no second F&F video made today. Katie HQ to-do `r20261231-youtube-production-01`
+  ticked done.
+
 ## 2026-12-30 (evening, HQ-launched session): 17, "3 Men Flew a Leaking Balloon at the North Pole. The 4th Refused." STAGED, publish run not started
 - Payload `posts/17-andree-balloon-payload.json`, script and sources `scripts/17-andree-balloon.md`, staged as
   `post-forgotten-and-found-17` (video + thumbnail).
