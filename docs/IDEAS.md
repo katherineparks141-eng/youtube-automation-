@@ -27,7 +27,7 @@ States: open, weak, no proof, dropped, waits on Katie, done. "No data" = not rea
 | 19 | Lantern afraid of the dark | SM | RESEARCH: 12/31, every result under 1,300 views | REACH | Skip unless a recent hit appears | weak |
 | 20 | Fallen star | SM | RESEARCH: 12/31, search results under 1,300 views; one channel's "crumpled star" hit 297,648 (usual 89,500) | REACH | Skip unless a small channel's hit appears | weak |
 | 21 | History Shorts from our own scripts, free version (HQ-040) | F&F | KATIE: HQ-040 | REACH | Cut one Short from the newest ready script with `BUILD-TO-PASS-SHORT.md` | open |
-| 22 | Hook "can't believe people are still gatekeeping this" (HQ-043) | F&F | KATIE: HQ-043; used on the Flannan Short: 12 views against 9 (YT-011), too few to call | REACH | Katie decides: a fresh reviewer said it opens outside the moment (12/31) | waits on Katie |
+| 22 | Hook "can't believe people are still gatekeeping this" (HQ-043) | F&F | KATIE: HQ-043; used on the Flannan Short: 12 views against 9 (YT-011), too few to call | REACH | None: Katie dropped it 12/31. Open inside the story instead | DROPPED 12/31 |
 | 23 | youtube-agent-skill skills (HQ-057) | both | KATIE: HQ-057 | TRUST | Ask Katie for a yes to download | waits on Katie |
 | 24 | vidIQ to check similar channels before picking topics (HQ-075) | both | KATIE: HQ-075 | REACH | Katie signs in (dashboard to-do 12/31) | waits on Katie |
 | 25 | Sleepy Meadow on its own channel | SM | KATIE: her call (YT-014) | TRUST | Katie decides | waits on Katie |

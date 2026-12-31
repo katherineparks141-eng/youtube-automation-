@@ -26,11 +26,7 @@ Playbook doc.
   new history channels whose recent videos got far more views than their size, then write a better
   ORIGINAL script (never copy a transcript). Cut each long video into Shorts/TikTok/Reels clips that
   point back to it. See CLAUDE.md pipeline step 1.
-- **Hook test (HQ-043, Katie approved 2026-12-09):** no Short is queued in this repo yet
-  (all 10 posts so far are long-form). The NEXT Forgotten & Found Short that is not yet
-  made or published must use the hook **"can't believe people are still gatekeeping
-  this"** in its title and script. After it publishes, compare its views to the last 3
-  Shorts and note the result in `SESSION_HANDOFF.md`. Never publish, upload or schedule
-  without Katie's yes.
-- **HQ-043 status (2026-12-19):** Short 01 draft with the hook is in `shorts/` (unpublished,
-  awaiting Katie's yes); compare-views plan is in `SESSION_HANDOFF.md`. Draft payloads live in `shorts/`.
+- **Shorts open inside the story (Katie, 2026-12-31).** The first word is already in the moment, no hook line in
+  front of it. This ends the "can't believe people are still gatekeeping this" test (HQ-043): Short 01 used it and
+  got 12 views against 9, too few to call, and a fresh reviewer said the line delays the story. Follow
+  `docs/BUILD-TO-PASS-SHORT.md`. Draft payloads live in `shorts/`. Never publish, upload or schedule without Katie's yes.
