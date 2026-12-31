@@ -209,7 +209,7 @@ generation time still comfortably supports 2/week per channel before pushing fur
 
    | | Forgotten & Found | Sleepy Meadow |
    |---|---|---|
-   | New picture | every 6 s or less on average | every 10 to 15 s, gentle movement (our judgment, not measured) |
+   | New picture | after the first 30 s, every 10 s or less on average; none over 20 s (Katie, 2026-12-31) | every 10 to 15 s, gentle movement (our judgment, not measured) |
    | First 30 seconds | 8 pictures or more | 2 or more |
    | On-screen words | names, dates, numbers; 4 words or fewer | rare and soft; 4 words or fewer |
    | Music | quiet; at the turning point the voice stops and low music or wind carries on. Never silent | `lullaby` mood, very quiet |
