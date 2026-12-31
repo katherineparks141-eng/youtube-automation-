@@ -1,3 +1,8 @@
+## 2026-12-31 09:15 · Checklist and dashboard audit
+**Done:** Every open checklist row checked against GitHub, YouTube, the media repo and the HQ log. Closed: YT-016 and YT-023 (Katie decided on 12/8 and 12/2), YT-026 (17 is live). YT-007 merged into YT-027. Corrected: YT-005, 008, 012, 018, 019, 021, 027. Added YT-029 (vidIQ, HQ-075). All 33 project videos are public. Stats refreshed 9:05 AM: 3 subscribers. Sleepy Meadow `CHANNEL.md` still said Amy; now Kristin. Nothing published, $0, 0 credits.
+**Next:** read the 12:30 PM run (YT-005, YT-027): no second video, and what `preflight.py net` says. The "blocked" result at 8:46 AM came from a session opened before Katie's change, so it doesn't count.
+**Waiting on:** Katie: Flannan yes (YT-009), Shorts yes (YT-010), Google sign-in (YT-022), the 6/30 number (YT-021), own channel for Sleepy Meadow (YT-014).
+
 ## 2026-12-31 09:05 · Sleepy Meadow voice is now Kristin
 **Done:** Katie picked `kristin` (YT-017 closed). Docs, `setup_tts_voices.sh`, `make_short.py` notes and the First Snow README use it; its files are in the media repo. First Snow re-measured: 10:40, shot list passes. "Oona" is respelled in `say.json`.
 **Next:** First Snow is the next Sleepy Meadow video; it still waits on the picture-site test (YT-027). Then the entry below.

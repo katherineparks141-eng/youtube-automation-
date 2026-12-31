@@ -1,7 +1,7 @@
 # The Ross Sea party (F&F 16)
 
 Channel: Forgotten & Found | Pillar: Survival & Exploration | Made for kids: no
-Status 2026-12-30: script written and narrated; number 16 is taken. Not published.
+Status: live since 2026-12-30, https://youtu.be/et7BeKl5rh8
 
 Built from `docs/FF_SCRIPT_TEMPLATE.md`. Topic is from `research/2026-12-23-breakout-research.md`. A yt-dlp search on 2026-12-30 found no breakout on this story (top results a few thousand views), so the pattern comes from that research file.
 

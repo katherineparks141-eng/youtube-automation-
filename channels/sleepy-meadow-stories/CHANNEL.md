@@ -6,7 +6,7 @@ Playbook doc.
 
 - **Format:** narrated original illustrated bedtime stories, soft painterly storybook
   art, consistent original characters (Pip the bunny is the first)
-- **Narrator voice:** Piper `en_US-amy-medium` — warm
+- **Narrator voice:** Piper `en_US-kristin-medium`, usual pace (Katie, 2026-12-31)
 - **Postiz project key:** `forgotten-and-found` (shares the channel for now)
 - **YouTube channel:** "Katie Tuell" (integration id `cmvy6plen09q6nk0750rg2fha`)
 - **Made for kids:** Yes — this is a real compliance declaration, not a default; see
@@ -19,7 +19,7 @@ Playbook doc.
 - **Pip redesign (Katie, 2026-11-10):** the old look (brown bunny, blue top, burrow with
   round window, lantern, basket) was too close to Peter Rabbit. Use only the new design in
   `character-reference.json`, and check every image against its `doNot` list. Stories 01-03
-  use the old look; Katie is reviewing them.
+  use the old look; Katie decided on 2026-12-08 to keep 01 and 02 public. 03 was never uploaded.
 
 ## Script research (HQ-045, Katie approved 2026-12-09)
 
