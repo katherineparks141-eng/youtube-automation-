@@ -297,6 +297,7 @@ report. It's read-only reporting — no approval needed to refresh it.
   2 MB). It is staged next to `video.mp4`; the publisher uploads it and refuses a long video without it.
 - **Thumbnail:** one clear subject, 4 words or fewer, readable at phone size (shrink it to 168 px wide
   and look). It never repeats the title: the thumbnail carries the feeling, the title carries the facts.
+  (Sleepy Meadow has its own rule below.)
 - **Forgotten & Found titles:** people + a number + an outcome you need explained, with the name
   someone would search for, 100 characters or fewer, the hook inside the first 60 (Katie,
   2026-12-31; it replaces the "70" in the routine prompt). Not the topic
@@ -304,7 +305,9 @@ report. It's read-only reporting — no approval needed to refresh it.
 - **Sleepy Meadow titles:** not always "The Bunny Who…". Name the animal, the want or the season.
 - **Keep a consistent visual template per channel** (palette, art style, character
   model) so returning viewers recognize the video in-feed before reading anything.
-- **Sleepy Meadow thumbnails: one calm character and 2 to 4 soft words.** No shocked faces, no
+- **Sleepy Meadow thumbnails: one big face with a clear, gentle feeling (worried, sleepy, hopeful), plus the story's name
+  in up to 5 words** (Katie, 2026-12-31; it replaces "one calm character" in the routine prompt). The name may repeat
+  the title. No terror, no shocked faces, no
   arrows. Research on kids-channel trust signals shows exaggerated/clickbait thumbnails on children's
   content actively *hurt* recommendations — the opposite of adult-niche advice.
 - **Hashtags:** 3–5 in the description (one in the first 100 characters), 1–2 max in

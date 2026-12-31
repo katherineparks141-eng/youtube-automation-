@@ -35,4 +35,5 @@ Shorts/TikTok/Reels clips that point back to it. See CLAUDE.md pipeline step 1.
 - Once a month, one long low-stimulation compilation from finished stories (25 to 60 minutes).
   Leave out stories 01-03 (old Pip design) and any made from preview-size pictures.
 - A new picture every 10 to 15 seconds with gentle movement. That pace is our judgment, not measured.
-- Thumbnail: one calm character and 2 to 4 soft words. No shocked faces, no arrows.
+- Thumbnail: one big face with a clear, gentle feeling, plus the story's name in up to 5 words. No terror, no shocked
+  faces, no arrows.

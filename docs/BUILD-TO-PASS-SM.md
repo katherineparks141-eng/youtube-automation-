@@ -18,9 +18,10 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 - [ ] Never starts "The Bunny Who". Doesn't look like our last five titles. 100 characters or fewer.
 
 ## 3. Thumbnail (20)
-- [ ] One calm character, one big face with a clear feeling (gentle worried or sleepy is fine).
+- [ ] One big face with a clear, gentle feeling (worried, sleepy, hopeful). It fills a third of the picture or more.
 - [ ] Bright against dark (warm light on blue night), readable at 168 px wide.
-- [ ] 2 to 4 soft words. No shocked faces, no arrows.
+- [ ] The story's name in up to 5 words, large and easy to read. It may repeat the title.
+- [ ] No terror, no shocked faces, no arrows.
 
 ## 4. First 30 seconds (20)
 - [ ] Character named in the first 10 seconds.

@@ -1,7 +1,7 @@
 ## 2026-12-31 15:05 · Content deep dive
 **Done:** Full report in `docs/DEEP-DIVE-2026-12-31.md`. Cause: 29 of 33 videos began with no proof anyone wanted them; 1.4% of people shown our videos click. New: `docs/BUILD-TO-PASS-*.md`, idea card and `preflight.py idea`, `docs/IDEAS.md`, `docs/FIX-LIST.md`, silence check, fresh research file. YT-005 and YT-027 closed; YT-030 to YT-033 added. Proof: 1 of 3 ideas passed a fresh review. $0, 0 credits, nothing published.
 **Next:** Fri 1/1 run: First Snow, fixing its row on `docs/FIX-LIST.md` first. Mon 1/4: the Karluk, not Carroll Deering. Tue 1/5: the lost mitten.
-**Waiting on:** Katie: four rules (YT-031), channel page (YT-032), plus the older ones below.
+**Waiting on:** Katie: channel page (YT-032), plus the older ones below.
 **Watch out:** the pre-check alone doesn't catch a weak story; the reviewer trial is on since 12/31 (YT-030). Check `docs/REVIEW-LOG.md` after the 1/1 run for its first rows.
 **Branch/uncommitted:** see the PR for this entry · nothing uncommitted
 

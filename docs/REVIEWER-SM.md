@@ -31,7 +31,7 @@ At the idea stage check only the ones that can exist yet (B3, B5, B7, B8, B9).
 |---|---|---|
 | Idea | 40 | A lovable animal or thing with ONE problem a 4-year-old feels at once (12). Something to look at and wonder about: snow, a train, a lantern, the sea (10). Not a story this channel has told, and not the same lesson in new clothes (8). Proof parents pick this kind of story now: read it off the idea card, never guess: 10 = an outside video from the last 60 days at 2x its channel's usual views, or one of our own best videos; 5 = the same but older; 0 = no card or no numbers |
 | Title | 20 | Names the animal and the trouble or the wish (10). Says bedtime story, so a parent can find it (5). Doesn't look like the last five titles (5) |
-| Thumbnail | 20 | One big face with a clear feeling (8). Bright against dark, reads at 168 px wide (6). The story's name or 2 to 4 soft words, easy to read (6) |
+| Thumbnail | 20 | One big face with a clear feeling (8). Bright against dark, reads at 168 px wide (6). The story's name in up to 5 words, large and easy to read; it may repeat the title (6) |
 | First 30 seconds | 20 | We meet the character by name in the first 10 seconds (8). The trouble or wish is out by 0:20 (7). Someone speaks, or there is a sound to copy (5) |
 
 ## 4. Score, finished video (100)

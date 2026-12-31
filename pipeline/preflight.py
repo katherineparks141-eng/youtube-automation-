@@ -27,6 +27,7 @@ import shotlist  # noqa: E402
 from automation import rules  # noqa: E402
 
 
+THUMB_WORDS = {"sleepy-meadow-stories": 5}   # the story's name (Katie, 2026-12-31); 4 everywhere else
 JOBS = ("REACH", "TRUST", "ACTION")
 PROOF_MAX_AGE = 60      # days; older outside proof is a warning
 PROOF_MIN_TIMES = 2     # outside views against that channel's usual views
@@ -117,8 +118,11 @@ def check_idea(card, today=None):
     on_thumb = words(thumb.get("words") or "")
     if not on_thumb:
         bad.append("missing thumbnail words")
-    elif len(on_thumb) > shotlist.MAX_TEXT_WORDS:
-        bad.append(f"thumbnail has {len(on_thumb)} words, {shotlist.MAX_TEXT_WORDS} at most")
+    elif len(on_thumb) > (most := THUMB_WORDS.get(channel, shotlist.MAX_TEXT_WORDS)):
+        bad.append(f"thumbnail has {len(on_thumb)} words, {most} at most")
+    elif channel == "sleepy-meadow-stories":
+        if not set(on_thumb) & set(words(title)):
+            warn.append("thumbnail words should be the story's name, as in the title")
     elif set(on_thumb) <= set(words(title)):
         bad.append("thumbnail words only repeat the title: add a new fact or feeling")
 
