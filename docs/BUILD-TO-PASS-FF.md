@@ -36,7 +36,8 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 - [ ] Every claim has a source row. Unknown things are called unknown.
 
 ## 6. Pictures and sound
-- [ ] Sharp real pictures that match the words said over them; new one every 6 s or less on average.
+- [ ] Sharp real pictures that match the words said over them; 8 or more in the first 30 s, then a new one every 10 s or
+      less on average, none held over 20 s.
 - [ ] Every AI picture labeled "AI illustration" on screen. Picture rights listed. No childish or cartoon art.
 - [ ] No silence ever: when the voice stops, low music or wind carries on.
 

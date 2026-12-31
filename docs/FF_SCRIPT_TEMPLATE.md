@@ -49,7 +49,7 @@ minutes. The comment question stays near the middle. If a part only repeats, cut
 
 ## Checks before assembly
 
-- **New picture every 6 seconds or less on average.** Eight or more in the first 30 seconds.
+- **Eight or more pictures in the first 30 seconds, then a new one every 10 seconds or less on average.** None held over 20 seconds.
 - Real public-domain photos first, AI illustration only where no photo exists, labeled on screen.
 - Nothing under 1280 px wide shown full screen. Never use a preview-size image.
 - 15 to 35 text moments, 4 words or fewer each: names, dates, numbers.

@@ -140,12 +140,20 @@ class Shots(unittest.TestCase):
             self.assertEqual(a["end"], b["start"])
 
     def test_first_30_seconds(self):
-        self.assertTrue(any("first 30 s" in b for b in shotlist.check(spec(), TIMES)))   # 6, needs 8
+        self.assertTrue(any("in the first 30 s" in b for b in shotlist.check(spec(), TIMES)))   # 6, needs 8
 
     def test_slow_pictures_flagged_for_history_not_bedtime(self):
-        slow = spec(50)
-        self.assertTrue(any("every 10.0 s" in b for b in shotlist.check(slow, TIMES)))
+        slow = spec(33)      # a picture every 15 s
+        self.assertTrue(any("after the first 30 s, needs 10" in b for b in shotlist.check(slow, TIMES)))
+        self.assertFalse(any("on average" in b for b in shotlist.check(spec(50), TIMES)))   # every 10 s is fine
         self.assertEqual(shotlist.check({**slow, "channel": "sleepy-meadow-stories"}, TIMES), [])
+
+    def test_quick_start_does_not_excuse_a_slow_rest(self):
+        fast = [{"text": f"Quick {n} one.", "start": n * 3.0, "end": n * 3.0 + 2.5} for n in range(10)]
+        rest = [{"text": f"Slow {n} one.", "start": 30 + n * 12.0, "end": 41 + n * 12.0} for n in range(40)]
+        times = {"total": 510.0, "sentences": fast + rest}
+        shots = [{"cue": s["text"][:-5], "color": "#000000"} for s in fast + rest]
+        self.assertTrue(any("every 12.0 s" in b for b in shotlist.check({**spec(), "shots": shots}, times)))
 
     def test_too_short_says_add_story(self):
         short = {"total": 100.0, "sentences": TIMES["sentences"][:20]}

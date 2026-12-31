@@ -21,8 +21,8 @@ See assemble_shots.py for the optional extras (panel, path, highlight, fade ...)
 import re
 
 LIMITS = {
-    # length in seconds, average and longest shot, pictures in the first 30 s
-    "forgotten-and-found": {"min_len": 480, "max_len": 840, "avg_shot": 6.0, "max_shot": 12.0, "first30": 8},
+    # length in seconds, average shot (counted from avg_from seconds on) and longest shot, pictures in the first 30 s
+    "forgotten-and-found": {"min_len": 480, "max_len": 840, "avg_shot": 10.0, "avg_from": 30, "max_shot": 20.0, "first30": 8},
     "sleepy-meadow-stories": {"min_len": 480, "max_len": 780, "avg_shot": 15.0, "max_shot": 20.0, "first30": 2},
 }
 MIN_CROP_W = 1280      # real pixels across the frame; under this a full-screen picture looks soft
@@ -82,9 +82,12 @@ def check(spec, timings, image_size=None):
         bad.append(f"video is {total / 60:.1f} min, needs {lim['min_len'] / 60:.0f}+; add story, not silence")
     if total > lim["max_len"]:
         bad.append(f"video is {total / 60:.1f} min, over {lim['max_len'] / 60:.0f}")
-    avg = total / len(shots)
-    if avg > lim["avg_shot"]:
-        bad.append(f"a new picture every {avg:.1f} s on average, needs {lim['avg_shot']:.0f} or less")
+    start = lim.get("avg_from", 0)
+    late = [s for s in shots if s["start"] >= start]
+    avg = (total - late[0]["start"]) / len(late) if late else total
+    if round(avg, 1) > lim["avg_shot"]:
+        after = f" after the first {start} s" if start else ""
+        bad.append(f"a new picture every {avg:.1f} s on average{after}, needs {lim['avg_shot']:.0f} or less")
     early = sum(1 for s in shots if s["start"] < 30)
     if early < lim["first30"]:
         bad.append(f"{early} pictures in the first 30 s, needs {lim['first30']}+")
