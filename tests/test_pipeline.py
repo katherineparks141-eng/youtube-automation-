@@ -58,6 +58,10 @@ class Idea(unittest.TestCase):
         self.assertIn("under 2x", self.bad(source__numbers__outside_views=2000))
         self.assertIn("date", self.bad(source__numbers__date=""))
 
+    def test_history_length_is_8_to_14_minutes(self):
+        lim = preflight.shotlist.LIMITS["forgotten-and-found"]
+        self.assertEqual((lim["min_len"], lim["max_len"]), (8 * 60, 14 * 60))
+
     def test_tiny_proof_is_a_warning_not_a_fail(self):
         bad, warn = preflight.check_idea(self.card(source__numbers__outside_views=1323, source__numbers__channel_usual_views=13), TODAY)
         self.assertEqual(bad, [])

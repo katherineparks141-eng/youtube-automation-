@@ -17,7 +17,11 @@ Made 2026-12-23 from three breakout videos on small, new channels, rebuilt in ou
 
 *Just over six months old, so it is not in the "under six months" table. Used here for its structure only.
 
-## The outline (8 to 9 minutes)
+## The outline (8 to 14 minutes)
+
+As long as the story keeps opening new questions, never longer. The times below are for a 9 minute video. A longer one
+keeps parts 1 to 3 at the same times and grows parts 5 to 7: more problems, each with a fix and a new threat, every 2 to 3
+minutes. The comment question stays near the middle. If a part only repeats, cut it.
 
 | Part | Time | Job | Our rule |
 |---|---|---|---|
@@ -33,10 +37,10 @@ Made 2026-12-23 from three breakout videos on small, new channels, rebuilt in ou
 
 ## Checks before narration
 
-- **1,550 to 1,700 words.** Then measure the real audio. The narrator says about 160 to 200 words a minute depending on the sentences, so word count alone is not proof. Under 8:00 means add story, not slower speech.
+- **About 1,250 to 2,150 words.** Then measure the real audio. The `joe` voice said about 155 words a minute on the balloon video (one video), so word count alone is not proof. Over 14:00 means cut. Under 8:00 means add story, not slower speech.
 - 0.3 seconds of pause after each sentence.
 - Hook lands in the first 15 seconds.
-- 7 to 9 chapters, each titled with a question or an event, not a label.
+- 7 to 9 chapters (up to 12 in a longer video), each titled with a question or an event, not a label.
 - Every chapter ends on something unresolved, except the last.
 - Every claim has a source row. If sources disagree on a date, say so in the notes and use the closest record.
 - If a famous quote can't be found in the original, leave it out.
