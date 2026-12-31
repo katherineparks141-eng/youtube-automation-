@@ -1,0 +1,27 @@
+{
+ "channel": "sleepy-meadow-stories",
+ "format": "long",
+ "source": {
+  "tag": "RESEARCH",
+  "proof": [
+   "https://www.youtube.com/watch?v=tIreOwfjQNo"
+  ],
+  "numbers": {
+   "outside_views": 348006,
+   "channel_usual_views": 530,
+   "date": "2026-12-12"
+  }
+ },
+ "job": "REACH",
+ "who": "Parents of 3 to 6 year olds looking for a calm winter story",
+ "why_stop": "A small red mitten with a worried face, alone in the snow",
+ "stop": "yes",
+ "what_next": "Play another Sleepy Meadow story",
+ "title": "Mimi the Little Mitten Is Lost in the Snow | Bedtime Story",
+ "thumbnail": {
+  "subject": "a red mitten with a big worried face in blue snow, warm window light behind",
+  "words": "Come Back?"
+ },
+ "first_30_seconds": "Plop. A little red mitten landed in the snow. Her name was Mimi. \"Wait!\" she called. \"You dropped me!\" But the small boots went crunch, crunch, crunch, all the way home. Now Mimi was lost. The sky was turning blue. And somewhere, one small hand was getting cold.",
+ "already_made_check": "Searched channels/sleepy-meadow-stories and docs/IDEAS.md for mitten on 2026-12-31: not found."
+}

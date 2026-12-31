@@ -10,6 +10,7 @@ SCORE.json:
 
 Moods: fog, warm, tense, grief, hope (history) and lullaby (bedtime). "wind" is 0-1.
 The same seed always gives the same music; change it for each video so no two sound alike.
+"silences" are moments where the music dips to a low bed, still audible. It never goes to zero.
 The track is meant to sit about 20 dB under the voice; assemble_shots.py does that mix.
 """
 import json
@@ -29,6 +30,18 @@ MOODS = {
     "hope": ([[34, 41, 50, 53, 60], [41, 48, 57, 60], [36, 43, 52, 62], [38, 45, 53, 57]], 7.0, 0.42, 1.6),
     "lullaby": ([[48, 55, 60, 64], [45, 52, 60, 64], [41, 48, 57, 60], [43, 50, 59, 62]], 6.0, 0.55, 2.2),
 }
+
+
+DIP = 0.35      # music level inside a "silences" window: about 9 dB down, never silent
+
+
+def dip_gain(n, silences):
+    gain = np.ones(n, np.float32)
+    t = np.arange(n) / SR
+    for a, b in silences:
+        ramp = np.clip(np.maximum((a - t) / 0.5, (t - b) / 1.5), 0, 1)
+        gain *= (DIP + (1 - DIP) * ramp).astype(np.float32)
+    return gain
 
 
 def hz(note):
@@ -140,10 +153,7 @@ def build(spec):
     mix = music * 0.8
     if windy.max() > 0:
         mix = mix + wind(n, rng) * windy[:, None] * 0.55
-    gain = np.ones(n, np.float32)
-    for a, b in spec.get("silences", []):
-        t = np.arange(n) / SR
-        gain *= np.clip(np.maximum((a - t) / 0.5, (t - b) / 1.5), 0, 1).astype(np.float32)
+    gain = dip_gain(n, spec.get("silences", []))
     mix *= gain[:, None]
     mix *= swell(n, 1.5, 3.5)[:, None]
     return mix / (np.abs(mix).max() + 1e-9) * 0.7

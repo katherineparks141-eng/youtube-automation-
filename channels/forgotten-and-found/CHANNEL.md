@@ -6,6 +6,8 @@ Playbook doc.
 
 - **Pillars:** Unsolved & Unexplained (35%), Lost Places (25%), Folklore with a History
   (25%), Strange But True (15%)
+  Pillars are labels for playlists: the topic is picked by the order in CLAUDE.md pipeline step 1 ("Start at the
+  idea") and needs an idea card, never by which pillar is underweight.
 - **Narrator voice:** Piper `en_US-joe-medium`, normal speed (Katie, 2026-12-31)
 - **Postiz project key:** `forgotten-and-found`
 - **YouTube channel:** "Katie Tuell" (integration id `cmvy6plen09q6nk0750rg2fha`) —

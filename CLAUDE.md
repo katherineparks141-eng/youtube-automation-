@@ -79,6 +79,20 @@ generation time still comfortably supports 2/week per channel before pushing fur
 
 (Steps 1 to 4 rewritten 2026-12-23 with Katie's yes. Why: `research/2026-12-23-breakout-research.md`.)
 
+**Start at the idea (added 2026-12-31). No tag, no build.**
+- Before writing anything, read the channel's sheet: `docs/BUILD-TO-PASS-FF.md`, `-SM.md` or `-SHORT.md`. This file wins if they differ.
+- Take the idea from the fix list (`docs/FIX-LIST.md`), then `docs/IDEAS.md`: follow-ups to our best videos first, then
+  Katie's ideas, then research. Fill in an idea card (`docs/idea-card.example.json`), save it as
+  `channels/<channel>/scripts/<NN>-<slug>-idea.json` and run `python3 pipeline/preflight.py idea <card>`. Fix it or pick
+  another idea until it says OK. A video from `ready/` gets a card first too.
+- **First run of each week:** look in the session handoff, `docs/CHECKLIST.md` and `docs/IDEAS.md` for new ideas from
+  Katie and give each a next step. Add 2 or more fresh research ideas with numbers to `docs/IDEAS.md`. Read the NEWEST
+  file in `research/`, not a fixed name.
+- **Check date:** on the first run on or after 2027-01-28, work out the middle 7-day view count of the long videos
+  published since 2027-01-04, per channel, from the git history of `data/youtube-analytics.json`. Before: F&F 1, Sleepy
+  Meadow 0. It worked if F&F is 25 or more AND Sleepy Meadow is 10 or more. If not, say plainly in the log and in one
+  dashboard to-do that the fixes did not work and we change course.
+
 0. **Look for finished work first (added 2026-12-30).** In this order, for today's channel only:
    - **Today's video already sent (added 2026-12-31).** Run `gh run list --workflow publish.yml --limit 5`. If a publish run
      for this channel's newest payload was started today (Eastern time), whether waiting for Katie or finished, today's video
@@ -96,6 +110,7 @@ generation time still comfortably supports 2/week per channel before pushing fur
    - **A ready script.** `channels/<channel>/ready/<NN>-<slug>/` holds a researched script (`vo.txt`), its notes and
      often a shot list. Use the lowest number, follow its `README.md`, and move the folder's script into `scripts/`
      when the video is staged. A topic in `ready/` is taken: don't use it for anything else.
+     If the fix list says SWAP for that script, leave it in `ready/` and build what the row names instead.
    - Neither: start at step 1.
    Then run `python3 pipeline/preflight.py net` and put its output in the log. Cloud runs have been refused by
    Hugging Face, Canva and cloudfront.net. If "Higgsfield picture files" is blocked, **don't spend credits**: a picture
@@ -174,7 +189,7 @@ generation time still comfortably supports 2/week per channel before pushing fur
    | New picture | every 6 s or less on average | every 10 to 15 s, gentle movement (our judgment, not measured) |
    | First 30 seconds | 8 pictures or more | 2 or more |
    | On-screen words | names, dates, numbers; 4 words or fewer | rare and soft; 4 words or fewer |
-   | Music | quiet, with real silence at the turning point | `lullaby` mood, very quiet |
+   | Music | quiet; at the turning point the voice stops and low music or wind carries on. Never silent | `lullaby` mood, very quiet |
 
    Before staging, run `python3 pipeline/preflight.py final SHOTS.json video.mp4 thumbnail.jpg`, fix
    everything it prints, then watch the finished video from start to end.
@@ -253,6 +268,8 @@ report. It's read-only reporting — no approval needed to refresh it.
 
 ## Packaging rules (titles, thumbnails, hashtags, tags, captions)
 
+- **The publisher does NOT set an end screen** (none of our newest videos have one). The description link and the spoken
+  pointer have to do the job. Link the best-fitting GOOD video, never one with known errors (Flannan Isles, YT-009).
 - **Every long video needs its own thumbnail file** (`thumbnail.jpg`, 1280x720, JPG or PNG, under
   2 MB). It is staged next to `video.mp4`; the publisher uploads it and refuses a long video without it.
 - **Thumbnail:** one clear subject, 4 words or fewer, readable at phone size (shrink it to 168 px wide

@@ -26,7 +26,7 @@ Made 2026-12-23 from three breakout videos on small, new channels, rebuilt in ou
 | 3. Who and why | 0:30 to 1:20 | What this person wanted before it went wrong | One human reason to care |
 | 4. The place and the plan | 1:20 to 2:40 | Where, who else, what was promised | Plant one detail that comes back later |
 | 5. First crack | 2:40 to 3:45 | The help that doesn't come | End on a new problem |
-| 6. The point of no return | 3:45 to 4:40 | The decision everyone remembers | Exact time or date if a source has it. Then two seconds of quiet |
+| 6. The point of no return | 3:45 to 4:40 | The decision everyone remembers | Exact time or date if a source has it. Then the voice stops for two seconds; low music or wind carries on, never silence |
 | 7. Surviving it | 4:40 to 7:10 | Problem, fix, new threat, three times | **Comment question here, near the middle.** One warm or funny moment |
 | 8. The answer we have | 7:10 to 8:30 | What was found, the theories, what stays unproven | Say plainly what is not known |
 | 9. Close | 8:30 to 8:55 | What became of them, then a true link to one live F&F video | Name the video. No "smash subscribe" |
