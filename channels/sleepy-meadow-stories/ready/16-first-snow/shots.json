@@ -1,0 +1,969 @@
+{
+ "channel": "sleepy-meadow-stories",
+ "timings": "timings.json",
+ "narration": "narration.wav",
+ "music": "score.wav",
+ "tail": 6.0,
+ "shots": [
+  {
+   "cue": "At the edge of the Sleepy",
+   "image": "pic/meadow.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle had seen spring",
+   "image": "pic/seasons.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "But there was one thing",
+   "image": "pic/meadow.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.4,
+    1.15
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "You see, hedgehogs",
+   "image": "pic/nest_dream.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Every year, the snow",
+   "image": "pic/snow_roof.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "What is it like",
+   "image": "pic/friends.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "It's quiet",
+   "image": "pic/friends.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.54,
+    0.5,
+    1.2
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "That evening, the air",
+   "image": "pic/sniff.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Pip, she whispered",
+   "image": "pic/friends.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle's mother had made",
+   "image": "pic/winter_nest.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Please",
+   "image": "pic/winter_nest.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.54,
+    0.5,
+    1.2
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "One more evening, she said",
+   "image": "pic/winter_nest.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "And if the snow",
+   "image": "pic/sniff.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "So Pip put on",
+   "image": "pic/set_off.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "First, they came",
+   "image": "pic/pond.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Down at the bottom",
+   "image": "pic/frog.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "One small bubble",
+   "image": "pic/pond.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.55,
+    1.2
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle looked up at the sky",
+   "image": "pic/set_off.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Goodnight, pond",
+   "image": "pic/pond.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.15
+   ]
+  },
+  {
+   "cue": "Next, they came to the old",
+   "image": "pic/oak.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "High up, in a round",
+   "image": "pic/squirrels.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "One sleepy tail",
+   "image": "pic/squirrels.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "Thistle looked up, through",
+   "image": "pic/oak.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.35,
+    1.2
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1.05
+   ]
+  },
+  {
+   "cue": "Goodnight, tree",
+   "image": "pic/oak.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.55,
+    1.05
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Next, they came to the wide",
+   "image": "pic/field.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "The dormice lived there",
+   "image": "pic/dormice.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle listened",
+   "image": "pic/dormice.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Nobody answered",
+   "image": "pic/field.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Thistle gave a little yawn",
+   "image": "pic/yawn.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "And there was no snow",
+   "image": "pic/field.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.46,
+    0.5,
+    1.08
+   ],
+   "to": [
+    0.54,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "cue": "Last of all",
+   "image": "pic/owl.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Goodnight, Oona, said",
+   "image": "pic/owl.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.54,
+    0.5,
+    1.15
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1.15
+   ]
+  },
+  {
+   "cue": "I'm waiting for the snow",
+   "image": "pic/yawn.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Oona tucked in",
+   "image": "pic/owl_close.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "When you're asleep",
+   "image": "pic/snow_roof.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle's eyes grew",
+   "image": "pic/owl.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "No, little one",
+   "image": "pic/owl_close.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Thistle thought about that",
+   "image": "pic/snow_roof.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.46,
+    0.5,
+    1.15
+   ],
+   "to": [
+    0.54,
+    0.5,
+    1.15
+   ]
+  },
+  {
+   "cue": "And somewhere inside",
+   "image": "pic/walk_home.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "cue": "They walked past the quiet field",
+   "image": "pic/walk_home.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.06
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.15
+   ]
+  },
+  {
+   "cue": "And then, something touched",
+   "image": "pic/nose.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle stood still",
+   "image": "pic/snowfall.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "And then, another one",
+   "image": "pic/snow_wide.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "They landed on Pip's",
+   "image": "pic/snowfall.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.54,
+    0.5,
+    1.2
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "She waited to hear",
+   "image": "pic/snow_wide.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Oh, whispered Thistle",
+   "image": "pic/nose.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "And the two friends",
+   "image": "pic/snow_wide.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.55,
+    1.2
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Mother Hedgehog was waiting",
+   "image": "pic/home_door.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "I saw it, said Thistle",
+   "image": "pic/home_door.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.54,
+    0.5,
+    1.15
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1.15
+   ]
+  },
+  {
+   "cue": "Pip, said Thistle",
+   "image": "pic/home_door.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "cue": "Thistle climbed down",
+   "image": "pic/tucked_in.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Her mother curled around",
+   "image": "pic/tucked_in.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "Outside, the snow",
+   "image": "pic/snow_pond.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "The snow came down on the old",
+   "image": "pic/snow_oak.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "The snow came down on the wide",
+   "image": "pic/snow_field.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "And the snow came down on the roof",
+   "image": "pic/snow_roof.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Thistle breathed in",
+   "image": "pic/tucked_in.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.1
+   ]
+  },
+  {
+   "cue": "Goodnight, Thistle",
+   "image": "pic/snow_roof.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "cue": "The snow is outside",
+   "image": "pic/snow_wide.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.12
+   ]
+  },
+  {
+   "cue": "Sleep softly",
+   "image": "pic/snow_field.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ]
+}
