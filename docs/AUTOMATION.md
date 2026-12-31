@@ -33,8 +33,8 @@ after midnight Pacific. `uploadLimitExceeded` -> human. Rate throttles -> backof
    channel once to get a refresh token. File the quota extension audit if usage nears 6
    uploads/day.
 2. Run `python3 -m automation.get_refresh_token` (needs YT_CLIENT_ID/YT_CLIENT_SECRET exported); it sets all three repo secrets.
-   Watch time (12/30): the daily stats also ask for minutes watched and average percent. That stays `null` until Katie
-   enables the YouTube Analytics API in the Google Cloud project and runs this command once more (YT-022).
+   Watch time (12/30): the daily stats also ask for minutes watched and average percent. Katie turned on the
+   YouTube Analytics API 12/31 and it works with the 11/9 sign-in (YT-022). A video with no data yet stays `null`.
 3. Repo Settings > Environments > new `publish-approval` > Required reviewers = you.
 4. Tell the routine to dispatch instead of calling `postiz.py --yes`.
 
