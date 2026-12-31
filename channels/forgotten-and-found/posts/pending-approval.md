@@ -1,5 +1,12 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-30 (evening, HQ-launched session): 17, "3 Men Flew a Leaking Balloon at the North Pole. The 4th Refused." STAGED, publish run not started
+- Payload `posts/17-andree-balloon-payload.json`, script and sources `scripts/17-andree-balloon.md`, staged as
+  `post-forgotten-and-found-17` (video + thumbnail).
+- **Production routine: this is the Thu 12/31 video (CLAUDE.md step 0).** Check it, then dispatch `publish.yml`. Don't make another one.
+- Also ready: 18 (Carroll A. Deering) in `ready/`, Shorts 03 and 04 in `shorts/` (each needs its own yes), and the Flannan
+  correction in `posts/12-flannan-isles-correction.md` (needs one yes).
+
 ## 2026-12-30 — catch-up status (from result files, run logs and YouTube Studio)
 - 15 (Wrangel Island) published 2026-12-30 19:09 UTC, run 52819724247, https://youtu.be/wW3dt9j3l1Q. Thumbnail failed: "forbidden" (issue #32); Studio shows intermediate features "Eligible", not enabled, so the channel is not phone-verified.
 - 01-14 and Shorts 01-02 are live. Nothing else is staged or waiting. Run 50118073578 (13) is marked failed, but its result file shows it went live 2026-12-19.
