@@ -1,5 +1,22 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-31 (scheduled run, afternoon) — today's video already sent, no second one made
+- `gh run list --workflow publish.yml --limit 10`: today's F&F payload (17, Andrée's balloon) already
+  has a `publish.yml` run started today (`52975793231`, dispatched this morning, completed success,
+  published 13:51:29Z, live at https://youtu.be/dvS46MJik5A). Per CLAUDE.md step 0 ("today's video
+  already sent"), that means today's video is done — no second F&F video made, no second dispatch,
+  no credits spent. No open "Publish blocked" issues (`gh api .../issues?state=open` → `[]`).
+- STEP 1.5: dashboard analytics (`dashboard/youtube-analytics` and the `youtube` project card on
+  `dashboard/current`) were already refreshed by the same earlier session today (`lastRefreshed`
+  2026-12-31T14:05:57Z, subscribers 3, totalViews 4,347, subscribersNetChange +1 vs. 12/30's 2) —
+  confirmed current, nothing stale to re-push.
+- `python3 pipeline/preflight.py net`: Wikimedia photos, Wikimedia Commons, Library of Congress,
+  YouTube (yt-dlp), Higgsfield picture files, and map data all `ok`. Internet Archive `blocked`
+  (agent-proxy 403, same known cloud-run limitation CLAUDE.md already notes for Hugging
+  Face/Canva/cloudfront.net) — not a blocker today since no video is being produced. Moot either way:
+  no new video due today.
+- Next due: Sleepy Meadow "First Snow" on Fri 1/1; Forgotten & Found 18 (Carroll A. Deering) on Mon 1/4.
+
 ## 2026-12-31 (scheduled run) — "Andrée's balloon" (17) found staged, DISPATCHED for approval
 - STEP 1: `gh run list --workflow publish.yml --limit 10` showed the last run (52975793231 is this
   run's own dispatch below) — nothing else waiting, no open "Publish blocked" issues.
