@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-31T18:21:31+00:00",
+  "lastRefreshed": "2026-12-31T23:55:49+00:00",
   "channel": {
     "subscribers": 3,
     "totalViews": 4365,
@@ -15,9 +15,9 @@
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0
     },
     {
       "title": "The Lost Colony of Roanoke: Every Theory, Ranked",
@@ -28,9 +28,9 @@
       "views": 7,
       "likes": 1,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 3,
+      "avgViewSeconds": 50,
+      "avgViewPercent": 11.48
     },
     {
       "title": "The Dancing Plague of 1518: When a City Danced Itself to Death",
@@ -41,9 +41,9 @@
       "views": 3,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 40,
+      "avgViewPercent": 8.52
     },
     {
       "title": "The Bunny Who Was Afraid of the Dark | A Sleepy Meadow Bedtime Story",
@@ -54,9 +54,9 @@
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 2,
+      "avgViewPercent": 1.8000000000000003
     },
     {
       "title": "The Bunny Who Counted the Stars | A Sleepy Meadow Bedtime Story",
@@ -80,9 +80,9 @@
       "views": 3,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0
     },
     {
       "title": "Port Royal: The Pirate City the Sea Swallowed in Two Minutes",
@@ -93,9 +93,9 @@
       "views": 2,
       "likes": 1,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 2,
+      "avgViewSeconds": 81,
+      "avgViewPercent": 22.34
     },
     {
       "title": "The Mary Celeste: The Ship Found Empty at Sea",
@@ -106,9 +106,9 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 3.9
     },
     {
       "title": "The Dyatlov Pass Incident: Nine Hikers, One Unexplained Night",
@@ -119,9 +119,9 @@
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0
     },
     {
       "title": "The Green Children of Woolpit: A Medieval Mystery No One Ever Solved",
@@ -145,9 +145,9 @@
       "views": 8,
       "likes": 1,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 3,
+      "avgViewSeconds": 47,
+      "avgViewPercent": 14.75
     },
     {
       "title": "The Great Molasses Flood: The Day Boston Drowned in Sugar",
@@ -158,9 +158,9 @@
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 38,
+      "avgViewPercent": 12.15
     },
     {
       "title": "Thonis-Heracleion: The Egyptian City That Sank for 1,200 Years",
@@ -171,9 +171,9 @@
       "views": 2,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 3.8599999999999994
     },
     {
       "title": "The Flannan Isles Lighthouse: Three Keepers Vanished Without a Trace",
@@ -181,9 +181,9 @@
       "videoId": "P1K-Ja9vN6w",
       "privacy": "public",
       "format": "long",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "minutesWatched": null,
       "avgViewSeconds": null,
       "avgViewPercent": null
@@ -197,9 +197,9 @@
       "views": 27,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 7,
+      "avgViewSeconds": 48,
+      "avgViewPercent": 12.27
     },
     {
       "title": "The Isdal Woman: The \"Unbreakable Code\" That Was Actually Solved in Days",
@@ -210,9 +210,9 @@
       "views": 2,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 11,
+      "avgViewPercent": 4.12
     },
     {
       "title": "5 People Landed on Wrangel Island in 1921. Only She Came Home.",
@@ -220,7 +220,7 @@
       "videoId": "wW3dt9j3l1Q",
       "privacy": "public",
       "format": "long",
-      "views": 29,
+      "views": 32,
       "likes": 0,
       "comments": 0,
       "minutesWatched": null,
@@ -288,9 +288,9 @@
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 6,
+      "avgViewPercent": 3.2199999999999998
     },
     {
       "title": "The Bunny Who Was Afraid to Try | A Sleepy Meadow Bedtime Story",
@@ -314,9 +314,9 @@
       "views": 2,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 4,
+      "avgViewSeconds": 132,
+      "avgViewPercent": 58.269999999999996
     },
     {
       "title": "The Bunny Who Was Afraid to Ask for Help | A Sleepy Meadow Bedtime Story",
@@ -379,9 +379,9 @@
       "views": 2,
       "likes": 0,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 7,
+      "avgViewPercent": 3.8599999999999994
     },
     {
       "title": "The Bunny Who Worried There Wasn't Enough Love | A Sleepy Meadow Bedtime Story",
@@ -415,12 +415,12 @@
       "videoId": "g29CFkJE6WM",
       "privacy": "public",
       "format": "short",
-      "views": 12,
+      "views": 15,
       "likes": 0,
-      "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "comments": 1,
+      "minutesWatched": 2,
+      "avgViewSeconds": 26,
+      "avgViewPercent": 61.23
     },
     {
       "title": "The Flying Dutchman's \"royal proof\" doesn't hold up #Shorts",
@@ -431,9 +431,9 @@
       "views": 10,
       "likes": 1,
       "comments": 0,
-      "minutesWatched": null,
-      "avgViewSeconds": null,
-      "avgViewPercent": null
+      "minutesWatched": 0,
+      "avgViewSeconds": 13,
+      "avgViewPercent": 95.95
     }
   ],
   "spendUsd": 0,
