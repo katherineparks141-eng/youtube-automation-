@@ -15,7 +15,7 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
   One story does not always carry over: many retellings of the same one sit under 500 views.
 
 ## 2. Title (20)
-- [ ] 70 characters or fewer. Understood in one read, no name you must already know.
+- [ ] 100 characters or fewer, the hook inside the first 60. Understood in one read, no name you must already know.
 - [ ] Two halves: setup with a number, then a turn. Hook inside the first 60 characters. Ordinary words.
 - [ ] Not "Topic Name: ...".
 - Shape: "They Left [who] on [where] in [year]. [The turn nobody expects]."

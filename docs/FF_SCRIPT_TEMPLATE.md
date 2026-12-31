@@ -53,7 +53,7 @@ Made 2026-12-23 from three breakout videos on small, new channels, rebuilt in ou
 
 ## Title and thumbnail
 
-- Title: people + number + an outcome you need explained. Keep the searchable name in it. 70 characters or fewer.
+- Title: people + number + an outcome you need explained. Keep the searchable name in it. 100 characters or fewer, the hook inside the first 60.
 - Not the topic name first with a colon. All 11 of our listed F&F videos did that.
 - Thumbnail: one real face or one clear object, 4 words or fewer, and it must say something the title doesn't.
 - Read it at phone size before using it.

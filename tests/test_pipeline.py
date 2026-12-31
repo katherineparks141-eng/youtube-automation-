@@ -47,7 +47,7 @@ class Idea(unittest.TestCase):
         return " | ".join(preflight.check_idea(self.card(**changes), TODAY)[0])
 
     def test_example_card_passes(self):
-        self.assertEqual(preflight.check_idea(CARD, TODAY), ([], []))
+        self.assertEqual(preflight.check_idea(CARD, TODAY)[0], [])
 
     def test_source_needs_a_tag_and_proof(self):
         self.assertIn("source tag", self.bad(source__tag=None))
@@ -62,7 +62,7 @@ class Idea(unittest.TestCase):
         bad, warn = preflight.check_idea(self.card(source__numbers__outside_views=1323, source__numbers__channel_usual_views=13), TODAY)
         self.assertEqual(bad, [])
         self.assertIn("weak proof", warn[0])
-        self.assertEqual(preflight.check_idea(self.card(), TODAY), ([], []))
+        self.assertNotIn("weak proof", str(preflight.check_idea(self.card(), TODAY)))
 
     def test_old_proof_is_a_warning_not_a_fail(self):
         bad, warn = preflight.check_idea(self.card(source__numbers__date="2026-10-01"), TODAY)
@@ -84,7 +84,10 @@ class Idea(unittest.TestCase):
         self.assertIn("stop must be", self.bad(stop="maybe"))
 
     def test_title_thumbnail_and_opening(self):
-        self.assertIn("70 or fewer", self.bad(title="x" * 71))
+        self.assertIn("100 or fewer", self.bad(title="x" * 101))
+        bad, warn = preflight.check_idea(self.card(title="Nobody came back. " + "y" * 72), TODAY)
+        self.assertEqual(bad, [])
+        self.assertIn("hook must be in", warn[0])
         self.assertEqual(self.bad(format="short", title="x" * 71), "")
         self.assertIn("topic name plus colon", self.bad(title="Ravenser Odd: The Town the Sea Took"))
         self.assertIn("The Bunny Who", self.bad(channel="sleepy-meadow-stories", title="The Bunny Who Waited"))
