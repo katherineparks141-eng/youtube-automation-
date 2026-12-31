@@ -1,6 +1,10 @@
-# Correction for the live Flannan Isles video (waiting for Katie's yes)
+# Correction for the live Flannan Isles video (posted 2026-12-31 with Katie's yes)
 
-Video: https://youtu.be/P1K-Ja9vN6w. Checked 2026-12-30. Nothing on YouTube has been changed.
+Video: https://youtu.be/P1K-Ja9vN6w. Checked 2026-12-30.
+
+**Posted 2026-12-31, exactly as written below, and read back after a reload:** the video comment, the description note and
+the Short comment (https://youtu.be/g29CFkJE6WM). **Not done: pinning.** YouTube asks for a one-time "advanced features"
+verification in Studio that only Katie can do. It is the only comment on the video, so it shows first anyway.
 
 ## What the video gets wrong
 
