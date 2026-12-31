@@ -21,7 +21,8 @@ Shorts numbers yet, so treat them as a starting point, not proof for Shorts.
 - [ ] 2 to 4 heavy words that add something the title doesn't. Put them in the card's `thumbnail`.
 
 ## 4. First 2 seconds, then the rest
-- [ ] First word is inside the moment. No greeting, no background.
+- [ ] First word is inside the moment. No greeting, no background, no hook line in front ("can't believe people are
+      still gatekeeping this" was dropped by Katie 12/31).
 - [ ] The question is open by second 3 and answered only near the end.
 - [ ] Put the whole opening (100 words or fewer) in the card's `first_30_seconds`.
 
