@@ -83,6 +83,12 @@ generation time still comfortably supports 2/week per channel before pushing fur
    - **Today's video already sent (added 2026-12-31).** Run `gh run list --workflow publish.yml --limit 5`. If a publish run
      for this channel's newest payload was started today (Eastern time), whether waiting for Katie or finished, today's video
      is done: don't make another, don't dispatch again, spend no credits. Do steps 1 and 1.5 and `preflight.py net`, log it, end.
+   - **Fix list (Katie, 2026-12-31: "Have the weekly social runs on our schedule fix the content for the following week on
+     our list").** If `docs/FIX-LIST.md` exists, read its OPEN rows for this channel. A row for the finished video or ready
+     script you are about to use: make that fix first. On the channel's first run of the week, also fix on paper (title,
+     description, thumbnail idea, script) the rows for videos due by the end of next week. Later rows wait. Set each row to
+     FIXED (date, file), SWAPPED, DROPPED, HELD (why) or OPEN (why); never delete one. Same rules and checks as any video, no extra
+     credits. A live video, or one waiting for Katie's approval, is never changed here: put the suggestion in the log.
    - **A finished video.** `posts/` has a payload with no `.result.json`, its video is in the media repo at
      `staged/post-<channel>-<NN>/`, and no publish run was started for it. That is today's video. Don't make another.
      Run `preflight.py video`, `preflight.py thumb` and `python3 -m automation.publish check`, look at frames from
