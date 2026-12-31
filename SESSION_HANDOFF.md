@@ -1,3 +1,9 @@
+## 2026-12-31 16:15 · Katie's yes-list from the deep dive, finished
+**Done:** F&F titles to 100 characters, length 8 to 14 minutes, a picture every 10 s after the first 30; Sleepy Meadow thumbnails are one big gentle face plus the story's name; gatekeeping hook dropped; reviewer trial on. Publisher refuses a video with no passing idea card. On YouTube: Flannan corrections, Ada's link, four end screens, two playlists, banner, channel description. $0, 0 credits.
+**Next:** Fri 1/1 run: First Snow needs its idea card first (proof is in its `docs/FIX-LIST.md` row). Read `docs/REVIEW-LOG.md` after it. Then the entry below.
+**Waiting on:** Katie: YouTube's one-time verification to pin the Flannan comment (YT-009), Ada Shorts (YT-010).
+**Watch out:** new videos join a playlist and get an end screen only by hand in Studio.
+
 ## 2026-12-31 15:05 · Content deep dive
 **Done:** Full report in `docs/DEEP-DIVE-2026-12-31.md`. Cause: 29 of 33 videos began with no proof anyone wanted them; 1.4% of people shown our videos click. New: `docs/BUILD-TO-PASS-*.md`, idea card and `preflight.py idea`, `docs/IDEAS.md`, `docs/FIX-LIST.md`, silence check, fresh research file. YT-005 and YT-027 closed; YT-030 to YT-033 added. Proof: 1 of 3 ideas passed a fresh review. $0, 0 credits, nothing published.
 **Next:** Fri 1/1 run: First Snow, fixing its row on `docs/FIX-LIST.md` first. Mon 1/4: the Karluk, not Carroll Deering. Tue 1/5: the lost mitten.

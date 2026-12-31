@@ -6,7 +6,7 @@
 - Two public playlists: "Forgotten & Found" (16 long videos; Flannan is left out for its wrong facts) and "Sleepy Meadow
   Stories" (all 14). New videos are not added by themselves: add each one by hand in Studio after it goes live.
 
-**Ready, waits for Katie's yes on the picture and the words:**
+**Also live since 2026-12-31, approved by Katie and checked on the public page:**
 - Banner: `python3 docs/channel-page/make_banner.py PHOTO banner.jpg` (free; public-domain photo of the Aurora, 1912).
 - Description:
 
