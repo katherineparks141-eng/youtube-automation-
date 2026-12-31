@@ -47,7 +47,7 @@ file is the *execution* rules, that doc is the *strategy*. Keep both in sync.
 
 ## Automation (2026-11-09)
 
-Publishing moved to GitHub Actions + direct YouTube API. Routine: produce, commit payload,
+Publishing moved to GitHub Actions + direct YouTube API. Routine: produce, commit the payload **and its idea card** to `main` (the publisher reads both from there),
 commit `video.mp4` **and `thumbnail.jpg`** to `staged/post-<channel>-<NN>/` in the PRIVATE repo `youtube-automation-media` (never a public repo; a long video with no thumbnail is refused), run `gh workflow run publish.yml -f
 post=<payload> -f tag=<tag>`. Katie's approval is the `publish-approval` environment
 review on GitHub, not a dashboard tap. Never run `--yes` or publish any other way. See
@@ -321,8 +321,9 @@ report. It's read-only reporting — no approval needed to refresh it.
   the visible hashtags/keywords.
 - **Captions:** auto-generate and leave on — most watch time is mobile, captions matter
   for accessibility and retention.
-- **End screens / series pointer:** every video's closing line + end screen should point
-  at the next video in its content pillar, to build session-watching (already built into
+- **End screens / series pointer:** every video's closing line and description link should point
+  at the next video in its content pillar, to build session-watching. End screens are added by hand in Studio, on
+  Forgotten & Found only: YouTube turns them off on made-for-kids videos (already built into
   both channels' narrative structures).
 - **Playlists per content pillar** once there are 3+ videos in a pillar (Forgotten &
   Found: UU / LP / FH / SB from Idea 8; Sleepy Meadow: by theme once it has more than one

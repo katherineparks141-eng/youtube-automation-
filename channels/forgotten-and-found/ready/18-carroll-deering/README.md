@@ -1,5 +1,7 @@
 # Ready: the Carroll A. Deering (F&F 18)
 
+**SET ASIDE 2026-12-31. Don't build this.** See its SWAP row on `docs/FIX-LIST.md`: no recent proof, and the title breaks the title rule.
+
 Written 2026-12-30. Script and sources are finished. Pictures, shot list and payload are not. Made for kids: **no**.
 
 - **Title:** The 1921 Ghost Ship Carroll A. Deering: Who Was at the Helm? (under 70 characters)

@@ -17,7 +17,7 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 
 ## 2. Title (20)
 - [ ] 100 characters or fewer, the hook inside the first 60. Understood in one read, no name you must already know.
-- [ ] Two halves: setup with a number, then a turn. Hook inside the first 60 characters. Ordinary words.
+- [ ] Two halves: setup with a number, then a turn. Ordinary words.
 - [ ] Not "Topic Name: ...".
 - Shape: "They Left [who] on [where] in [year]. [The turn nobody expects]."
 
