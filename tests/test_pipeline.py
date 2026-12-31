@@ -58,6 +58,12 @@ class Idea(unittest.TestCase):
         self.assertIn("under 2x", self.bad(source__numbers__outside_views=2000))
         self.assertIn("date", self.bad(source__numbers__date=""))
 
+    def test_tiny_proof_is_a_warning_not_a_fail(self):
+        bad, warn = preflight.check_idea(self.card(source__numbers__outside_views=1323, source__numbers__channel_usual_views=13), TODAY)
+        self.assertEqual(bad, [])
+        self.assertIn("weak proof", warn[0])
+        self.assertEqual(preflight.check_idea(self.card(), TODAY), ([], []))
+
     def test_old_proof_is_a_warning_not_a_fail(self):
         bad, warn = preflight.check_idea(self.card(source__numbers__date="2026-10-01"), TODAY)
         self.assertEqual(bad, [])
