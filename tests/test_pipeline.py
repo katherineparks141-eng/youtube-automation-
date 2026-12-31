@@ -62,6 +62,14 @@ class Idea(unittest.TestCase):
         lim = preflight.shotlist.LIMITS["forgotten-and-found"]
         self.assertEqual((lim["min_len"], lim["max_len"]), (8 * 60, 14 * 60))
 
+    def test_bedtime_thumbnail_is_the_story_name(self):
+        def check(text):
+            return preflight.check_idea(self.card(channel="sleepy-meadow-stories", title="Mimi the Little Lost Mitten | Bedtime Story",
+                                                  thumbnail__words=text), TODAY)
+        self.assertEqual(check("Mimi the Little Lost Mitten"), ([], []))
+        self.assertIn("5 at most", str(check("Mimi the Very Little Lost Mitten")[0]))
+        self.assertIn("story's name", str(check("Come back?")[1]))
+
     def test_tiny_proof_is_a_warning_not_a_fail(self):
         bad, warn = preflight.check_idea(self.card(source__numbers__outside_views=1323, source__numbers__channel_usual_views=13), TODAY)
         self.assertEqual(bad, [])
