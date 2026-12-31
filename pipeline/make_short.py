@@ -6,7 +6,7 @@ Usage:
 
 SPEC.json:
 {
-  "voice": "joe",                         # joe (Forgotten & Found) or amy (Sleepy Meadow)
+  "voice": "joe",                         # joe (Forgotten & Found) or kristin (Sleepy Meadow)
   "speed": 1.0,                           # Piper length-scale, >1 = slower (1.0 suits joe)
   "gap": 0.25,                            # seconds of silence between narration lines
   "lines": ["Sentence one.", "Sentence two."],   # narration, one entry per caption block

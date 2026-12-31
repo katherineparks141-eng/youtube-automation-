@@ -7,9 +7,10 @@ Usage:
 
 Voices (see pipeline/setup_tts_voices.sh to download them first):
     joe    -> en_US-joe-medium    (Forgotten & Found, the default; Katie picked it 2026-12-31, CC0 license)
-    amy    -> en_US-amy-medium    (Sleepy Meadow Stories)
-    norman, john, kristin -> spare voices whose license allows commercial use
+    kristin -> en_US-kristin-medium (Sleepy Meadow Stories; Katie picked it 2026-12-31, public domain)
+    norman, john -> spare voices whose license allows commercial use
     lessac -> the old Forgotten & Found voice. Research-only license: don't use it for new videos (YT-002)
+    amy    -> the old Sleepy Meadow voice. License can't be confirmed: don't use it for new videos (YT-017)
 
 SCRIPT.txt is plain narration, with three optional markers that are never read aloud:
     ## Chapter name     starts a chapter (the start time goes in timings.json)

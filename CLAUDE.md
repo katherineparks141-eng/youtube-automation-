@@ -119,7 +119,9 @@ generation time still comfortably supports 2/week per channel before pushing fur
    `pip install piper-tts`. Voice models already set up:
    - Forgotten & Found → `en_US-joe-medium` at `--speed 1.0` (male narrator; Katie picked it 2026-12-31).
      Never `lessac` again: its license is research-only
-   - Sleepy Meadow → `en_US-amy-medium` (warm female narrator)
+   - Sleepy Meadow → `en_US-kristin-medium`, usual pace (female narrator, public domain; Katie picked it 2026-12-31).
+     Kristin slurs "Oona": pass `--say` with `{"Oona": "Oohna"}` (see `ready/16-first-snow/say.json`).
+     Don't use `amy` for new videos: its license can't be confirmed
    Voice models download once from Hugging Face (`rhasspy/piper-voices`) — see
    `pipeline/setup_tts_voices.sh` (cloud runs copy them from the private media repo). Generate with `pipeline/generate_narration.py ... --timings timings.json`.
    **Then measure it before making a single picture:**
@@ -388,7 +390,7 @@ hits this before assuming it's systemic.
 The full list, with IDs and status, is `docs/CHECKLIST.md`.
 
 - **2026-12-30 facts:** the channel is phone-verified (YT-001). The narrator is now `joe`; the old
-  `lessac` voice was research-only (YT-002). Runway is no longer used; pictures come from Higgsfield (YT-003).
+  `lessac` voice was research-only (YT-002). Sleepy Meadow uses `kristin` since 12/31 (YT-017). Runway is no longer used; pictures come from Higgsfield (YT-003).
 
 - **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
   Posting folklore/history and toddler bedtime stories to the same channel works for
