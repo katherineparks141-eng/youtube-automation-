@@ -14,7 +14,7 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-007 | P1 | waiting: Thu 12/31 | Cloud runs are blocked from most sites (seen: Hugging Face, Canva, cloudfront.net), so yt-dlp, public-domain photos and Higgsfield picture files likely fail there. `preflight.py net` now logs which ones. The fix is YT-027. | routine run logs 12/18 to 12/22 |
 | YT-008 | P2 | waiting: 1/1 and 1/6 | Ada Blackjack (F&F 15) and Ross Sea party (F&F 16) views against the F&F median (2 views): 48 hours on 1/1, 7 days on 1/6/2027. | both went live 12/30 |
 | YT-009 | P2 | ready, needs Katie | Flannan Isles video: five facts are wrong, not only "radioed". A pinned comment, a description note and a comment for the Short are written. One yes covers all three. | `channels/forgotten-and-found/posts/12-flannan-isles-correction.md` |
-| YT-010 | P3 | open, needs Katie | Two Shorts for Ada Blackjack are outlined; each needs its own yes. | script 15 |
+| YT-010 | P3 | ready, needs Katie | Two Ada Blackjack Shorts are made and checked: "Big Circles" (33 s) and "Ten Past Nine" (31 s). Each needs its own yes, then staging. | `channels/forgotten-and-found/shorts/03-*`, `04-*` |
 | YT-011 | P2 | done 12/30 | Hook Short read (HQ-043). About 7 days (12/26 snapshot): Flannan hook 12 views, Dutchman 9. 12/30: 12 and 10; 60% and 37.5% stayed. Too few views to call a winner; the plan wanted 3 Shorts to compare against and only 2 exist. | `data/youtube-analytics.json`, Studio |
 | YT-012 | P3 | open, needs Katie | Short AI video clips for Shorts (HQ-040). Needs a dollar amount; stills with pans and zooms work now. | `~/katie-hq/CHECKLIST.md` |
 | YT-013 | P3 | open, needs Katie | Try the youtube-agent-skill skills (HQ-057). Not installed; needs a yes to download. | `~/katie-hq/CHECKLIST.md` |
@@ -30,7 +30,8 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-023 | P3 | open, needs Katie | Sleepy Meadow 03 never uploaded (quota, 11/7) and uses the old Pip design. Drop it for good or remake it. | session A, 12/30 |
 | YT-024 | P1 | done 12/30 | F&F 16 (Ross Sea party) approved by Katie and live with its thumbnail: https://youtu.be/et7BeKl5rh8 (run 52841345086). | GitHub |
 | YT-025 | P2 | script ready, waits on YT-027 | Sleepy Meadow story missed on 12/25: "First Snow" is written, narrated as a test (12:20), with 28 picture prompts and a shot list. About 21 to 30 Higgsfield credits. | `channels/sleepy-meadow-stories/ready/16-first-snow/` |
-| YT-026 | P2 | open | F&F video missed on 12/28 has no replacement yet; the 12/31 routine run should make number 17. | routine run logs |
+| YT-026 | P2 | staged, waiting: Thu 12/31 | F&F 17 (Andrée's balloon) replaces the video missed on 12/28. Made, checked and staged 12/30; the 12/31 run starts the publish run and Katie approves it on GitHub. | `channels/forgotten-and-found/posts/17-andree-balloon-payload.json` |
+| YT-027 | P1 | open, needs Katie | Let the cloud routine reach the picture and voice sites. In the routine's environment settings, Network access, add: `*.wikimedia.org`, `*.wikipedia.org`, `*.loc.gov`, `*.archive.org`, `*.youtube.com`, `*.googlevideo.com`, `*.cloudfront.net`, `*.canva.com`, `naciscdn.org`. Without it no new video with new pictures can be made in the cloud. | routine run logs 12/18 to 12/22 |
 
 Done, for the record: HQ-032 (Blender test, 12/19, `research/blender-python-test.md`), HQ-074 (TokScript connector is
 connected), 16 breakout rule changes (12/23), approval gate and publisher setup (11/9).
@@ -40,7 +41,7 @@ connected), 16 breakout rule changes (12/23), approval gate and publisher setup 
 | Used | License | Source |
 |---|---|---|
 | `en_US-lessac-medium` (F&F) | Research only; "any commercial purpose" excluded | https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html |
-| `en_US-amy-medium` (Sleepy Meadow) | Card says "See URL" (mimic3-voices repo is CC BY-SA 4.0); current file is fine-tuned from a CC BY 4.0 voice, not lessac | https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/amy/medium/MODEL_CARD |
+| `en_US-amy-medium` (Sleepy Meadow) | Not confirmed: card says "See URL" (repo is CC BY-SA 4.0 but lists no voice named amy); fine-tuned from a CC BY 4.0 voice, not lessac | https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/amy/medium/MODEL_CARD |
 | piper-tts program | GPL-3.0-or-later (the program, not the audio it makes) | https://pypi.org/project/piper-tts/ |
 | Music (`make_score.py`) | Made in code, no samples | `pipeline/make_score.py` |
 | Maps (`make_map.py`) | Natural Earth, no permission needed | https://www.naturalearthdata.com/about/terms-of-use/ |
@@ -56,7 +57,7 @@ connected), 16 breakout rule changes (12/23), approval gate and publisher setup 
 | `en_US-kristin-medium` | female | public domain (LibriVox) | trained from scratch | https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/kristin/medium/MODEL_CARD |
 
 Avoid: `libritts_r` (fine-tuned from lessac), `ryan`, `hfc_female`, `hfc_male` (non-commercial).
-Swapping means: change `pipeline/setup_tts_voices.sh`, add the files to the media repo, listen to a sample.
+Swapping means: add the two model files to the media repo's `voices/` and use `--voice <name>` (update CLAUDE.md step 2).
 
 ### How the samples came out (12/30)
 
