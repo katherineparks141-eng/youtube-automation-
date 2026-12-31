@@ -1,5 +1,8 @@
 # YouTube Automation — Rebuild & Scheduling Spec (handoff to engineering)
 
+**OUT OF DATE, kept for history (2026-12-31).** Voices, picture tools and publishing have all changed. Follow `CLAUDE.md` and
+`docs/AUTOMATION.md`.
+
 **Status:** Draft handoff document. This is a request to rebuild the pipeline below as a
 real, reliably-scheduled automated system instead of a series of manually-triggered
 Claude Code sessions. Everything in this doc reflects what has actually been built,
