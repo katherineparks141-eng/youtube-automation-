@@ -1,6 +1,6 @@
 # Scheduled routine prompt (new publish flow)
 
-Updated 2026-12-30: Higgsfield replaces Runway for pictures. This copy matches the routine's stored prompt (checked 12/31). Since 12/31 (Katie's yes) its settings allow the `Explore` helper for the reviewer trial and block `general-purpose`, `claude` and `Plan`. When the trial ends and Katie does not keep it, block `Task` and `Agent` again.
+Updated 2026-12-30: Higgsfield replaces Runway for pictures. This copy matches the routine's stored prompt (checked 12/31). Its "70 characters or fewer" is out of date: CLAUDE.md now says 100, and CLAUDE.md wins. Since 12/31 (Katie's yes) its settings allow the `Explore` helper for the reviewer trial and block `general-purpose`, `claude` and `Plan`. When the trial ends and Katie does not keep it, block `Task` and `Agent` again.
 
 Paste this as the prompt of the routine "YouTube automation — video production v2 (4/week)" (trigger trig_012ew37Hpa53gcRdTRL4TZ3q; has both repos attached. The old trigger trig_01Cqhoxe6NxbohqsMRQrPLgb is paused). Needs: `gh` in the routine session with write access to the private repo `youtube-automation-media` and workflow dispatch on this repo.
 

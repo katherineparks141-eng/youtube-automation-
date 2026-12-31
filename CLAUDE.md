@@ -297,7 +297,8 @@ report. It's read-only reporting — no approval needed to refresh it.
 - **Thumbnail:** one clear subject, 4 words or fewer, readable at phone size (shrink it to 168 px wide
   and look). It never repeats the title: the thumbnail carries the feeling, the title carries the facts.
 - **Forgotten & Found titles:** people + a number + an outcome you need explained, with the name
-  someone would search for, 70 characters or fewer (the publisher refuses longer ones). Not the topic
+  someone would search for, 100 characters or fewer, the hook inside the first 60 (Katie,
+  2026-12-31; it replaces the "70" in the routine prompt). Not the topic
   name first with a colon.
 - **Sleepy Meadow titles:** not always "The Bunny Who…". Name the animal, the want or the season.
 - **Keep a consistent visual template per channel** (palette, art style, character

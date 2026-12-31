@@ -12,7 +12,8 @@ ALLOWED_INTEGRATIONS = {"cmvy6plen09q6nk0750rg2fha"}
 AI_DISCLOSURE = re.compile(r"\bAI[- ](narration|generated|voice)", re.I)
 HASHTAG = re.compile(r"(?<!\w)#\w+")
 SOURCES = re.compile(r"\bsources?\b\s*:", re.I)
-TITLE_MAX = {"forgotten-and-found": 70}   # long videos only; longer titles get cut off in search
+TITLE_MAX = 100        # every video; YouTube's own limit. F&F was 70 until 2026-12-31 (Katie)
+TITLE_HOOK = 60        # long F&F titles: phones cut the rest, so the hook goes in here
 THUMB_SIZE = (1280, 720)
 THUMB_MAX_BYTES = 2 * 1024 * 1024         # YouTube's own limit
 ADVICE = re.compile(r"\b(medical|legal|financial|investment) advice\b", re.I)
@@ -63,11 +64,8 @@ def validate(p):
         e.append("history video must cite sources ('Sources:') in description")
     if ADVICE.search(p["description"]):
         e.append("description frames content as credentialed advice")
-    if len(p["title"]) > 100:
-        e.append("title over 100 chars")
-    limit = TITLE_MAX.get(ch)
-    if limit and not p.get("short") and len(p["title"]) > limit:
-        e.append(f"title is {len(p['title'])} characters, {ch} long videos need {limit} or fewer")
+    if len(p["title"]) > TITLE_MAX:
+        e.append(f"title over {TITLE_MAX} chars")
     tags = HASHTAG.findall(p["description"])
     if not 3 <= len(tags) <= 15:
         e.append(f"need 3-15 hashtags in description, found {len(tags)}")

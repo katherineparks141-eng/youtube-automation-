@@ -73,10 +73,10 @@ class Thumbnail(unittest.TestCase):
         self.assertEqual(text.splitlines()[-1], "HASH")   # publish.yml reads the last line
         self.assertIn("1280x720", text)
 
-    def test_long_title_refused_for_history_only(self):
-        p = {**rules.load_post(SHORT), "short": False, "title": "x" * 71}
-        self.assertTrue(any("70 or fewer" in e for e in rules.validate(p)))
-        self.assertFalse(any("70 or fewer" in e for e in rules.validate({**p, "short": True})))
+    def test_title_limit_is_100_for_every_video(self):
+        p = {**rules.load_post(SHORT), "short": False, "title": "x" * 101}
+        self.assertTrue(any("over 100" in e for e in rules.validate(p)))
+        self.assertFalse(any("over 100" in e for e in rules.validate({**p, "title": "x" * 100})))
 
     def test_request_shape(self):
         t = self.file("a.jpg", jpeg())

@@ -16,7 +16,7 @@ Playbook doc.
 - **Made for kids:** No
 - **Mandatory in every description:** AI-disclosure line + full source list
 - **Every long video (Katie, 2026-12-23):** `docs/FF_SCRIPT_TEMPLATE.md`; title = people + number +
-  open outcome, 70 characters or fewer; a new picture every 6 seconds or less and 8 or more in the
+  open outcome, 100 characters or fewer with the hook inside the first 60; a new picture every 6 seconds or less and 8 or more in the
   first 30 seconds; real public-domain photos first; one comment question near the middle; its own
   thumbnail with one subject and 4 words or fewer.
 

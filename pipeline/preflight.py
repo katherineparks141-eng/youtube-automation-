@@ -99,11 +99,13 @@ def check_idea(card, today=None):
         bad.append('stop must be exactly "yes": would a stranger stop for this? "maybe" is no')
 
     title = str(card.get("title") or "").strip()
-    limit = (rules.TITLE_MAX.get(channel) if fmt == "long" else None) or 100
+    limit = rules.TITLE_MAX
     if not title:
         bad.append("missing title")
     if len(title) > limit:
         bad.append(f"title is {len(title)} characters, {limit} or fewer")
+    elif channel == "forgotten-and-found" and fmt == "long" and len(title) > rules.TITLE_HOOK:
+        warn.append(f'phones may cut the title. The hook must be in: "{title[:rules.TITLE_HOOK]}"')
     if channel == "sleepy-meadow-stories" and title.lower().startswith("the bunny who"):
         bad.append('title starts "The Bunny Who": name the animal, the want or the season another way')
     if channel == "forgotten-and-found" and ":" in title and len(title.split(":")[0].split()) <= 6:
