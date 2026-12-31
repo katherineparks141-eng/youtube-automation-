@@ -16,7 +16,8 @@ Shorts numbers yet, so treat them as a starting point, not proof for Shorts.
 - [ ] 2 hashtags at most.
 
 ## 3. First frame (the Short's thumbnail)
-- [ ] One subject you can name on a phone, in colour, no cartoons.
+- [ ] One subject you can name on a phone, no cartoons. Colour is best; a real black-and-white photo is fine if the
+      face or animal fills the frame and the words are in colour.
 - [ ] 2 to 4 heavy words that add something the title doesn't. Put them in the card's `thumbnail`.
 
 ## 4. First 2 seconds, then the rest

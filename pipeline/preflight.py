@@ -30,6 +30,7 @@ from automation import rules  # noqa: E402
 JOBS = ("REACH", "TRUST", "ACTION")
 PROOF_MAX_AGE = 60      # days; older outside proof is a warning
 PROOF_MIN_TIMES = 2     # outside views against that channel's usual views
+PROOF_SMALL_VIEWS = 10000   # our judgment: under this, 2x a tiny channel's usual proves little (warning)
 
 
 def our_ids():
@@ -73,6 +74,8 @@ def check_idea(card, today=None):
             bad.append("RESEARCH needs that channel's usual views")
         if is_number(views) and is_number(usual) and usual > 0 and views < PROOF_MIN_TIMES * usual:
             bad.append(f"proof is under {PROOF_MIN_TIMES}x the channel's usual views ({views} against {usual})")
+        if is_number(views) and 0 < views < PROOF_SMALL_VIEWS:
+            warn.append(f"weak proof: only {views:,} views, under {PROOF_SMALL_VIEWS:,}. Look for a bigger one")
         try:
             age = (today - date.fromisoformat(str(numbers.get("date")))).days
             if age > PROOF_MAX_AGE:
