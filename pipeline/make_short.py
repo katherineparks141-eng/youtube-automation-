@@ -6,8 +6,8 @@ Usage:
 
 SPEC.json:
 {
-  "voice": "lessac",                      # lessac (Forgotten & Found) or amy (Sleepy Meadow)
-  "speed": 1.05,                          # Piper length-scale, >1 = slower
+  "voice": "joe",                         # joe (Forgotten & Found) or amy (Sleepy Meadow)
+  "speed": 1.0,                           # Piper length-scale, >1 = slower (1.0 suits joe)
   "gap": 0.25,                            # seconds of silence between narration lines
   "lines": ["Sentence one.", "Sentence two."],   # narration, one entry per caption block
   "shots": [                              # stills in order; each covers whole narration lines
@@ -132,11 +132,11 @@ def main():
     base = a.spec.parent
     work = a.keep_work or Path(tempfile.mkdtemp())
     work.mkdir(parents=True, exist_ok=True)
-    voice = a.voices_dir / VOICES[spec.get("voice", "lessac")]
+    voice = a.voices_dir / VOICES[spec.get("voice", "joe")]
     if not voice.exists():
         sys.exit(f"Voice model missing: {voice} (see pipeline/setup_tts_voices.sh)")
 
-    wav, line_times, total = synth(spec["lines"], voice, spec.get("speed", 1.05), spec.get("gap", 0.25), work)
+    wav, line_times, total = synth(spec["lines"], voice, spec.get("speed", 1.0), spec.get("gap", 0.25), work)
     windows = shot_frames(spec["shots"], line_times, total)
 
     caps = []

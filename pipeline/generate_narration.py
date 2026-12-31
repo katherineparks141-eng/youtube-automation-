@@ -2,13 +2,14 @@
 """Generate narration audio from a script text file using free, offline Piper TTS.
 
 Usage:
-    python3 generate_narration.py SCRIPT.txt OUTPUT.wav [--voice NAME] [--speed 1.10]
+    python3 generate_narration.py SCRIPT.txt OUTPUT.wav [--voice NAME] [--speed N]
         [--timings timings.json] [--say say.json] [--sentence-silence 0.3]
 
 Voices (see pipeline/setup_tts_voices.sh to download them first):
-    lessac -> en_US-lessac-medium  (Forgotten & Found; research-only license, see docs/CHECKLIST.md YT-002)
+    joe    -> en_US-joe-medium    (Forgotten & Found, the default; Katie picked it 2026-12-31, CC0 license)
     amy    -> en_US-amy-medium    (Sleepy Meadow Stories)
-    norman, joe, john, kristin -> voices whose license allows commercial use; not switched on until Katie picks
+    norman, john, kristin -> spare voices whose license allows commercial use
+    lessac -> the old Forgotten & Found voice. Research-only license: don't use it for new videos (YT-002)
 
 SCRIPT.txt is plain narration, with three optional markers that are never read aloud:
     ## Chapter name     starts a chapter (the start time goes in timings.json)
@@ -18,7 +19,7 @@ SCRIPT.txt is plain narration, with three optional markers that are never read a
 --timings writes the exact start and end of every sentence. pipeline/assemble_shots.py uses it
 to change the picture on the right word, and pipeline/preflight.py uses it to check the length
 BEFORE any pictures are made. --say is a JSON map of spelling -> how to say it, for names.
---speed is Piper's length-scale: above 1.0 is slower.
+--speed is Piper's length-scale: above 1.0 is slower. Left out, each voice gets its usual pace (SPEEDS).
 """
 import argparse
 import json
@@ -28,6 +29,8 @@ import wave
 from pathlib import Path
 
 VOICES = {name: f"en_US-{name}-medium.onnx" for name in ("lessac", "amy", "norman", "joe", "john", "kristin")}
+SPEEDS = {"joe": 1.0}      # joe reads slower than the others, so 1.10 drags
+DEFAULT_SPEED = 1.10
 SENTENCE_END = re.compile(r"(?<=[.!?])[\"')\]]*\s+(?=[\"'(\[]*[A-Z0-9])")
 PAUSE = re.compile(r"^\[pause\s+([0-9.]+)\]$", re.I)
 
@@ -66,9 +69,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script", type=Path)
     ap.add_argument("output", type=Path)
-    ap.add_argument("--voice", choices=VOICES, default="lessac")
-    ap.add_argument("--speed", type=float, default=1.10,
-                    help="Piper length-scale; >1.0 slows the pace (default 1.10)")
+    ap.add_argument("--voice", choices=VOICES, default="joe")
+    ap.add_argument("--speed", type=float,
+                    help="Piper length-scale; >1.0 slows the pace (default 1.0 for joe, 1.10 for the rest)")
     ap.add_argument("--sentence-silence", type=float, default=0.30)
     ap.add_argument("--paragraph-silence", type=float, default=0.45)
     ap.add_argument("--chapter-silence", type=float, default=0.80)
@@ -89,7 +92,7 @@ def main():
 
     say = json.loads(args.say.read_text()) if args.say else {}
     voice = PiperVoice.load(str(model))
-    cfg = SynthesisConfig(length_scale=args.speed)
+    cfg = SynthesisConfig(length_scale=args.speed or SPEEDS.get(args.voice, DEFAULT_SPEED))
     rate = voice.config.sample_rate
     pcm, sentences, chapters = bytearray(), [], []
 

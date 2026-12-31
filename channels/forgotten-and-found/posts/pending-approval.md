@@ -3,6 +3,7 @@
 ## 2026-12-30 (evening, HQ-launched session): 17, "3 Men Flew a Leaking Balloon at the North Pole. The 4th Refused." STAGED, publish run not started
 - Payload `posts/17-andree-balloon-payload.json`, script and sources `scripts/17-andree-balloon.md`, staged as
   `post-forgotten-and-found-17` (video + thumbnail).
+- **2026-12-31 morning: remade with the `joe` voice Katie picked**, restaged under the same name. Now 9:51; chapter times updated.
 - **Production routine: this is the Thu 12/31 video (CLAUDE.md step 0).** Check it, then dispatch `publish.yml`. Don't make another one.
 - Also ready: 18 (Carroll A. Deering) in `ready/`, Shorts 03 and 04 in `shorts/` (each needs its own yes), and the Flannan
   correction in `posts/12-flannan-isles-correction.md` (needs one yes).

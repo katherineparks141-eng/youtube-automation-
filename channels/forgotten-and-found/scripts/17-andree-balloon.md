@@ -1,7 +1,7 @@
 # Andrée's balloon (F&F 17)
 
 Channel: Forgotten & Found | Pillar: Survival & Exploration | Made for kids: no
-Status 2026-12-30: made, checked and staged as `post-forgotten-and-found-17`. Not published; no publish run started.
+Status 2026-12-31: made, checked and staged as `post-forgotten-and-found-17`. Not published; no publish run started.
 
 Built from `docs/FF_SCRIPT_TEMPLATE.md`. Search check with yt-dlp on 2026-12-30: Scary Interesting 2,011,336 views, BeNishaan
 1,074,292, Calum 802,792, The Missing Page 358,720 on this story; many small copies have few views. Our angle: the fourth
@@ -14,7 +14,7 @@ Spare titles: "Andrée's 1897 Balloon Leaked. 3 Men Flew It Anyway." / "He Refus
 
 ## 2. Script
 
-1,515 words. **Measured narration 9:16**, Piper `en_US-lessac-medium`, `--speed 1.10`. Names are respelled for the voice in `say.json`.
+1,515 words. **Measured narration 9:46**, Piper `en_US-joe-medium`, normal speed (remade 12/31 after Katie picked the voice). Names are respelled for the voice; each sentence was recorded several times when needed, and the clearest take kept.
 
 ### [0:00] Would you climb in?
 On the eleventh of July, 1897, three men climb into a wicker basket on an island near the top of the world. Above them hangs a balloon as tall as a six story building. They are going to fly it to the North Pole.
@@ -23,7 +23,7 @@ There should have been someone else in that basket. He had measured the balloon 
 
 Three men flew anyway. For thirty three years, nobody knew what happened to them. Then the ice gave back their camera.
 
-### [0:31] The man who said it leaked
+### [0:34] The man who said it leaked
 The plan belonged to Salomon August Andrée. He was an engineer at the patent office in Stockholm, and Sweden's first balloonist. His idea was beautifully simple. Why drag a sled to the Pole, when the wind could carry you there?
 
 The king of Sweden gave money. So did Alfred Nobel, the man behind the Nobel Prize. The balloon was made in Paris, from layers of varnished silk, and it needed to stay in the air for thirty days.
@@ -38,12 +38,12 @@ But some of his numbers didn't add up. On the boat home, he learned why. Accordi
 
 Ekholm asked for a better balloon. He didn't get one. So he quit, and the newspapers criticized him for it.
 
-### [1:53] Who took the empty seat?
+### [1:57] Who took the empty seat?
 His place went to Knut Frænkel, a twenty seven year old engineer who loved long hikes in the mountains. The third man was Nils Strindberg. He was a young physicist, and he built cameras.
 
 People begged Strindberg to follow Ekholm and walk away. He said he had made a promise. He was so sure he would come home that he got engaged that autumn. Her name was Anna Charlier. Remember her.
 
-### [2:19] What fell off at the start?
+### [2:24] What fell off at the start?
 A ship called the Svensksund carried them north again, in the summer of 1897. Remember that ship, too.
 
 On the eleventh of July, the wind was finally right. Andrée stood in the basket and counted. One. Two. Cut!
@@ -56,7 +56,7 @@ At the start, the ropes twisted, and the joints came apart. More than half a ton
 
 They could have come down. They kept going.
 
-### [3:21] What did he write above the ice?
+### [3:31] What did he write above the ice?
 For the first hours, it was glorious. They floated over the clouds, with sandwiches and beer. When Andrée emptied a pigeon basket, dried peas rained down on their heads.
 
 Then came the fog. The balloon grew wet, and heavy, and sank. It began to bump along the ice, over and over, for hour after hour. They threw out sand. They threw out food. There was almost no sleep.
@@ -71,7 +71,7 @@ On the morning of July fourteenth, after sixty five hours, Andrée opened the va
 
 And Strindberg set up his camera.
 
-### [4:35] Which way is home?
+### [4:49] Which way is home?
 He had brought it to make maps from the air. Now he photographed everything. The balloon, lying on its side like a stranded whale. The tent. The first polar bear.
 
 After a week, they loaded three sleds and started walking. Each sled weighed more than four hundred pounds. They wore wool, not fur. And they were always wet.
@@ -94,7 +94,7 @@ On the fifth of October, they reached land. It was White Island, a small strip o
 
 *(2.0 seconds of quiet)*
 
-### [6:54] What was under the snow?
+### [7:15] What was under the snow?
 Sweden waited. Search ships came home with nothing. Then, in August of 1930, a Norwegian sealing ship called the Bratvaag landed on White Island. The summer had been warm, and for once the ice had pulled back.
 
 Two young sailors went looking for drinking water. Olav Salen was seventeen. It was his first trip to the Arctic. They crossed a little stream, and on the other side lay the lid of a cooking pot.
@@ -109,7 +109,7 @@ So what ended it? They had food. They had fuel left in the stove. In 1952, a doc
 
 But the leak didn't have to be the whole answer to matter. The one man who measured it was the one man who grew old. Nils Ekholm lived until 1923. He died seven years before anyone found the camp.
 
-### [8:32] Who sent the wreath?
+### [8:59] Who sent the wreath?
 The ship that carried them home to Stockholm was the Svensksund. The same ship that had taken them north. The king stood waiting at the water's edge, and the church bells rang all over the city.
 
 Anna Charlier had married, years before, and moved abroad. She happened to be visiting Sweden when she saw the headline in the street. She couldn't stay for the funeral. She sent a wreath, with a card. To Nils, from Anna.

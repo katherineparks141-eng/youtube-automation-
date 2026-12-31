@@ -114,13 +114,16 @@ generation time still comfortably supports 2/week per channel before pushing fur
      Join the finished files with ffmpeg, then run `preflight.py video` and `preflight.py thumb`.
 2. **Narration — free, offline, no API cost.** Piper TTS, installed via
    `pip install piper-tts`. Voice models already set up:
-   - Forgotten & Found → `en_US-lessac-medium` (calm, measured male narrator)
+   - Forgotten & Found → `en_US-joe-medium` at `--speed 1.0` (male narrator; Katie picked it 2026-12-31).
+     Never `lessac` again: its license is research-only
    - Sleepy Meadow → `en_US-amy-medium` (warm female narrator)
    Voice models download once from Hugging Face (`rhasspy/piper-voices`) — see
    `pipeline/setup_tts_voices.sh` (cloud runs copy them from the private media repo). Generate with `pipeline/generate_narration.py ... --timings timings.json`.
    **Then measure it before making a single picture:**
    `python3 pipeline/preflight.py length <channel> timings.json`. Too short means add story to the
    script and run it again. Never stretch it with silence or slower speech.
+   Joe can blur "ship" into a swear word (heard twice in F&F 18): don't write "ship's" or end a phrase on "ship";
+   say "her" or "vessel". Respell foreign names with `--say`.
    (Narration stays on Piper always: Katie decided Nov 1, 2026 not to pay for speech.)
 3. **Visuals: at least 1280 px of real picture across the frame.** Smaller ones are allowed only as a
    small inset. `preflight.py shots` checks this.
@@ -381,8 +384,8 @@ hits this before assuming it's systemic.
 
 The full list, with IDs and status, is `docs/CHECKLIST.md`.
 
-- **2026-12-30 facts:** the channel is phone-verified (YT-001). The `lessac` voice license is
-  research-only (YT-002). Runway is no longer used; pictures come from Higgsfield (YT-003).
+- **2026-12-30 facts:** the channel is phone-verified (YT-001). The narrator is now `joe`; the old
+  `lessac` voice was research-only (YT-002). Runway is no longer used; pictures come from Higgsfield (YT-003).
 
 - **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
   Posting folklore/history and toddler bedtime stories to the same channel works for
