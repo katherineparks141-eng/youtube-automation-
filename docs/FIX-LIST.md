@@ -33,6 +33,6 @@ Nothing on YouTube is changed by a run. Each needs Katie's yes.
 | live | SM | 14 long videos | LOOK: no words; ten look like the same picture | Try one first (Ears Matched, 2 views): one big face, clear gentle feeling, the story's name | FIX | SUGGESTION |
 | live | F&F | Ada Blackjack, Ross Sea, balloon (3 newest) | Black-and-white thumbnails beside colour winners; silent gaps of 3 to 4 seconds | Colour thumbnails (no re-upload). The gaps can't be fixed without a re-upload: leave | FIX | SUGGESTION |
 | live | F&F | Flannan Isles https://youtu.be/P1K-Ja9vN6w | Five wrong facts (YT-009) | Corrections posted 12/31 (video comment, description, Short comment). Pin waits on Katie's YouTube verification | FIX | FIXED 12/31 |
-| live | F&F | Ada Blackjack https://youtu.be/wW3dt9j3l1Q | "Watch next" goes to Flannan | Point it to Ross Sea https://youtu.be/et7BeKl5rh8 | FIX | SUGGESTION |
-| live | both | Ada, Ross Sea, balloon, Flannan | No end screens (the uploader can't set one) | Add in Studio by hand if wanted | FIX | SUGGESTION |
-| live | both | Channel page | No banner, description, trailer or playlists; bunny stories mixed with history | Add banner, description and two playlists. Own channel for SM is YT-014 | FIX | SUGGESTION |
+| live | F&F | Ada Blackjack https://youtu.be/wW3dt9j3l1Q | "Watch next" goes to Flannan | Points to Ross Sea https://youtu.be/et7BeKl5rh8 | FIX | FIXED 12/31 |
+| live | both | Ada, Ross Sea, balloon, Flannan | No end screens (the uploader can't set one) | Added in Studio: Ada to Ross Sea, the other three to Ada | FIX | FIXED 12/31 |
+| live | both | Channel page | No banner, description, trailer or playlists; bunny stories mixed with history | Two playlists added 12/31. Banner and description ready, wait on Katie (`docs/channel-page/README.md`). Own channel for SM is YT-014 | FIX | OPEN |

@@ -6,6 +6,7 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 
 ## 1. Idea (40 of the reviewer's points)
 - [ ] Fill in an idea card (`docs/idea-card.example.json`), run `python3 pipeline/preflight.py idea CARD.json`. No OK, no build.
+      Save it as `scripts/<NN>-<slug>-idea.json`: the publisher refuses a video without it.
 - [ ] One lovable animal or thing with ONE trouble a 4-year-old feels at once: lost, unwanted, too sleepy.
 - [ ] Something to look at and wonder about: snow, a train, a lantern, the sea.
 - [ ] Not a story we have told, and not the same lesson in new clothes.

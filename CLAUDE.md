@@ -84,7 +84,10 @@ generation time still comfortably supports 2/week per channel before pushing fur
 - Take the idea from the fix list (`docs/FIX-LIST.md`), then `docs/IDEAS.md`: follow-ups to our best videos first, then
   Katie's ideas, then research. Fill in an idea card (`docs/idea-card.example.json`), save it as
   `channels/<channel>/scripts/<NN>-<slug>-idea.json` and run `python3 pipeline/preflight.py idea <card>`. Fix it or pick
-  another idea until it says OK. A video from `ready/` gets a card first too.
+  another idea until it says OK. A video from `ready/` gets a card first too. A Short's card goes in `shorts/`.
+- **The publisher refuses any video with no idea card that passes** (Katie, 2026-12-31). The card needs the payload's number,
+  the same channel and format, and the exact title being published. If the title changes, update the card and check it again.
+  Never fill in a card just to get past the block: no real proof means another idea.
 - **First run of each week:** look in the session handoff, `docs/CHECKLIST.md` and `docs/IDEAS.md` for new ideas from
   Katie and give each a next step. Add 2 or more fresh research ideas with numbers to `docs/IDEAS.md`. Read the NEWEST
   file in `research/`, not a fixed name.
@@ -291,7 +294,7 @@ report. It's read-only reporting — no approval needed to refresh it.
 
 ## Packaging rules (titles, thumbnails, hashtags, tags, captions)
 
-- **The publisher does NOT set an end screen** (none of our newest videos have one). The description link and the spoken
+- **The publisher does NOT set an end screen** (Ada, Ross Sea, the balloon and Flannan got theirs by hand in Studio, 2026-12-31). The description link and the spoken
   pointer have to do the job. Link the best-fitting GOOD video, never one with known errors (Flannan Isles, YT-009).
 - **Every long video needs its own thumbnail file** (`thumbnail.jpg`, 1280x720, JPG or PNG, under
   2 MB). It is staged next to `video.mp4`; the publisher uploads it and refuses a long video without it.

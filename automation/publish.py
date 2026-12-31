@@ -5,6 +5,7 @@
   publish.py publish POST VIDEO --thumb T --hash H    re-validate, require hash match, upload,
                                                       set the thumbnail, verify
 A long video with no thumbnail is refused. A Short may leave --thumb out.
+Any video with no idea card that passes `preflight.py idea` is refused (Katie, 2026-12-31).
 
 Exit codes: 0 ok, 2 rule violation, 3 hash mismatch (content changed after approval),
 75 quota exhausted (retry next day), 76 needs a human, 1 other failure.
@@ -17,6 +18,7 @@ import time
 from pathlib import Path
 
 from automation import rules, youtube
+from pipeline.preflight import card_errors
 
 
 def summary(p, video, h, thumb=None):
@@ -64,7 +66,7 @@ def put_thumbnail(vid, thumb, token):
 
 def cmd_check(a):
     p, thumb = rules.load_post(a.post), thumb_of(a)
-    errs = rules.validate(p) + rules.validate_thumbnail(p, thumb)
+    errs = rules.validate(p) + rules.validate_thumbnail(p, thumb) + card_errors(a.post, p)
     if errs:
         print("RULE VIOLATIONS:\n- " + "\n- ".join(errs), file=sys.stderr)
         return 2
@@ -74,7 +76,7 @@ def cmd_check(a):
 
 def cmd_publish(a):
     p, thumb = rules.load_post(a.post), thumb_of(a)
-    errs = rules.validate(p) + rules.validate_thumbnail(p, thumb)
+    errs = rules.validate(p) + rules.validate_thumbnail(p, thumb) + card_errors(a.post, p)
     if errs:
         print("RULE VIOLATIONS:\n- " + "\n- ".join(errs), file=sys.stderr)
         return 2
