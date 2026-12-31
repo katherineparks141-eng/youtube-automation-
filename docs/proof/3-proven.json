@@ -1,0 +1,29 @@
+{
+ "channel": "forgotten-and-found",
+ "format": "long",
+ "source": {
+  "tag": "PROVEN",
+  "proof": [
+   "https://youtu.be/wW3dt9j3l1Q",
+   "https://www.youtube.com/watch?v=dV0ynnQxv_s"
+  ],
+  "numbers": {
+   "our_views": 29,
+   "outside_views": 37313,
+   "channel_usual_views": 1400,
+   "date": "2026-12-16"
+  }
+ },
+ "job": "REACH",
+ "who": "People who like true survival stories and have never heard of us",
+ "why_stop": "Two little girls and a ship's cat, out on the frozen Arctic sea",
+ "stop": "yes",
+ "what_next": "Watch Ada Blackjack, the next story on the same island",
+ "title": "Their Ship Sank in the Arctic. 2 Little Girls and a Cat Came Home",
+ "thumbnail": {
+  "subject": "a small girl in a fur parka beside a black cat on sea ice",
+  "words": "11 MEN DIDN'T"
+ },
+ "first_30_seconds": "January, 1914. The ice crushes their vessel, and she goes down. On the frozen sea stands a family from Alaska: a mother, a father, and two little girls. With them is a black cat. Their captain leads them to an empty island. Then he sets off on foot to find help. Eleven men will not live to see it come. So how did two little girls and a cat make it?",
+ "already_made_check": "Searched scripts/, posts/, shorts/, drafts/ and ready/ for Karluk on 2026-12-31: not found."
+}

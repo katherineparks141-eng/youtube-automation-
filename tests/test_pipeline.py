@@ -1,9 +1,14 @@
+import copy
+import importlib.util
 import json
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
 import urllib.error
 from contextlib import redirect_stdout
+from datetime import date
 from io import StringIO
 from pathlib import Path
 
@@ -21,6 +26,97 @@ TIMES = {"total": 500.0, "sentences": [
 def spec(n=100, **extra):
     shots = [{"cue": f"Sentence number {i} is", "color": "#000000"} for i in range(0, 100, 100 // n)]
     return {"channel": "forgotten-and-found", "timings": "", "narration": "", "shots": shots, **extra}
+
+
+CARD = json.loads((Path(__file__).resolve().parents[1] / "docs" / "idea-card.example.json").read_text())
+TODAY = date(2026, 12, 31)
+
+
+class Idea(unittest.TestCase):
+    def card(self, **changes):
+        card = copy.deepcopy(CARD)
+        for key, value in changes.items():
+            *path, last = key.split("__")
+            at = card
+            for p in path:
+                at = at[p]
+            at[last] = value
+        return card
+
+    def bad(self, **changes):
+        return " | ".join(preflight.check_idea(self.card(**changes), TODAY)[0])
+
+    def test_example_card_passes(self):
+        self.assertEqual(preflight.check_idea(CARD, TODAY), ([], []))
+
+    def test_source_needs_a_tag_and_proof(self):
+        self.assertIn("source tag", self.bad(source__tag=None))
+        self.assertIn("no proof", self.bad(source__proof=[]))
+        self.assertIn("needs a link", self.bad(source__proof="a video I saw"))
+        self.assertIn("outside video's views", self.bad(source__numbers__outside_views=None))
+        self.assertIn("usual views", self.bad(source__numbers__channel_usual_views=None))
+        self.assertIn("under 2x", self.bad(source__numbers__outside_views=2000))
+        self.assertIn("date", self.bad(source__numbers__date=""))
+
+    def test_old_proof_is_a_warning_not_a_fail(self):
+        bad, warn = preflight.check_idea(self.card(source__numbers__date="2026-10-01"), TODAY)
+        self.assertEqual(bad, [])
+        self.assertIn("days old", warn[0])
+
+    def test_proven_needs_our_video_id(self):
+        ours = {"source__tag": "PROVEN", "source__numbers": {"our_views": 28}}
+        self.assertIn("video id", self.bad(source__proof="the balloon one", **ours))
+        self.assertIn("video id", self.bad(source__proof="Undertaking", **ours))
+        self.assertEqual(self.bad(source__proof="TZ7f0baiW5M", **ours), "")
+        self.assertEqual(self.bad(source__proof="youtube.com/shorts/dvS46MJik5A", **ours), "")
+        self.assertEqual(self.bad(source__proof="https://youtu.be/dvS46MJik5A", **ours), "")
+
+    def test_job_who_why_next(self):
+        self.assertIn("job", self.bad(job="VIEWS"))
+        for key in ("who", "why_stop", "what_next", "already_made_check"):
+            self.assertIn(key, self.bad(**{key: " "}))
+        self.assertIn("stop must be", self.bad(stop="maybe"))
+
+    def test_title_thumbnail_and_opening(self):
+        self.assertIn("70 or fewer", self.bad(title="x" * 71))
+        self.assertEqual(self.bad(format="short", title="x" * 71), "")
+        self.assertIn("topic name plus colon", self.bad(title="Ravenser Odd: The Town the Sea Took"))
+        self.assertIn("The Bunny Who", self.bad(channel="sleepy-meadow-stories", title="The Bunny Who Waited"))
+        self.assertIn("missing thumbnail words", self.bad(thumbnail__words=""))
+        self.assertIn("4 at most", self.bad(thumbnail__words="one two three four five"))
+        self.assertIn("only repeat", self.bad(thumbnail__words="THEIR SHIP SANK"))
+        self.assertIn("is empty", self.bad(first_30_seconds=""))
+        self.assertIn("100 at most", self.bad(first_30_seconds="word " * 101))
+
+
+class Silence(unittest.TestCase):
+    def test_last_second_does_not_count(self):
+        log = "silence_start: 3\nsilence_end: 4.2\nsilence_start: 9.1\nsilence_end: 10\n"
+        self.assertEqual(preflight.silent_stretches(log, 10.0), [(3.0, 4.2)])
+        self.assertEqual(preflight.silent_stretches("silence_start: 8.5\n", 10.0), [])
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "needs ffmpeg")
+    def test_video_with_a_silent_gap_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, sound, silent in (("gap", "volume=0:enable='between(t,2,3.5)'", True), ("bed", "anull", False)):
+                out = Path(tmp) / f"{name}.mp4"
+                subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=gray:s=1920x1080:r=5:d=6",
+                                "-f", "lavfi", "-i", "sine=frequency=300:duration=6", "-af", sound, "-shortest",
+                                "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", str(out)], check=True)
+                with redirect_stdout(StringIO()):
+                    bad = preflight.check_video(out)
+                self.assertEqual(any("silence from" in b for b in bad), silent, bad)
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "needs numpy")
+    def test_music_dips_but_stays_audible(self):
+        import make_score
+        gain = make_score.dip_gain(make_score.SR * 6, [[2.0, 4.0]])
+        self.assertAlmostEqual(float(gain[make_score.SR * 3]), make_score.DIP, places=3)
+        self.assertGreater(float(gain.min()), 0.3)
+        self.assertEqual(float(gain[0]), 1.0)
+        spec = {"total": 8.0, "seed": 1, "sections": [{"start": 0, "mood": "fog"}], "silences": [[3.0, 5.0]]}
+        dip = make_score.build(spec)[int(3.2 * make_score.SR):int(4.8 * make_score.SR)]
+        self.assertGreater(float(abs(dip).max()), 10 ** (-40 / 20))
 
 
 class Shots(unittest.TestCase):

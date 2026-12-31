@@ -1,3 +1,10 @@
+## 2026-12-31 15:05 · Content deep dive
+**Done:** Full report in `docs/DEEP-DIVE-2026-12-31.md`. Cause: 29 of 33 videos began with no proof anyone wanted them; 1.4% of people shown our videos click. New: `docs/BUILD-TO-PASS-*.md`, idea card and `preflight.py idea`, `docs/IDEAS.md`, `docs/FIX-LIST.md`, silence check, fresh research file. YT-005 and YT-027 closed; YT-030 to YT-033 added. Proof: 1 of 3 ideas passed a fresh review. $0, 0 credits, nothing published.
+**Next:** Fri 1/1 run: First Snow, fixing its row on `docs/FIX-LIST.md` first. Mon 1/4: the Karluk, not Carroll Deering. Tue 1/5: the lost mitten.
+**Waiting on:** Katie: reviewer trial (YT-030), four rules (YT-031), channel page (YT-032), plus the older ones below.
+**Watch out:** the pre-check alone doesn't catch a weak story; the reviewers in `docs/proposals/` are drafts, not switched on.
+**Branch/uncommitted:** see the PR for this entry · nothing uncommitted
+
 ## 2026-12-31 09:15 · Checklist and dashboard audit
 **Done:** Every open checklist row checked against GitHub, YouTube, the media repo and the HQ log. Closed: YT-016 and YT-023 (Katie decided on 12/8 and 12/2), YT-026 (17 is live). YT-007 merged into YT-027. Corrected: YT-005, 008, 012, 018, 019, 021, 027. Added YT-029 (vidIQ, HQ-075). All 33 project videos are public. Stats refreshed 9:05 AM: 3 subscribers. Sleepy Meadow `CHANNEL.md` still said Amy; now Kristin. Nothing published, $0, 0 credits.
 **Next:** read the 12:30 PM run (YT-005, YT-027): no second video, and what `preflight.py net` says. The "blocked" result at 8:46 AM came from a session opened before Katie's change, so it doesn't count.

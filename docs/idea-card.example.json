@@ -1,0 +1,18 @@
+{
+  "channel": "forgotten-and-found",
+  "format": "long",
+  "source": {
+    "tag": "RESEARCH",
+    "proof": ["https://www.youtube.com/watch?v=dV0ynnQxv_s"],
+    "numbers": {"outside_views": 37313, "channel_usual_views": 1400, "date": "2026-12-16"}
+  },
+  "job": "REACH",
+  "who": "People who like true survival stories and have never heard of us",
+  "why_stop": "A crew is wrecked off the same island as Ada Blackjack, and help is a walk across the ice away",
+  "stop": "yes",
+  "what_next": "Watch Ada Blackjack, our Wrangel Island story",
+  "title": "Their Ship Sank in the Arctic. Their Captain Walked Off for Help",
+  "thumbnail": {"subject": "a small figure and a dog on sea ice", "words": "700 MILES AWAY"},
+  "first_30_seconds": "January 1914. The ice closes over their ship, and twenty-five people stand on the frozen sea with nowhere to go. Their captain makes a choice that sounds impossible.",
+  "already_made_check": "Searched scripts/, posts/, shorts/, drafts/ and ready/ for Karluk on 2026-12-31: not found."
+}
