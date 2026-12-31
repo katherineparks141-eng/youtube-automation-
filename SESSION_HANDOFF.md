@@ -1,8 +1,13 @@
+## 2026-12-31 09:05 · Sleepy Meadow voice is now Kristin
+**Done:** Katie picked `kristin` (YT-017 closed). Docs, `setup_tts_voices.sh`, `make_short.py` notes and the First Snow README use it; its files are in the media repo. First Snow re-measured: 10:40, shot list passes. "Oona" is respelled in `say.json`.
+**Next:** First Snow is the next Sleepy Meadow video; it still waits on the picture-site test (YT-027). Then the entry below.
+**Waiting on:** see the entry below.
+
 ## 2026-12-31 08:45 · Forgotten & Found voice is now Joe
 **Done:** Katie picked `joe` (YT-002 closed). It is the default in `generate_narration.py`, `make_short.py` and `setup_tts_voices.sh`, and its files are in the media repo. F&F 17 remade and restaged under the same name (9:51, new chapter times). Shorts 03 and 04 remade. F&F 18 re-measured, 8:33.6, two lines reworded. Nothing published, $0, 0 credits.
 **Decided by Katie:** Forgotten & Found uses Joe.
 **Next:** F&F 17 is live since 8:51 AM ET, approved by Katie: https://youtu.be/dvS46MJik5A (title, thumbnail and chapters checked). The 12:30 PM run should make no second video (CLAUDE.md step 0) and log `preflight.py net` (YT-027). Then the entry below from step 2.
-**Waiting on:** Katie: bedtime voice (YT-017), Flannan yes (YT-009), Shorts yes (YT-010), Google sign-in (YT-022), the 6/30 number (YT-021).
+**Waiting on:** Katie: Flannan yes (YT-009), Shorts yes (YT-010), Google sign-in (YT-022), the 6/30 number (YT-021).
 **Watch out:** Joe can blur "ship" and foreign names (CLAUDE.md step 2). First Snow uses the bedtime voice, so this doesn't affect it. Old-voice copies: `finished/andree-balloon/old-voice/` and `finished/shorts/old-voice/`.
 **Branch/uncommitted:** see the PR for this entry · nothing uncommitted
 

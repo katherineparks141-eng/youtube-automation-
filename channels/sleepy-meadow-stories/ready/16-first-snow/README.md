@@ -8,10 +8,10 @@ missed on 12/25 (YT-025). Made for kids: **yes**.
 - **Why this one:** research 12/23, idea 2. "Goodnight" seasonal stories had a median of 66,792 views, 9 of 20 above 100K.
   The repeated "Goodnight... And they walked on" is on purpose: low stimulation. New lead animal, new want, no "The Bunny Who".
 - **Original:** Thistle comes from story 15, Oona from stories 1 and 2. No outside characters.
-- **Measured narration:** 12:20 (limit is 13:00). Use exactly this, or the shot cues will shift:
+- **Measured narration:** 10:40 with `kristin` (Katie picked it 12/31; limit is 13:00). Use exactly this, or the shot cues will shift:
 
 ```
-python3 pipeline/generate_narration.py channels/sleepy-meadow-stories/ready/16-first-snow/vo.txt narration.wav --voice amy --sentence-silence 0.45 --timings timings.json
+python3 pipeline/generate_narration.py channels/sleepy-meadow-stories/ready/16-first-snow/vo.txt narration.wav --voice kristin --say channels/sleepy-meadow-stories/ready/16-first-snow/say.json --sentence-silence 0.45 --timings timings.json
 ```
 
 ## Pictures (28, in `pictures.json`)
