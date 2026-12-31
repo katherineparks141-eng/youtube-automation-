@@ -1,6 +1,6 @@
 # Scheduled routine prompt (new publish flow)
 
-Updated 2026-12-30: Higgsfield replaces Runway for pictures. This copy matches the routine's stored prompt (checked 12/30).
+Updated 2026-12-30: Higgsfield replaces Runway for pictures. This copy matches the routine's stored prompt (checked 12/31). Since 12/31 (Katie's yes) its settings allow the `Explore` helper for the reviewer trial and block `general-purpose`, `claude` and `Plan`. When the trial ends and Katie does not keep it, block `Task` and `Agent` again.
 
 Paste this as the prompt of the routine "YouTube automation — video production v2 (4/week)" (trigger trig_012ew37Hpa53gcRdTRL4TZ3q; has both repos attached. The old trigger trig_01Cqhoxe6NxbohqsMRQrPLgb is paused). Needs: `gh` in the routine session with write access to the private repo `youtube-automation-media` and workflow dispatch on this repo.
 
@@ -11,7 +11,7 @@ You are running Katie's YouTube automation routine, a 4-videos-a-week cadence (2
 STEP 0 — Load the rules.
 - Add/attach the GitHub repo `katherineparks141-eng/youtube-automation-` and clone it to the working directory if not already present.
 - Read `CLAUDE.md` in that repo top to bottom. It is the authoritative, up-to-date rulebook (hard rules, cadence, production pipeline, "Approval flow", "Analytics report", packaging, promotion, open items). Follow it exactly; if this prompt conflicts with a newer CLAUDE.md, CLAUDE.md wins.
-- Do all the work yourself in this one session. Never start subagents or background agents, and never run two productions at once.
+- Do all the work yourself in this one session. The only helper you may start is one read-only `Explore` reviewer at a time, exactly as CLAUDE.md "Reviewer trial" says. Never start any other subagent or background agent, and never run two productions at once.
 - Before any log entry or your final message, check each claim against the real state (`git -C <repo> fetch && git -C <repo> log origin/main -3`, `gh run list`, `gh api`). Never say something was or wasn't pushed, staged or dispatched without checking.
 
 STEP 1 — Check publish status from prior runs (read-only). Publishing is NOT done by this routine any more.
