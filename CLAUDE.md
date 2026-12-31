@@ -103,6 +103,14 @@ generation time still comfortably supports 2/week per channel before pushing fur
    Read a winner's transcript with the `watch` / `video-link-watch` skill when it opens. If YouTube
    refuses, don't work around it: use the research file, and say so in the log.
    Copy the pattern, never the words: new hook, own facts, better story. Never invent a view count.
+   **Goal and rule check (Katie, 2026-12-31: "our rules need to be able to match what the market research does"),
+   on the first run of each week.** Goal: people who keep watching and subscribe. Write one line from
+   `data/youtube-analytics.json`: views > watch time > subscribers, this week and last ("no data" where missing).
+   Then compare what is working (3 or more videos from 2 or more unrelated channels, each at least 2 times that
+   channel's usual views, last 60 days, or 3 or more of our own) with this file's packaging, length and script rules.
+   Log each mismatch in `research/RULE-CHECK.md`: date | the rule, quoted | links and numbers | new wording.
+   Never change the rule yourself. Strong proof = ONE dashboard to-do for the whole list, project `youtube`, for
+   Katie's yes. Facts, sources, AI labels, made-for-kids rules and her approval before publishing never change this way.
    After a long video is made, cut it into Shorts / TikTok / Reels clips that point back to it.
    (Higgsfield is explicitly excluded from this step.)
    - **Forgotten & Found:** follow `docs/FF_SCRIPT_TEMPLATE.md` for every script. 8 to 9 minutes,
