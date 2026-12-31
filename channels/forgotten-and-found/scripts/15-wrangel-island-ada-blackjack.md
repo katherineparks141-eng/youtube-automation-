@@ -1,7 +1,7 @@
 # Ada Blackjack and Wrangel Island (F&F 15)
 
 Channel: Forgotten & Found | Pillar: Unsolved & Unexplained (UU) | Made for kids: no
-Status 2026-12-23: **made, checked and staged. Goes out Monday 2026-12-28.** Katie said yes to publishing it that day; the publish run has to be started on 12/28, then it waits for her approval on GitHub.
+Status: live since 2026-12-30, https://youtu.be/wW3dt9j3l1Q
 
 - Video: `finished/wrangel-island-ada-blackjack/video.mp4` in Katie's `~/youtube-automation` folder (not in git), 1920x1080, 9:31, 93 MB
 - Thumbnail: `thumbnail.jpg` in the same folder, 1280x720

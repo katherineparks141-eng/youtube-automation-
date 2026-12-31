@@ -1,7 +1,7 @@
 # Andrée's balloon (F&F 17)
 
 Channel: Forgotten & Found | Pillar: Survival & Exploration | Made for kids: no
-Status 2026-12-31: made, checked and staged as `post-forgotten-and-found-17`. Not published; no publish run started.
+Status: live since 2026-12-31, https://youtu.be/dvS46MJik5A
 
 Built from `docs/FF_SCRIPT_TEMPLATE.md`. Search check with yt-dlp on 2026-12-30: Scary Interesting 2,011,336 views, BeNishaan
 1,074,292, Calum 802,792, The Missing Page 358,720 on this story; many small copies have few views. Our angle: the fourth

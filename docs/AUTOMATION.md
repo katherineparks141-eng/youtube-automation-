@@ -62,7 +62,7 @@ videos. `automation/fetch_video.sh` reads the staged file and falls back to a re
 - Code -> routine: `publish.yml` commits `<payload>.result.json` (video id, URL, time) after a verified upload; `analytics.yml` commits `data/youtube-analytics.json` daily (long videos, Shorts, and the older ones listed in `data/older-videos.json`). The routine reads both from the repo. Failures open a GitHub issue.
 
 ## Media repo size (plan, 2026-12-30)
-`youtube-automation-media` holds about 740 MB; each F&F video adds up to 95 MB. GitHub advises under 1 GB and strongly advises
+`youtube-automation-media` holds about 960 MB (2026-12-31); each F&F video adds up to 95 MB. GitHub advises under 1 GB and strongly advises
 under 5 GB. Nothing breaks at 1 GB. Deleting old videos in a commit does not make the repo smaller, because git keeps history.
 When it nears 3 GB, or cloning slows the routine down:
 1. Copy every `staged/` video to the Mac (`finished/`) and check each file opens. Nothing is deleted.
