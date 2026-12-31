@@ -6,6 +6,7 @@ Examples are outside videos from `research/2026-12-31-deep-dive-research.md`. Co
 
 ## 1. Idea (40 of the reviewer's points)
 - [ ] Fill in an idea card (`docs/idea-card.example.json`), run `python3 pipeline/preflight.py idea CARD.json`. No OK, no build.
+      Save it as `scripts/<NN>-<slug>-idea.json`: the publisher refuses a video without it.
 - [ ] Everyday beings you care about at once: a family, a boy, a dog, cows. Not a place or an expedition first.
 - [ ] Someone left them or let them down.
 - [ ] A plain number that shocks: years, or how many came back.

@@ -7,6 +7,7 @@ Shorts numbers yet, so treat them as a starting point, not proof for Shorts.
 
 ## 1. Idea
 - [ ] Fill in an idea card with `"format": "short"`, run `python3 pipeline/preflight.py idea CARD.json`. No OK, no build.
+      Save it as `shorts/<NN>-<slug>-idea.json`: the publisher refuses a video without it.
 - [ ] Cut from a finished or ready long script (job is usually ACTION or REACH).
 - [ ] ONE moment, not the whole story: a being you care about, left or let down, with a number.
 - Example shape: 9 cows left on an island and nobody came back. A family left for years.

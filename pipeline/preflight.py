@@ -134,6 +134,33 @@ def check_idea(card, today=None):
     return bad, warn
 
 
+def card_errors(post_path, p):
+    """No idea card that passes check_idea, no publish (Katie, 2026-12-31). Empty = ok.
+
+    The card is <NN>-<slug>-idea.json with the payload's number: in scripts/ for a long video, in shorts/ for a Short.
+    """
+    post = Path(post_path).resolve()
+    number = post.name.split("-")[0]
+    folder = post.parent if p.get("short") else post.parent.parent / "scripts"
+    cards = sorted(folder.glob(f"{number}-*-idea.json"))
+    where = f"channels/{p['channel']}/{folder.name}/{number}-<slug>-idea.json"
+    if len(cards) != 1:
+        return [f"{'no idea card' if not cards else 'more than one idea card'}: needs exactly one {where} "
+                "(docs/idea-card.example.json) that passes `python3 pipeline/preflight.py idea`"]
+    try:
+        card = json.loads(cards[0].read_text())
+        bad, _ = check_idea(card)
+    except (ValueError, AttributeError, TypeError) as e:
+        return [f"idea card {cards[0].name} can't be read: {e}"]
+    if card.get("channel") != p["channel"]:
+        bad.append("it is for another channel")
+    if card.get("format") != ("short" if p.get("short") else "long"):
+        bad.append("its format doesn't match this video")
+    if str(card.get("title") or "").strip() != p["title"].strip():
+        bad.append("its title isn't the title being published: update the card and check it again")
+    return [f"idea card {cards[0].name}: {b}" for b in bad]
+
+
 def image_size(path):
     from PIL import Image
     with Image.open(path) as im:

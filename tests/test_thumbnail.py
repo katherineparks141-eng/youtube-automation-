@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 from automation import publish, rules, youtube
+from pipeline.preflight import card_errors
 
 ROOT = Path(__file__).resolve().parent.parent
 POST = ROOT / "channels/sleepy-meadow-stories/posts/15-sleepy-meadow-payload.json"
@@ -37,6 +38,50 @@ class Thumbnail(unittest.TestCase):
 
     def args(self, post=POST, thumb=None, h=None):
         return argparse.Namespace(post=str(post), video=self.video, thumb=thumb, hash=h)
+
+    def card(self, post, name="99-x-idea.json", short=False, **changes):
+        """An idea card that passes, for the payload at `post`."""
+        p = rules.load_post(post)
+        folder = post.parent if short else post.parent.parent / "scripts"
+        folder.mkdir(parents=True, exist_ok=True)
+        base = json.loads((ROOT / "docs/idea-card.example.json").read_text())
+        base.update(channel=p["channel"], format="short" if short else "long", title=p["title"])
+        base["source"] = {"tag": "KATIE", "proof": ["test idea"]}
+        base.update(changes)
+        f = folder / name
+        f.write_text(json.dumps(base))
+        return f
+
+    def test_no_video_without_a_passing_idea_card(self):
+        for src, kind, short in ((POST, "posts", False), (SHORT, "shorts", True)):
+            post = self.dir / rules.channel_of(src) / kind / "99-x-payload.json"
+            post.parent.mkdir(parents=True)
+            raw = json.loads(src.read_text())
+            raw["posts"][0]["settings"]["title"] = "Nobody Came Back for Her"
+            post.write_text(json.dumps(raw))
+            p, t = rules.load_post(post), self.file("a.jpg", jpeg())
+            def errs():
+                return " ".join(card_errors(post, p))
+            self.assertIn("no idea card", errs())
+            with mock.patch("sys.stderr"), mock.patch.object(youtube, "access_token") as tok:
+                self.assertEqual(publish.cmd_check(self.args(post, t)), 2)
+                h = rules.approval_hash(p, self.video, t)
+                self.assertEqual(publish.cmd_publish(self.args(post, t, h)), 2)   # approved, still refused
+                tok.assert_not_called()
+            f = self.card(post, short=short)
+            self.assertEqual(errs(), "")
+            with mock.patch("builtins.print"):
+                self.assertEqual(publish.cmd_check(self.args(post, t)), 0)
+            for change, says in (({"stop": "maybe"}, "stop must be"), ({"source": {}}, "no source tag"),
+                                 ({"title": "Another story"}, "title isn't"), ({"format": "x"}, "format"),
+                                 ({"channel": "other"}, "another channel")):
+                self.card(post, short=short, **change)
+                self.assertIn(says, errs())
+            f.write_text("not json")
+            self.assertIn("can't be read", errs())
+            self.card(post, short=short)
+            self.card(post, name="99-y-idea.json", short=short)
+            self.assertIn("more than one", errs())
 
     def test_sizes_read(self):
         self.assertEqual(rules.picture_size(jpeg()), (1280, 720, "JPEG"))
@@ -90,7 +135,10 @@ class Thumbnail(unittest.TestCase):
         """Run cmd_publish with YouTube faked; returns (exit code, recorded result, upload calls)."""
         post = self.dir / "channels/sleepy-meadow-stories/posts/99-x-payload.json"
         post.parent.mkdir(parents=True)
-        post.write_text(POST.read_text())
+        raw = json.loads(POST.read_text())
+        raw["posts"][0]["settings"]["title"] = "Nobody Came Back for Him"
+        post.write_text(json.dumps(raw))
+        self.card(post)
         t = self.file("a.jpg", jpeg())
         h = rules.approval_hash(rules.load_post(post), self.video, t)
         with mock.patch.object(youtube, "access_token", return_value="tok"), \
