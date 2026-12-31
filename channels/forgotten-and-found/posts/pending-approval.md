@@ -4,6 +4,8 @@
 - Payload `posts/17-andree-balloon-payload.json`, script and sources `scripts/17-andree-balloon.md`, staged as
   `post-forgotten-and-found-17` (video + thumbnail).
 - **2026-12-31 morning: remade with the `joe` voice Katie picked**, restaged under the same name. Now 9:51; chapter times updated.
+- **2026-12-31 8:46 AM ET: publish run started** by the reopened 12/28 cloud session, AWAITING KATIE'S APPROVAL on GitHub:
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/52975793231 . Don't start another run for 17.
 - **Production routine: this is the Thu 12/31 video (CLAUDE.md step 0).** Check it, then dispatch `publish.yml`. Don't make another one.
 - Also ready: 18 (Carroll A. Deering) in `ready/`, Shorts 03 and 04 in `shorts/` (each needs its own yes), and the Flannan
   correction in `posts/12-flannan-isles-correction.md` (needs one yes).

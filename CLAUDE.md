@@ -80,6 +80,9 @@ generation time still comfortably supports 2/week per channel before pushing fur
 (Steps 1 to 4 rewritten 2026-12-23 with Katie's yes. Why: `research/2026-12-23-breakout-research.md`.)
 
 0. **Look for finished work first (added 2026-12-30).** In this order, for today's channel only:
+   - **Today's video already sent (added 2026-12-31).** Run `gh run list --workflow publish.yml --limit 5`. If a publish run
+     for this channel's newest payload was started today (Eastern time), whether waiting for Katie or finished, today's video
+     is done: don't make another, don't dispatch again, spend no credits. Do steps 1 and 1.5 and `preflight.py net`, log it, end.
    - **A finished video.** `posts/` has a payload with no `.result.json`, its video is in the media repo at
      `staged/post-<channel>-<NN>/`, and no publish run was started for it. That is today's video. Don't make another.
      Run `preflight.py video`, `preflight.py thumb` and `python3 -m automation.publish check`, look at frames from
