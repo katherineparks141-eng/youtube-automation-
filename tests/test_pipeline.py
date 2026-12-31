@@ -74,7 +74,7 @@ class Script(unittest.TestCase):
 
 class Voices(unittest.TestCase):
     def test_every_voice_has_a_model_name(self):
-        self.assertEqual(generate_narration.VOICES["lessac"], "en_US-lessac-medium.onnx")
+        self.assertEqual(generate_narration.VOICES["joe"], "en_US-joe-medium.onnx")
         self.assertEqual(set(generate_narration.VOICES), {"lessac", "amy", "norman", "joe", "john", "kristin"})
 
 

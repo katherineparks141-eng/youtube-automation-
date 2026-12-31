@@ -1,5 +1,5 @@
 # Short 03 — Big Circles
-Channel: Forgotten & Found | 9:16, 33 s | **DRAFT, not staged, not published.** $0, no credits: reuses the pictures of F&F 15.
+Channel: Forgotten & Found | 9:16, 36 s | **DRAFT, not staged, not published.** $0, no credits: reuses the pictures of F&F 15.
 Points to the long video https://youtu.be/wW3dt9j3l1Q. Facts and pages: `scripts/15-wrangel-island-ada-blackjack.md`.
 
 ## Narration
@@ -12,7 +12,7 @@ Points to the long video https://youtu.be/wW3dt9j3l1Q. Facts and pages: `scripts
 7. With a bear, it shook in big circles.
 8. She had been alone for five days. There were fifty three to go.
 
-Checked 12/30: written back by speech-to-text, frames looked at from start to end, sound peak -1 dB.
+Voice: `joe`, remade 12/31. Checked again: written back by speech-to-text, frames looked at from start to end, sound peak -1 dB.
 Finished file (not in git): `finished/shorts/03-ada-big-circles.mp4` in `~/youtube-automation`.
 Rebuild: put the spec next to a link named `pic` to `finished/wrangel-island-ada-blackjack/source/pic`, then
 `python3 pipeline/make_short.py 03-ada-big-circles.spec.json out.mp4`.

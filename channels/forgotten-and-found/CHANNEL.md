@@ -6,7 +6,7 @@ Playbook doc.
 
 - **Pillars:** Unsolved & Unexplained (35%), Lost Places (25%), Folklore with a History
   (25%), Strange But True (15%)
-- **Narrator voice:** Piper `en_US-lessac-medium` — calm, measured
+- **Narrator voice:** Piper `en_US-joe-medium`, normal speed (Katie, 2026-12-31)
 - **Postiz project key:** `forgotten-and-found`
 - **YouTube channel:** "Katie Tuell" (integration id `cmvy6plen09q6nk0750rg2fha`) —
   shared with Sleepy Meadow Stories for now; see CLAUDE.md "Open items" on whether this

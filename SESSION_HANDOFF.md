@@ -1,3 +1,11 @@
+## 2026-12-31 08:45 · Forgotten & Found voice is now Joe
+**Done:** Katie picked `joe` (YT-002 closed). It is the default in `generate_narration.py`, `make_short.py` and `setup_tts_voices.sh`, and its files are in the media repo. F&F 17 remade and restaged under the same name (9:51, new chapter times). Shorts 03 and 04 remade. F&F 18 re-measured, 8:33.6, two lines reworded. Nothing published, $0, 0 credits.
+**Decided by Katie:** Forgotten & Found uses Joe.
+**Next:** same as the entry below, starting with the 12/31 12:30 PM ET run.
+**Waiting on:** Katie: network list (YT-027), bedtime voice (YT-017), Flannan yes (YT-009), Shorts yes (YT-010), Google sign-in (YT-022), the 6/30 number (YT-021).
+**Watch out:** Joe can blur "ship" and foreign names (CLAUDE.md step 2). First Snow uses the bedtime voice, so this doesn't affect it. Old-voice copies: `finished/andree-balloon/old-voice/` and `finished/shorts/old-voice/`.
+**Branch/uncommitted:** see the PR for this entry · nothing uncommitted
+
 ## 2026-12-30 23:00 · Three episodes ready, one waiting on the 12/31 run
 **Done:** F&F 17 (Andrée's balloon) made, checked and staged as `post-forgotten-and-found-17`; publish run NOT started. F&F 18 (Carroll A. Deering) script and Sleepy Meadow 16 (First Snow) script plus shot list are in `channels/*/ready/`. Two Ada Blackjack Shorts made. Flannan correction written (five facts wrong, not one). Voice samples made. Pipeline: CLAUDE.md step 0 "finished work first", `preflight.py net`, 6 voices, watch time in stats (off until sign-in), square pictures with AI labels in `make_short.py`. $0 and 0 credits spent, nothing published.
 **Decided by Katie:** nothing new. (Higgsfield replaced Runway earlier on 12/30.)

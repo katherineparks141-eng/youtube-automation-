@@ -6,7 +6,7 @@ Written 2026-12-30. Script and sources are finished. Pictures, shot list and pay
 - **Thumbnail words:** NOT THE CAPTAIN. One clear subject: a five-masted schooner aground.
 - **Angle:** not "ghost ship mystery" again, but the captain's daughter, who asked the one question nobody has answered.
 - **Watch next:** F&F 17, Andrée's balloon (the last line points to it). If 17 isn't live, change that line.
-- **Measured narration:** `--voice lessac --speed 1.10 --sentence-silence 0.3`, 8 minutes or more. If the voice changes (YT-002), measure again.
+- **Measured narration:** 8:33.6 with the current voice (`--voice joe`, normal speed), checked 2026-12-31. The spoken words were checked by speech-to-text too.
 
 ## Sources (put all of them in the description)
 
