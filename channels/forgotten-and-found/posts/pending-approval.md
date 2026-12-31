@@ -1,5 +1,32 @@
 # Forgotten & Found — pending approval log
 
+## 2026-12-31 (scheduled run) — "Andrée's balloon" (17) found staged, DISPATCHED for approval
+- STEP 1: `gh run list --workflow publish.yml --limit 10` showed the last run (52975793231 is this
+  run's own dispatch below) — nothing else waiting, no open "Publish blocked" issues.
+- Per CLAUDE.md step 0 ("finished work first"): `posts/17-andree-balloon-payload.json` had no
+  `.result.json`, and `staged/post-forgotten-and-found-17/` in the media repo already had both
+  `video.mp4` (93 MB) and `thumbnail.jpg` from a prior session. That is today's video — did not
+  produce a new one.
+- `python3 pipeline/preflight.py net`: blocked (403, agent proxy network settings) for Wikimedia,
+  Library of Congress, Internet Archive, yt-dlp/YouTube and Higgsfield picture files — same
+  class of limitation as prior runs (YT-027, still open, needs Katie). Not needed today since
+  nothing new had to be fetched.
+- `python3 -m automation.publish check` on the payload + staged video/thumbnail: no rule
+  violations. Approval hash `8e6b26eb1e89984067066494af2cadfbd9b6944763bb0e7e5ef3616921f5673f`.
+- Extracted frames every 60s across the full runtime and looked at them start to end, plus the
+  thumbnail: real archival photographs, drawn maps, on-screen captions 4 words or fewer, no
+  AI-generated images (none needed — real photos only), thumbnail ("HE SAID IT LEAKED") doesn't
+  repeat the title. Looks right.
+- Dispatched `publish.yml` (`-f post=channels/forgotten-and-found/posts/17-andree-balloon-payload.json
+  -f tag=post-forgotten-and-found-17`): run `52975793231`. `prepare` job passed; `publish` job is
+  `waiting` on Katie's GitHub `publish-approval` review.
+  https://github.com/katherineparks141-eng/youtube-automation-/actions/runs/52975793231
+- Dashboard (`youtube-analytics` + `dashboard/current`.projects[] `youtube` line) refreshed; no
+  fresher `data/youtube-analytics.json` pull exists yet today (still 12/30 19:13 UTC), so views/
+  subscribers unchanged (flat at 2 subscribers, not estimated).
+- Today (Thu) is Forgotten & Found's day; next F&F slot is Mon 1/4 (script 18, "Carroll A.
+  Deering", is already researched and ready in `channels/forgotten-and-found/ready/18-carroll-deering/`).
+
 ## 2026-12-30 (evening, HQ-launched session): 17, "3 Men Flew a Leaking Balloon at the North Pole. The 4th Refused." STAGED, publish run not started
 - Payload `posts/17-andree-balloon-payload.json`, script and sources `scripts/17-andree-balloon.md`, staged as
   `post-forgotten-and-found-17` (video + thumbnail).
