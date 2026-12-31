@@ -93,6 +93,28 @@ generation time still comfortably supports 2/week per channel before pushing fur
   Meadow 0. It worked if F&F is 25 or more AND Sleepy Meadow is 10 or more. If not, say plainly in the log and in one
   dashboard to-do that the fixes did not work and we change course.
 
+**Reviewer trial (Katie's yes, 2026-12-31; last day 2027-01-28).** One fresh reviewer checks every new video twice.
+- **When:** (1) the idea, after `preflight.py idea` says OK and before any narration or picture. (2) The finished video, after
+  `preflight.py final` and before the publish dispatch. A finished video from step 0 gets check 2 only.
+- **How:** one helper of type `Explore` (it can't edit or write files), model `sonnet`, one at a time, in the
+  foreground. Its whole prompt is `docs/REVIEWER-PROMPT.md`, filled in. It is the ONLY helper a run may ever start,
+  and only for this. Put what it needs in one new folder outside the repo: the idea card without its `stop` line,
+  title, description, script and sources (leave out any status line or our own numbers other than the card's proof);
+  for a finished video also the thumbnail, a 168 px wide copy of it, the made-for-kids setting, the `preflight.py
+  video` output, and frame sheets of the whole video: `ffmpeg -i video.mp4 -vf "fps=1/10,scale=480:-2,tile=4x4"
+  sheet-%02d.jpg`. Tell it only the folder, the stage and which rules file to use (`docs/REVIEWER-FF.md` or
+  `docs/REVIEWER-SM.md`). Never tell it view counts, an earlier score, or what you hope for.
+- **What decides:** STOP is YES and no automatic fail = go on. The score is only written down.
+- **If it fails:** fix what it names, then ONE more check by a new reviewer. Idea fails twice: set it aside and take the next
+  idea. Finished video fails twice: don't send it. Stage it, mark its row HELD in `docs/FIX-LIST.md` and add one dashboard
+  to-do with the reason, for Katie to decide. A HELD video is not "a finished video" for step 0 until it is fixed or
+  Katie says send it.
+- **Write down every check** as it came back, one row in `docs/REVIEW-LOG.md`. Never change or drop a row.
+- **If the helper can't start,** write "no reviewer" in that log and in your final message, and carry on without it. Don't
+  review your own work instead, and don't start a reviewer another way.
+- **From 2027-01-29** stop using it unless Katie has said to keep it. The run that does the check date above also compares
+  this log with 7-day views, and says in the same to-do whether the tap answer or the score matched what people watched.
+
 0. **Look for finished work first (added 2026-12-30).** In this order, for today's channel only:
    - **Today's video already sent (added 2026-12-31).** Run `gh run list --workflow publish.yml --limit 5`. If a publish run
      for this channel's newest payload was started today (Eastern time), whether waiting for Katie or finished, today's video

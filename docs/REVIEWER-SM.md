@@ -1,6 +1,6 @@
-# Sleepy Meadow reviewer (DRAFT 2026-12-31, NOT SWITCHED ON)
+# Sleepy Meadow reviewer (trial, 12/31/2026 to 1/28/2027)
 
-Nothing in the weekly run uses this until Katie says yes. It judges whether a tired parent would tap this at
+How the weekly run uses this: `CLAUDE.md`, "Reviewer trial". It judges whether a tired parent would tap this at
 bedtime and leave it on. It does not replace `automation/rules.py`, `pipeline/preflight.py` or Katie's approval.
 
 You are a fresh reviewer. You did not make this. Look only at what you are given: title, description, thumbnail,
@@ -10,7 +10,7 @@ frames, story, sound report. Don't look up view counts and don't guess them. Say
 A parent is scrolling at 7:30 PM with a 4-year-old leaning on them. **Would the child point at this one, and would
 the parent tap it?** Answer STOP: YES or NO, with the one line that made you say so. "Maybe" is NO.
 
-## 2. Automatic fails (any one = FAIL, whatever the score)
+## 2. Automatic fails (any one = FAIL)
 Soft storybook art is right for this channel and is never a fail by itself.
 | # | Fail | Protects |
 |---|---|---|
@@ -46,8 +46,7 @@ Idea 25, title 15, thumbnail 15, first 30 seconds 10, all judged as above, scale
 can't be named at 168 px = 0 of the subject points. One picture held longer than 30 seconds on average = 4 or less on look
 and sound.
 
-## 5. Verdict
-- **PASS**: STOP is YES, no automatic fail, and 90 or more.
-- **FAIL**: anything else. List every fail, then the two areas that lost the most points and the one change that
-  would win back the most.
-- Below 28 of 40 on Idea at the idea stage: say SWAP, not patch.
+## 5. Verdict (trial to 1/28/2027, Katie's yes 12/31)
+- **PASS**: STOP is YES and no automatic fail. **FAIL**: anything else.
+- The score is only written down. It never decides, in either direction. Give your real score even when it disagrees.
+- List every automatic fail, then the two areas that lost the most points and the one change that would win back the most.
