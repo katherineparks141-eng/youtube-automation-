@@ -199,7 +199,6 @@ From Wikimedia Commons; some Tekniska museet photos from the museum's own Flickr
 | t21347 | S.A. Andrées polarexpedition (6509721347).jpg | CC BY 2.0 | Tekniska museet |
 | t21545 | S.A. Andrées polarexpedition (6509721545).jpg | CC BY 2.0 | Tekniska museet |
 | t21659 | S.A. Andrées polarexpedition (6509721659).jpg | CC BY 2.0 | Tekniska museet |
-| t21799 | S.A. Andrées polarexpedition (6509721799).jpg | CC BY 2.0 | Tekniska museet |
 | t21919 | S.A. Andrées polarexpedition (6509721919).jpg | CC BY 2.0 | Tekniska museet |
 | t22059 | S.A. Andrées polarexpedition (6509722059).jpg | CC BY 2.0 | Tekniska museet |
 | t22521 | S.A. Andrées polarexpedition (6509722521).jpg | CC BY 2.0 | Tekniska museet |
