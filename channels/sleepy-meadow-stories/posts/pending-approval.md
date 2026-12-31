@@ -1,5 +1,10 @@
 # Sleepy Meadow Stories — pending approval log
 
+## 2026-12-30 (evening): 16, "Little Hedgehog Waits for the First Snow" SCRIPT READY, pictures not made
+- `ready/16-first-snow/` has the script, 28 picture prompts and a checked shot list. About 21 to 30 Higgsfield credits.
+- The Fri 1/1 run should use it, but only if `preflight.py net` says the Higgsfield picture files open. If they are blocked, spend
+  nothing and say so in the log (YT-027).
+
 ## 2026-12-22 (scheduled run) — "The Bunny Who Was Scared to Make a New Friend" (story 15) PRODUCED, staged, dispatched for approval
 - STEP 1: checked publish status first. Last run (50862011749, F&F 14 "The Isdal Woman",
   dispatched 12/21) already confirmed success and logged by a prior session; nothing new

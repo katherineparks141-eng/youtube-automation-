@@ -1,0 +1,55 @@
+{
+  "type": "now",
+  "date": "2027-01-02T19:00:00.000Z",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvy6plen09q6nk0750rg2fha"
+      },
+      "value": [
+        {
+          "content": "#ForgottenAndFound In 1923, Ada Blackjack was alone on Wrangel Island when a polar bear and her cub came to the door of her tent. The full story: https://youtu.be/wW3dt9j3l1Q\n\nThis video uses AI narration. The photographs are real. Painted scenes are AI-generated illustrations, labeled on screen.\n\nSources: Vilhjalmur Stefansson, The Adventure of Wrangel Island (1925), including Lorne Knight's diary and Ada Blackjack's own statement: https://archive.org/details/adventureofwrang00stef ; Ada Blackjack's diary, 1923, Dartmouth Library: https://www.library.dartmouth.edu/digital/digital-collections/ada-blackjack-diary ; U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-wrangel-island.htm\n\nPhotographs: public domain, from the 1925 book via the Internet Archive and from Wikimedia Commons.\n\n#Shorts #ForgottenAndFound #AdaBlackjack #ArcticHistory",
+          "image": []
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "She Could Hit a Duck, But Never a Bear #Shorts",
+        "type": "public",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "value": "ada blackjack",
+            "label": "ada blackjack"
+          },
+          {
+            "value": "wrangel island",
+            "label": "wrangel island"
+          },
+          {
+            "value": "arctic survival story",
+            "label": "arctic survival story"
+          },
+          {
+            "value": "polar bear encounter",
+            "label": "polar bear encounter"
+          },
+          {
+            "value": "wrangel island 1923",
+            "label": "wrangel island 1923"
+          },
+          {
+            "value": "women in history",
+            "label": "women in history"
+          },
+          {
+            "value": "forgotten and found",
+            "label": "forgotten and found"
+          }
+        ]
+      }
+    }
+  ]
+}

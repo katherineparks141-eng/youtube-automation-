@@ -6,7 +6,7 @@ stories).
 
 **Start here → [CLAUDE.md](./CLAUDE.md)** — the operating rules every session follows:
 hard rules (approval gating, compliance, no copyrighted IP), cadence target, the full
-production pipeline (script → free narration → public-domain and Runway pictures → ffmpeg shot list →
+production pipeline (script → free narration → public-domain and Higgsfield pictures → ffmpeg shot list →
 approval-gated publish on GitHub), and packaging/promotion guidance.
 
 Full strategy and research lives in the "Business Ideas Playbook" Claude Doc (Ideas 8

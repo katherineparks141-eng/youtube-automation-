@@ -2,11 +2,15 @@ import json
 import sys
 import tempfile
 import unittest
+import urllib.error
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
 import generate_narration  # noqa: E402
+import preflight  # noqa: E402
 import shotlist  # noqa: E402
 from automation import analytics  # noqa: E402
 
@@ -66,6 +70,43 @@ class Script(unittest.TestCase):
             self.assertIn(want, text)
         self.assertNotIn("##", text)
         self.assertNotIn("[pause", text)
+
+
+class Voices(unittest.TestCase):
+    def test_every_voice_has_a_model_name(self):
+        self.assertEqual(generate_narration.VOICES["lessac"], "en_US-lessac-medium.onnx")
+        self.assertEqual(set(generate_narration.VOICES), {"lessac", "amy", "norman", "joe", "john", "kristin"})
+
+
+class Net(unittest.TestCase):
+    def test_a_blocked_tunnel_is_blocked_but_a_403_page_is_not(self):
+        def tunnel(req, timeout):
+            raise urllib.error.URLError("Tunnel connection failed: 403 Forbidden")
+
+        def page(req, timeout):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+        with redirect_stdout(StringIO()) as out:
+            self.assertEqual(len(preflight.check_net(tunnel)), len(preflight.SITES))
+            self.assertEqual(preflight.check_net(page), [])
+        self.assertIn("blocked Wikimedia photos: Tunnel connection failed", out.getvalue())
+
+
+class WatchTime(unittest.TestCase):
+    VIDEO = {"title": "t", "channel": "c", "videoId": "a", "privacy": "public"}
+
+    def test_reads_rows_by_column_name(self):
+        body = {"columnHeaders": [{"name": n} for n in ("video", "estimatedMinutesWatched", "averageViewDuration",
+                                                        "averageViewPercentage")], "rows": [["a", 12, 53, 9.5]]}
+        got = analytics.watch_time(["a"], "tok", lambda req: (200, {}, json.dumps(body).encode()))
+        row = analytics.build([self.VIDEO], {}, None, got)["perVideo"][0]
+        self.assertEqual((row["minutesWatched"], row["avgViewSeconds"], row["avgViewPercent"]), (12, 53, 9.5))
+
+    def test_no_permission_means_null_not_a_crash(self):
+        def refuse(req):
+            raise analytics.youtube.YouTubeError("insufficientPermissions", "scope", 403)
+        with redirect_stdout(StringIO()):
+            got = analytics.watch_time(["a"], "tok", refuse)
+        self.assertIsNone(analytics.build([self.VIDEO], {}, None, got)["perVideo"][0]["minutesWatched"])
 
 
 class Published(unittest.TestCase):

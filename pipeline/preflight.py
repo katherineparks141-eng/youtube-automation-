@@ -5,6 +5,7 @@
     preflight.py shots  SHOTS.json                    shot length, picture size, words, labels
     preflight.py thumb  thumbnail.jpg                 1280x720, under 2 MB, JPG or PNG
     preflight.py video  video.mp4                     size, sound and black stretches only (compilations)
+    preflight.py net                                  which outside sites this computer can reach
     preflight.py final  SHOTS.json video.mp4 thumbnail.jpg    all of it plus the finished file
 
 Exit code 0 = ok, 2 = something to fix (each problem is printed).
@@ -13,6 +14,9 @@ import json
 import re
 import subprocess
 import sys
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -68,8 +72,38 @@ def check_video(path, want_len=None):
     return bad
 
 
+SITES = {
+    "Wikimedia photos": "https://upload.wikimedia.org/robots.txt",
+    "Wikimedia Commons": "https://commons.wikimedia.org/robots.txt",
+    "Library of Congress": "https://www.loc.gov/robots.txt",
+    "Internet Archive": "https://archive.org/robots.txt",
+    "YouTube (yt-dlp)": "https://www.youtube.com/robots.txt",
+    "Higgsfield picture files": "https://d8j0ntlcm91z4.cloudfront.net/",
+    "map data": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/VERSION",
+}
+
+
+def reach(url, opener=urllib.request.urlopen):
+    """None if the site answers. A cloud sandbox that blocks a site refuses the tunnel instead."""
+    try:
+        opener(urllib.request.Request(url, headers={"User-Agent": "preflight-net/1.0"}), timeout=10).close()
+    except urllib.error.HTTPError:
+        return None         # the site itself answered, even if it said no
+    except OSError as e:
+        return str(getattr(e, "reason", e))
+    return None
+
+
+def check_net(opener=urllib.request.urlopen):
+    with ThreadPoolExecutor(len(SITES)) as pool:
+        found = dict(zip(SITES, pool.map(lambda u: reach(u, opener), SITES.values())))
+    for name, why in found.items():
+        print(f"{'blocked' if why else 'ok':8}{name}{': ' + why if why else ''}")
+    return [f"can't reach {n}" for n, why in found.items() if why]
+
+
 def main(argv):
-    if len(argv) < 2:
+    if len(argv) < 2 and argv != ["net"]:
         sys.exit(__doc__)
     cmd, args = argv[0], argv[1:]
     if cmd == "length":
@@ -87,6 +121,8 @@ def main(argv):
         bad = check_thumb(args[0])
     elif cmd == "video":
         bad = check_video(args[0])
+    elif cmd == "net":
+        bad = check_net()
     elif cmd == "final":
         bad, spec, timings = check_shots(args[0])
         bad += check_video(args[1], timings["total"] + spec.get("tail", 0.0))

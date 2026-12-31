@@ -19,7 +19,9 @@ SPEC.json:
 
 Pan/zoom: cx/cy are the window centre as a fraction of the source image, start -> end of the
 shot; zoom 1.0 = the full image height (cropped to 9:16), 1.15 = 15% closer. A source that is
-already 9:16 just uses cx 0.5. Nothing here uploads or publishes anything.
+already 9:16 just uses cx 0.5. Two extras per shot: "square": true shows a wide picture as a sharp
+square over a dark blurred copy of itself, and "label": "AI illustration" puts small words at the
+top (required on AI pictures of history). Nothing here uploads or publishes anything.
 """
 import argparse
 import json
@@ -30,8 +32,11 @@ import tempfile
 import wave
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from generate_narration import VOICES  # noqa: E402
+
 W, H, FPS = 1080, 1920, 30
-VOICES = {"lessac": "en_US-lessac-medium.onnx", "amy": "en_US-amy-medium.onnx"}
+SQUARE_Y = 290            # top of the picture in a "square" shot; captions sit just under it
 FONT_CANDIDATES = [
     "/System/Library/Fonts/Avenir Next.ttc",
     "/System/Library/Fonts/Helvetica.ttc",
@@ -121,7 +126,7 @@ def main():
     ap.add_argument("--keep-work", type=Path, default=None)
     a = ap.parse_args()
 
-    from PIL import Image, ImageDraw, ImageFont
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
     spec = json.loads(a.spec.read_text())
     base = a.spec.parent
@@ -155,6 +160,13 @@ def main():
 
     imgs = [Image.open((base / s["image"]).resolve()).convert("RGB") for s in spec["shots"]]
 
+    def backdrop(img):
+        """A dark, blurred 9:16 copy of the picture, behind a square one."""
+        small = ImageOps.fit(img, (W // 8, H // 8)).filter(ImageFilter.GaussianBlur(6))
+        return ImageEnhance.Brightness(small.resize((W, H), Image.BICUBIC)).enhance(0.35)
+
+    backs = [backdrop(im) if s.get("square") else None for s, im in zip(spec["shots"], imgs)]
+
     def draw_caption(frame, text):
         d = ImageDraw.Draw(frame)
         text = text.upper()
@@ -180,14 +192,24 @@ def main():
         sh, img = spec["shots"][k], imgs[k]
         iw, ih = img.size
         z = lerp(sh.get("zoom", [1, 1]), p)
+        square = sh.get("square")
+        th = W if square else H
         wh = ih / z
-        ww = min(wh * W / H, iw)
-        wh = ww * H / W
+        ww = min(wh * W / th, iw)
+        wh = ww * th / W
         cx = lerp(sh.get("cx", [0.5, 0.5]), p) * iw
         cy = lerp(sh.get("cy", [0.5, 0.5]), p) * ih
         x0 = min(max(cx - ww / 2, 0), iw - ww)
         y0 = min(max(cy - wh / 2, 0), ih - wh)
-        frame = img.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + ww, y0 + wh))
+        frame = img.resize((W, th), Image.LANCZOS, box=(x0, y0, x0 + ww, y0 + wh))
+        if square:
+            frame, inner = backs[k].copy(), frame
+            frame.paste(inner, (0, SQUARE_Y))
+        if sh.get("label"):
+            d = ImageDraw.Draw(frame)
+            f = fit_font(d, sh["label"], size=40)
+            box = d.textbbox((0, 0), sh["label"], font=f, stroke_width=4)
+            d.text(((W - box[2] + box[0]) // 2, 210), sh["label"], font=f, fill="white", stroke_width=4, stroke_fill="black")
         for text, cs, ce in caps:
             if cs <= t < ce:
                 draw_caption(frame, text)

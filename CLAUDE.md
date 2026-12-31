@@ -79,6 +79,18 @@ generation time still comfortably supports 2/week per channel before pushing fur
 
 (Steps 1 to 4 rewritten 2026-12-23 with Katie's yes. Why: `research/2026-12-23-breakout-research.md`.)
 
+0. **Look for finished work first (added 2026-12-30).** In this order, for today's channel only:
+   - **A finished video.** `posts/` has a payload with no `.result.json`, its video is in the media repo at
+     `staged/post-<channel>-<NN>/`, and no publish run was started for it. That is today's video. Don't make another.
+     Run `preflight.py video`, `preflight.py thumb` and `python3 -m automation.publish check`, look at frames from
+     start to end, then go straight to the publish dispatch (routine step 4).
+   - **A ready script.** `channels/<channel>/ready/<NN>-<slug>/` holds a researched script (`vo.txt`), its notes and
+     often a shot list. Use the lowest number, follow its `README.md`, and move the folder's script into `scripts/`
+     when the video is staged. A topic in `ready/` is taken: don't use it for anything else.
+   - Neither: start at step 1.
+   Then run `python3 pipeline/preflight.py net` and put its output in the log. Cloud runs have been refused by
+   Hugging Face, Canva and cloudfront.net. If "Higgsfield picture files" is blocked, **don't spend credits**: a picture
+   that can't be downloaded is wasted. If it says ok, still make and download ONE picture before making the rest.
 1. **Research + script.** History videos (Forgotten & Found) cite every source at the bottom. Kids
    videos (Sleepy Meadow) keep a consistent original-character model described explicitly.
    **Research comes first (Katie, 2026-12-09, HQ-045), before drafting:** look at small, new
@@ -109,8 +121,7 @@ generation time still comfortably supports 2/week per channel before pushing fur
    **Then measure it before making a single picture:**
    `python3 pipeline/preflight.py length <channel> timings.json`. Too short means add story to the
    script and run it again. Never stretch it with silence or slower speech.
-   (Narration stays on Piper always — neither Runway nor Higgsfield can generate speech
-   on a free plan, and Katie decided Nov 1, 2026 not to pay to unlock either for this.)
+   (Narration stays on Piper always: Katie decided Nov 1, 2026 not to pay for speech.)
 3. **Visuals: at least 1280 px of real picture across the frame.** Smaller ones are allowed only as a
    small inset. `preflight.py shots` checks this.
    - **Don't use Canva `generate-image` as the main source.** Here it only returns 112 to 198 px
@@ -205,8 +216,8 @@ report. It's read-only reporting — no approval needed to refresh it.
   - Per-video views/likes/comments: `python3 ~/katie-hq/shared/postiz.py analytics --post <postId> --days 30` (one call per published video; postIds are in each channel's `posts/*.json` after publish).
   - Channel-level (minutes watched, subscribers gained/lost, average view %):
     `python3 ~/katie-hq/shared/postiz.py analytics --integration cmvy6plen09q6nk0750rg2fha --days 30`.
-  - Spend: $0 as long as the pipeline stays on free Piper + Canva + ffmpeg + Runway's
-    free-tier image credits (see "Open items"). If that ever changes (a paid plan, a
+  - Spend: $0 extra as long as the pipeline stays on free Piper + ffmpeg + this project's share of the
+    Higgsfield plan Katie already pays for (log the credits used). If that ever changes (a paid plan, a
     credit purchase), log the real dollar amount here — never guess.
   - Revenue/profit: $0 until the channel is monetized (YouTube Partner Program: 1,000
     subscribers + 4,000 public watch hours, or the Shorts equivalent, in the trailing 12
@@ -371,7 +382,7 @@ hits this before assuming it's systemic.
 The full list, with IDs and status, is `docs/CHECKLIST.md`.
 
 - **2026-12-30 facts:** the channel is phone-verified (YT-001). The `lessac` voice license is
-  research-only (YT-002). Runway shows 131 credits but emailed on 12/27 that they are paused (YT-003).
+  research-only (YT-002). Runway is no longer used; pictures come from Higgsfield (YT-003).
 
 - **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
   Posting folklore/history and toddler bedtime stories to the same channel works for

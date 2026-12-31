@@ -4,8 +4,8 @@ Implements `REBUILD_SPEC.md` on GitHub Actions + the direct YouTube Data API (no
 no Mac bridge, no auto-mode classifier at publish time).
 
 **Split of work**
-- **Produce** (script, Piper, public-domain photos and Runway images, shot list, ffmpeg): the scheduled Claude routine, per
-  `CLAUDE.md`. Runway is an MCP tool, so this step stays in Claude. Output: payload JSON
+- **Produce** (script, Piper, public-domain photos and Higgsfield images, shot list, ffmpeg): the scheduled Claude routine, per
+  `CLAUDE.md`. Higgsfield is an MCP tool, so this step stays in Claude. Output: payload JSON
   committed to `channels/<ch>/posts/`; video and thumbnail committed to the private media repo as
   `staged/post-<channel>-<NN>/video.mp4` and `thumbnail.jpg`.
 - **Approve + publish**: `.github/workflows/publish.yml`. Routine dispatches it
@@ -33,6 +33,8 @@ after midnight Pacific. `uploadLimitExceeded` -> human. Rate throttles -> backof
    channel once to get a refresh token. File the quota extension audit if usage nears 6
    uploads/day.
 2. Run `python3 -m automation.get_refresh_token` (needs YT_CLIENT_ID/YT_CLIENT_SECRET exported); it sets all three repo secrets.
+   Watch time (12/30): the daily stats also ask for minutes watched and average percent. That stays `null` until Katie
+   enables the YouTube Analytics API in the Google Cloud project and runs this command once more (YT-022).
 3. Repo Settings > Environments > new `publish-approval` > Required reviewers = you.
 4. Tell the routine to dispatch instead of calling `postiz.py --yes`.
 
@@ -58,3 +60,12 @@ videos. `automation/fetch_video.sh` reads the staged file and falls back to a re
 ## How the routine and the code talk
 - Routine -> code: commits the payload, uploads `video.mp4` and `thumbnail.jpg` to the private media repo, starts `publish.yml`.
 - Code -> routine: `publish.yml` commits `<payload>.result.json` (video id, URL, time) after a verified upload; `analytics.yml` commits `data/youtube-analytics.json` daily (long videos, Shorts, and the older ones listed in `data/older-videos.json`). The routine reads both from the repo. Failures open a GitHub issue.
+
+## Media repo size (plan, 2026-12-30)
+`youtube-automation-media` holds about 740 MB; each F&F video adds up to 95 MB. GitHub advises under 1 GB and strongly advises
+under 5 GB. Nothing breaks at 1 GB. Deleting old videos in a commit does not make the repo smaller, because git keeps history.
+When it nears 3 GB, or cloning slows the routine down:
+1. Copy every `staged/` video to the Mac (`finished/`) and check each file opens. Nothing is deleted.
+2. Make a new private repo with only `voices/`, and point `automation/fetch_video.sh`, the media token and the routine at it.
+3. Archive the old repo (read-only) instead of deleting it.
+Steps 2 and 3 need Katie: a new repo, a token and a routine setting.

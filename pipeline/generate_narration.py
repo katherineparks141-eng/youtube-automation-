@@ -2,12 +2,13 @@
 """Generate narration audio from a script text file using free, offline Piper TTS.
 
 Usage:
-    python3 generate_narration.py SCRIPT.txt OUTPUT.wav [--voice lessac|amy] [--speed 1.10]
+    python3 generate_narration.py SCRIPT.txt OUTPUT.wav [--voice NAME] [--speed 1.10]
         [--timings timings.json] [--say say.json] [--sentence-silence 0.3]
 
 Voices (see pipeline/setup_tts_voices.sh to download them first):
-    lessac -> en_US-lessac-medium  (Forgotten & Found)
+    lessac -> en_US-lessac-medium  (Forgotten & Found; research-only license, see docs/CHECKLIST.md YT-002)
     amy    -> en_US-amy-medium    (Sleepy Meadow Stories)
+    norman, joe, john, kristin -> voices whose license allows commercial use; not switched on until Katie picks
 
 SCRIPT.txt is plain narration, with three optional markers that are never read aloud:
     ## Chapter name     starts a chapter (the start time goes in timings.json)
@@ -26,10 +27,7 @@ import sys
 import wave
 from pathlib import Path
 
-VOICES = {
-    "lessac": "en_US-lessac-medium.onnx",
-    "amy": "en_US-amy-medium.onnx",
-}
+VOICES = {name: f"en_US-{name}-medium.onnx" for name in ("lessac", "amy", "norman", "joe", "john", "kristin")}
 SENTENCE_END = re.compile(r"(?<=[.!?])[\"')\]]*\s+(?=[\"'(\[]*[A-Z0-9])")
 PAUSE = re.compile(r"^\[pause\s+([0-9.]+)\]$", re.I)
 

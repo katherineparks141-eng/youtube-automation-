@@ -401,7 +401,7 @@ Every still moves. On-screen text is 4 words or fewer. **Music:** made in code f
 | `nomesnow`, `nomestreet`, `nomebeach` | Library of Congress [99614448](https://www.loc.gov/item/99614448/), [99614903](https://www.loc.gov/item/99614903/), [99614402](https://www.loc.gov/item/99614402/): "No known restrictions on publication" |
 | `map1`, `map2` | Drawn by `pipeline/make_map.py` from Natural Earth data (public domain) |
 | `calendar` | Drawn for this video |
-| R1 to R26 | Runway illustrations, 28 credits in all, from the balance we already had: R1 ship in fog; R2 three figures on the ice; R3 gale; R4 white fox; R5 tea tin on driftwood; R6 bear tracks; R7 lamplit tent; R8 lookout; R9 slippers; R10 empty beach and tent; R11 lighthouse; R12 bed inside a tent; R13 typewriter; R14 pan of sand on a stove; R15 winter night; R16 trap on snow; R17 three gull eggs; R18 supply boxes; R19 field glasses; R20 biscuit box; R21 sled tracks to open water; R22 schooner at the ice edge; R23 fortune teller's table; R24 children's home; R25 foggy beach; R26 snow knife and footprints |
+| R1 to R26 | Runway illustrations, 28 credits in all, from the balance we already had: R1 ship in fog; R2 three figures on the ice; R3 gale; R4 white fox; R5 bear tracks at the tent; R6 tea tin on driftwood; R7 lamplit tent; R8 lookout; R9 slippers; R10 empty beach and tent; R11 lighthouse; R12 bed inside a tent; R13 typewriter; R14 pan of sand on a stove; R15 winter night; R16 trap on snow; R17 three gull eggs; R18 supply boxes; R19 field glasses; R20 biscuit box; R21 sled tracks to open water; R22 schooner at the ice edge; R23 fortune teller's table; R24 children's home; R25 foggy beach; R26 snow knife and footprints |
 
 ## 5. Upload package
 

@@ -1,3 +1,15 @@
+## 2026-12-30 23:00 · Three episodes ready, one waiting on the 12/31 run
+**Done:** F&F 17 (Andrée's balloon) made, checked and staged as `post-forgotten-and-found-17`; publish run NOT started. F&F 18 (Carroll A. Deering) script and Sleepy Meadow 16 (First Snow) script plus shot list are in `channels/*/ready/`. Two Ada Blackjack Shorts made. Flannan correction written (five facts wrong, not one). Voice samples made. Pipeline: CLAUDE.md step 0 "finished work first", `preflight.py net`, 6 voices, watch time in stats (off until sign-in), square pictures with AI labels in `make_short.py`. $0 and 0 credits spent, nothing published.
+**Decided by Katie:** nothing new. (Higgsfield replaced Runway earlier on 12/30.)
+**Next:**
+1. Thu 12/31 12:30 PM ET run: it should find 17 staged, check it and start the publish run. Katie approves on GitHub; approving makes it public. If the run did nothing: `gh workflow run publish.yml --ref main -f post=channels/forgotten-and-found/posts/17-andree-balloon-payload.json -f tag=post-forgotten-and-found-17`.
+2. Read that run's `preflight.py net` lines (YT-007). Blocked sites = Katie does YT-027.
+3. Fri 1/1 run: First Snow (YT-025), only if picture files are reachable. Mon 1/4: F&F 18 (YT-028).
+4. Views of 15 and 16: 48 hours on 1/1, 7 days on 1/6/2027 (YT-008).
+**Waiting on:** Katie: network list (YT-027), voice pick (YT-002, YT-017), Flannan yes (YT-009), Shorts yes (YT-010), Google sign-in for watch time (YT-022), the 6/30 number (YT-021).
+**Watch out:** the cloud has blocked Hugging Face, Canva and cloudfront before; other sites are not tested from there. Don't spend Higgsfield credits until one picture downloads. If the voice changes, re-measure 18 and First Snow before making pictures. F&F 17 source files are in `~/youtube-automation/finished/andree-balloon/` (gitignored).
+**Branch/uncommitted:** see the PR for this entry · nothing uncommitted
+
 ## 2026-12-30 16:35 · Catch-up wrapped, two videos live
 **Done:** F&F 15 Ada Blackjack (https://youtu.be/wW3dt9j3l1Q) and F&F 16 Ross Sea party (https://youtu.be/et7BeKl5rh8) approved by Katie and public 12/30, both with thumbnails. Channel phone-verified, issue #32 closed. Live routine has the current prompt. Checklist created; full list in `docs/CATCHUP-2026-12-30.md`. Health 41/100. Dashboard card, YouTube numbers and to-dos updated. $0 spent.
 **Decided by Katie:** publish both videos. Runway: not decided.
