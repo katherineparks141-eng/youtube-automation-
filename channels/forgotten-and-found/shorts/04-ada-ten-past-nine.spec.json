@@ -1,0 +1,169 @@
+{
+  "voice": "lessac",
+  "speed": 1.05,
+  "gap": 0.3,
+  "lines": [
+    "These three men are about to disappear.",
+    "January twenty eighth, 1923. Ten minutes past nine, on a clear morning.",
+    "Crawford, Maurer and Galle leave their camp on Wrangel Island, to cross the frozen sea and get help.",
+    "They went due south. Soon, they were out of sight.",
+    "The next day, the diary in camp says, it was blowing a howling gale.",
+    "Nobody ever saw them again.",
+    "Two people were left in the camp. One was a man too sick to travel.",
+    "The other was Ada Blackjack. She had been hired to sew."
+  ],
+  "shots": [
+    {
+      "image": "pic/three.jpg",
+      "lines": [
+        0
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "image": "pic/page245.jpg",
+      "lines": [
+        1
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.3,
+        0.35
+      ],
+      "zoom": [
+        1.3,
+        1.5
+      ]
+    },
+    {
+      "image": "pic/three.jpg",
+      "lines": [
+        2
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.4,
+        0.4
+      ],
+      "zoom": [
+        1.2,
+        1.0
+      ]
+    },
+    {
+      "image": "pic/R2.jpg",
+      "lines": [
+        3
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "square": true,
+      "label": "AI illustration"
+    },
+    {
+      "image": "pic/R3.jpg",
+      "lines": [
+        4
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "square": true,
+      "label": "AI illustration"
+    },
+    {
+      "image": "pic/R2.jpg",
+      "lines": [
+        5
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.2,
+        1.0
+      ],
+      "square": true,
+      "label": "AI illustration"
+    },
+    {
+      "image": "pic/camp.jpg",
+      "lines": [
+        6
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "square": true
+    },
+    {
+      "image": "pic/ada.jpg",
+      "lines": [
+        7
+      ],
+      "cx": [
+        0.5,
+        0.5
+      ],
+      "cy": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    }
+  ],
+  "captions": true
+}

@@ -15,7 +15,7 @@ Video: https://youtu.be/P1K-Ja9vN6w. Checked 2026-12-30. Nothing on YouTube has 
 Sources: Northern Lighthouse Board, https://www.nlb.org.uk/history/flannan-isles/ (Muirhead's report, Moore's letter,
 the telegram) and https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
 
-## One yes covers both of these (no re-upload, views kept)
+## One yes covers all three (no re-upload, views kept)
 
 **1. Pinned comment**
 
@@ -25,6 +25,10 @@ the telegram) and https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
 
 > Corrections: The Archtor did not radio a report. It passed around midnight on December 15, 1900. The last log entry was December 13, with slate notes to December 15. The clock had stopped, the rope box was 110 feet above the sea, and the overturned chair comes from Gibson's 1912 poem, not the official reports. Source: https://www.nlb.org.uk/history/flannan-isles/
 
+**3. Comment on the Flannan Short** (it repeats one of the five: "sixty-five feet up")
+
+> Correction: the box of ropes was 110 feet above the sea, not 65, according to the investigator's report. https://www.nlb.org.uk/history/flannan-isles/
+
 ## Corrected opening, only if the video is ever remade
 
 > On the thirteenth of December, nineteen hundred, a keeper on a remote Scottish island made his last entry in the
@@ -33,4 +37,4 @@ the telegram) and https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
 > keepers were gone. No bodies. No note. And no one has ever proved what happened to them.
 
 Also change: cut "One chair was overturned", say "a hundred and ten feet above sea level", and use the dates above in
-"The last signs of life". The Flannan hook Short was checked: it has none of these lines.
+"The last signs of life". 
