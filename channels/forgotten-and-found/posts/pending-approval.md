@@ -891,3 +891,4 @@
 ## 2026-12-30 — 16, Ross Sea party (made, not dispatched)
 
 "10 Men Were Stranded in Antarctica for a Man Who Never Came" (public, not made for kids). Replaces the video the 12/24 run should have made. Payload `16-ross-sea-party-payload.json`; video and thumbnail staged as `post-forgotten-and-found-16`. No publish run started. Publishing needs Katie's approval on GitHub.
+- 2026-12-31: Katie approved the three Flannan Isles corrections in chat. All three posted and read back; the pin waits on her YouTube verification.
