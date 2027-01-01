@@ -1,19 +1,28 @@
-# Short 04 — Ten Past Nine
-Channel: Forgotten & Found | 9:16, 35 s | **DRAFT, not staged, not published.** $0, no credits: reuses the pictures of F&F 15.
+# Short 04: Ten Past Nine
+Channel: Forgotten & Found | 9:16, 40 s | **HELD: failed the fresh reviewer twice (12/31). Not staged, not published.** $0, no credits.
+Title: The Seamstress Who Was Left Alone in the Arctic for 58 Days #Shorts
 Points to the long video https://youtu.be/wW3dt9j3l1Q. Facts and pages: `scripts/15-wrangel-island-ada-blackjack.md`.
 
-## Narration
-1. These three men are about to disappear.
-2. January twenty eighth, 1923. Ten minutes past nine, on a clear morning.
-3. Crawford, Maurer and Galle leave their camp on Wrangel Island, to cross the frozen sea and get help.
-4. They went due south. Soon, they were out of sight.
-5. The next day, the diary in camp says, it was blowing a howling gale.
-6. Nobody ever saw them again.
-7. Two people were left in the camp. One was a man too sick to travel.
-8. The other was Ada Blackjack. She had been hired to sew.
+## Narration (v3)
+1. Three men walked off for help and vanished. The woman they left behind was hired to sew.
+2. Her name was Ada Blackjack. This was Wrangel Island, in the Arctic, in 1923.
+3. The three men headed south across the frozen sea. Nobody ever saw them again.
+4. Ada stayed behind with one man who was too sick to travel.
+5. She chopped the wood, hauled in snow for water, and walked the trap line.
+6. In June, he died. Now she was completely alone.
+7. She was alone for fifty eight days.
+8. Then she heard a strange noise in the fog. A ship had come for her.
+9. The whole story is linked below.
 
-Voice: `joe`, remade 12/31. Checked again: written back by speech-to-text, frames looked at from start to end, sound peak -1 dB.
-Finished file (not in git): `finished/shorts/04-ada-ten-past-nine.mp4` in `~/youtube-automation`.
+Voice: `joe`. Changed 12/31 after Katie's yes, so this is NOT the file she approved: new script built on Ada left alone 58 days, heavy words "3 MEN VANISHED", new title and description, the hunt photo is no longer used; sound -20 to -14 LUFS.
+File (not in git): `04-ada-ten-past-nine-v3.mp4`. Idea card: `04-ada-ten-past-nine-idea.json`.
+Reviewer: STOP NO both tries. Try 2 also named A3 for "snow for water" and "fog"; both are in the book (pp. 300 and 304, below), the rows were missing from what the reviewer was given.
 Rebuild: put the spec next to a link named `pic` to `finished/wrangel-island-ada-blackjack/source/pic`, then
-`python3 pipeline/make_short.py 04-ada-ten-past-nine.spec.json out.mp4`.
+`python3 pipeline/make_short.py 04-ada-ten-past-nine.spec.json 04-ada-ten-past-nine-v3.mp4`.
 After it goes live, set YouTube's related-video link to the long video in Studio. Publishing needs its own yes.
+
+## Source rows ([scanned book](https://archive.org/stream/adventureofwrang00stef/adventureofwrang00stef_djvu.txt), read 12/31/2026)
+- p. 27: "Ada Blackjack went along as a seamstress".
+- p. 300: "that I could chop the wood and bring in the snow for water."
+- p. 304: "I heard a funny noise like a boat whistle but thought it was a duck or something." Next sentence: "It was foggy and I couldn't see".
+- Alone 58 days: our count, June 23 to August 20, 1923.

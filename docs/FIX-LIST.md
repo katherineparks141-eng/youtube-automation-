@@ -1,6 +1,6 @@
 # Content fix list (YouTube)
 
-Made 2026-12-31, last changed 2026-12-31. The production routine works this list (CLAUDE.md step 0). Nothing here has been changed.
+Made 2026-12-31, last changed 2026-12-31. The production routine works this list (CLAUDE.md step 0). Only the two Ada Short rows have been worked; nothing live was changed.
 Row shape: `~/katie-hq/shared/CONTENT_FIX_LIST.md`. State starts OPEN. Never delete a row.
 Sheets: `docs/BUILD-TO-PASS-*.md`. Ideas: `docs/IDEAS.md`. Proof cards: `docs/proof/`.
 Days are F&F Mon and Thu, Sleepy Meadow (SM) Tue and Fri. Nothing is booked; these are the next slots, 1/1 to 1/14.
@@ -16,8 +16,8 @@ Days are F&F Mon and Thu, Sleepy Meadow (SM) Tue and Fri. Nothing is booked; the
 | Mon 1/11 | F&F | EMPTY | No video | The week's fresh research, or IDEAS #3 General Grant with a hit from the last 60 days | FIX | OPEN |
 | Tue 1/12 | SM | EMPTY | No video. The compilation (IDEAS #12) still lacks sharp stories (YT-015) | No proven idea waiting. The week's first run adds 2 research ideas and picks one | FIX | OPEN |
 | Thu 1/14 | F&F | EMPTY | No video | The week's fresh research | FIX | OPEN |
-| no date (waits for Katie's yes, YT-010) | F&F | Short 03 "Big Circles", `shorts/03-ada-big-circles.*` | Short sheet: first frame is a black-and-white duck, no 2 to 4 heavy words, no Ada; last line doesn't point to the long video; no idea card. Quiet: -20 LUFS (our newest long videos about -14) | Open on Ada's face with heavy words **SHE MISSED BEARS**, keep the title. Add a last spoken line: "The whole story is linked below." Raise to -14 LUFS. New file name, fresh check, new card | FIX | OPEN |
-| no date (YT-010) | F&F | Short 04 "Ten Past Nine", `shorts/04-ada-ten-past-nine.*` | Same: black-and-white first frame with only the caption, no heavy words; no spoken pointer; no idea card; -20 LUFS | Heavy words on frame 1: **NEVER SEEN AGAIN**. Title: "3 Men Walked Onto the Ice to Get Help. Nobody Saw Them Again #Shorts". Same last spoken line, -14 LUFS, new file name, new card | FIX | OPEN |
+| no date (waits for Katie's yes, YT-010) | F&F | Short 03 "Big Circles", `shorts/03-ada-big-circles.*` | Short sheet: first frame is a black-and-white duck, no 2 to 4 heavy words, no Ada; last line doesn't point to the long video; no idea card. Quiet: -20 LUFS (our newest long videos about -14) | Open on Ada's face with heavy words **SHE MISSED BEARS**, keep the title. Add a last spoken line: "The whole story is linked below." Raise to -14 LUFS. New file name, fresh check, new card | FIX | HELD (12/31: failed the fresh reviewer twice, STOP NO, see `docs/REVIEW-LOG.md`. Latest file `03-ada-big-circles-v3.mp4`, card passes, -14.1 LUFS, not staged. Katie decides: send it, rework it, or drop it) |
+| no date (YT-010) | F&F | Short 04 "Ten Past Nine", `shorts/04-ada-ten-past-nine.*` | Same: black-and-white first frame with only the caption, no heavy words; no spoken pointer; no idea card; -20 LUFS | Heavy words on frame 1: **NEVER SEEN AGAIN**. Title: "3 Men Walked Onto the Ice to Get Help. Nobody Saw Them Again #Shorts". Same last spoken line, -14 LUFS, new file name, new card | FIX | HELD (12/31: failed the fresh reviewer twice, STOP NO, see `docs/REVIEW-LOG.md`. Latest file `04-ada-ten-past-nine-v3.mp4`, card passes, -14.1 LUFS, not staged. Katie decides: send it, rework it, or drop it) |
 | no date | F&F | Short from Ross Sea, `docs/proof/2-katie.*` | Fresh reviewer 12/31: tap it NO, 58 of 100. The "gatekeeping" line opens outside the moment; nobody is left or let down; no proof numbers | Swap the moment: every depot they laid was for a man who never came. Open inside it, without the hook line | SWAP | OPEN |
 
 ## Live videos: suggestions for Katie only
