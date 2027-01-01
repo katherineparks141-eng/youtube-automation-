@@ -3,8 +3,8 @@
 Video: https://youtu.be/P1K-Ja9vN6w. Checked 2026-12-30.
 
 **Posted 2026-12-31, exactly as written below, and read back after a reload:** the video comment, the description note and
-the Short comment (https://youtu.be/g29CFkJE6WM). **Not done: pinning.** YouTube asks for a one-time "advanced features"
-verification in Studio that only Katie can do. It is the only comment on the video, so it shows first anyway.
+the Short comment (https://youtu.be/g29CFkJE6WM). **Pinned 2026-12-31** (the video comment), after
+Katie finished YouTube's one-time "advanced features" verification. Read back after a reload.
 
 ## What the video gets wrong
 
