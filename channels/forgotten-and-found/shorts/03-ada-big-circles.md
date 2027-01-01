@@ -1,5 +1,5 @@
 # Short 03: Big Circles
-Channel: Forgotten & Found | 9:16, 34 s | **HELD: failed the fresh reviewer twice (12/31). Not staged, not published.** $0, no credits.
+Channel: Forgotten & Found | 9:16, 34 s | **DROPPED by Katie 12/31, after two failed reviews. Never staged or published. Do not post.** $0, no credits.
 Title: A Polar Bear Came to Her Tent. Why Couldn't She Kill It? #Shorts
 Points to the long video https://youtu.be/wW3dt9j3l1Q. Facts and pages: `scripts/15-wrangel-island-ada-blackjack.md`.
 

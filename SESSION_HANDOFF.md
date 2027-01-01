@@ -1,6 +1,6 @@
 ## 2026-12-31 Ada Shorts fix (YT-010, dashboard run)
 **Done:** FIX-LIST fixes, then new openings on Shorts 03 and 04 ($0), idea cards, `make_short.py` now has heavy words, a "span" crop and a loudness target.
-**Next:** both are HELD (failed the reviewer twice). Katie says send, rework or drop; tags `post-forgotten-and-found-short-03` / `-04`. The question is on the HQ dashboard (`s20261231-hq-yt-02`).
+**Next:** nothing. Katie dropped both on 12/31 after they failed the reviewer twice (YT-010). Don't stage them.
 **Watch out:** nothing staged or published. The `-v3.mp4` files are in `~/youtube-automation/finished/shorts/` (not in git), next to the versions Katie approved.
 
 ## 2026-12-31 16:20 · Katie's yes-list from the deep dive, finished
