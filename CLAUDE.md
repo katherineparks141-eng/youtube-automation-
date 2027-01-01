@@ -454,11 +454,8 @@ The full list, with IDs and status, is `docs/CHECKLIST.md`.
 - **2026-12-30 facts:** the channel is phone-verified (YT-001). The narrator is now `joe`; the old
   `lessac` voice was research-only (YT-002). Sleepy Meadow uses `kristin` since 12/31 (YT-017). Runway is no longer used; pictures come from Higgsfield (YT-003).
 
-- **One YouTube channel is currently carrying both concepts** ("Katie Tuell" channel).
-  Posting folklore/history and toddler bedtime stories to the same channel works for
-  this early test phase, but before scaling to 3x/week long-term, consider whether
-  Sleepy Meadow should move to its own branded channel — mixing audiences can hurt both
-  channels' recommendation targeting.
+- **Both shows stay on the "Katie Tuell" channel (Katie, 2026-12-31, YT-014).** No separate Sleepy Meadow
+  channel. Keep the two apart with the playlists. Don't ask again unless she brings it up.
 - **Flipping an already-published video's privacy (private → public)** has no
   documented safe API path through Postiz — do it manually in YouTube Studio
   (Content → privacy dropdown). Don't guess at the API here; a wrong call risks
