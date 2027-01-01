@@ -6,6 +6,22 @@
  "tail": 6.0,
  "shots": [
   {
+   "cue": "Sniff. Sniff. Sniff.",
+   "image": "pic/opening_sniff.png",
+   "look": "none",
+   "fade": 1.2,
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.1
+   ]
+  },
+  {
    "cue": "At the edge of the Sleepy",
    "image": "pic/meadow.png",
    "look": "none",

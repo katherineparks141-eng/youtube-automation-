@@ -1,0 +1,1233 @@
+{
+ "total": 660.534,
+ "chapters": [
+  {
+   "title": "The smell of snow",
+   "start": 0.0
+  },
+  {
+   "title": "One more evening",
+   "start": 113.773
+  },
+  {
+   "title": "Goodnight, pond",
+   "start": 185.433
+  },
+  {
+   "title": "Goodnight, tree",
+   "start": 232.054
+  },
+  {
+   "title": "Goodnight, field",
+   "start": 289.614
+  },
+  {
+   "title": "Goodnight, owl",
+   "start": 355.876
+  },
+  {
+   "title": "The first one",
+   "start": 457.905
+  },
+  {
+   "title": "The winter nest",
+   "start": 534.139
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Sniff.",
+   "start": 0.0,
+   "end": 1.01,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Sniff.",
+   "start": 1.46,
+   "end": 2.726,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Sniff.",
+   "start": 3.176,
+   "end": 4.244,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"Is it snow?\" whispered a very small hedgehog.",
+   "start": 5.144,
+   "end": 8.22,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Her name was Thistle.",
+   "start": 8.67,
+   "end": 10.04,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "She had never, ever seen snow.",
+   "start": 10.49,
+   "end": 12.696,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "And her eyes were already closing.",
+   "start": 13.146,
+   "end": 15.398,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "At the edge of the Sleepy Meadow, where the tall grass bends down to touch the ground, there lived a very small hedgehog.",
+   "start": 17.748,
+   "end": 24.784,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Her name was Thistle.",
+   "start": 25.234,
+   "end": 26.627,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Thistle had seen spring, when the meadow was green.",
+   "start": 27.527,
+   "end": 31.045,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "She had seen summer, when the meadow was gold.",
+   "start": 31.495,
+   "end": 34.444,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "She had seen autumn, when the leaves came down like slow red birds.",
+   "start": 34.894,
+   "end": 39.549,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "But there was one thing Thistle had never seen.",
+   "start": 40.449,
+   "end": 43.224,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "She had never seen the snow.",
+   "start": 43.674,
+   "end": 45.59,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "You see, hedgehogs sleep all through the winter.",
+   "start": 48.44,
+   "end": 51.365,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "They curl up tight in a nest of leaves, and they close their eyes.",
+   "start": 51.815,
+   "end": 55.995,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "And when they open them again, it is spring.",
+   "start": 56.445,
+   "end": 59.011,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Every year, the snow came to the Sleepy Meadow.",
+   "start": 59.911,
+   "end": 63.347,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "And every year, Thistle missed it.",
+   "start": 63.797,
+   "end": 66.247,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"What is it like?\" she asked her friend Pip.",
+   "start": 67.147,
+   "end": 69.864,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Pip was a little cream bunny, with one ear that stood up, and one ear that flopped down.",
+   "start": 70.764,
+   "end": 76.0,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "He thought about it for a while.",
+   "start": 76.45,
+   "end": 78.133,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"It's quiet,\" said Pip.",
+   "start": 79.033,
+   "end": 81.204,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"It's the quietest thing there is.\"",
+   "start": 81.654,
+   "end": 84.011,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "That evening, the air was very still.",
+   "start": 86.861,
+   "end": 89.74,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Thistle lifted her nose.",
+   "start": 90.19,
+   "end": 92.071,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Sniff.",
+   "start": 92.521,
+   "end": 93.717,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Sniff.",
+   "start": 94.167,
+   "end": 95.49,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Sniff.",
+   "start": 95.94,
+   "end": 97.194,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"Pip,\" she whispered.",
+   "start": 98.094,
+   "end": 100.01,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"The air smells like cold stones, and clean water.\"",
+   "start": 100.46,
+   "end": 104.349,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Pip smiled.",
+   "start": 105.249,
+   "end": 106.387,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "\"That,\" he said, \"is what it smells like, just before the snow.\"",
+   "start": 106.837,
+   "end": 112.073,
+   "chapter": "The smell of snow"
+  },
+  {
+   "text": "Thistle's mother had made the winter nest.",
+   "start": 113.773,
+   "end": 116.164,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "It was round, and deep, and full of dry leaves.",
+   "start": 116.614,
+   "end": 120.26,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "It smelled of apples, and of moss.",
+   "start": 120.71,
+   "end": 123.508,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"It's time, my little one,\" said Mother Hedgehog.",
+   "start": 124.408,
+   "end": 127.473,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"Your eyes are getting heavy.\"",
+   "start": 127.923,
+   "end": 129.85,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"Please,\" said Thistle.",
+   "start": 130.75,
+   "end": 132.77,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"May I stay awake for one more evening?",
+   "start": 133.22,
+   "end": 136.007,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "Only until the snow comes.\"",
+   "start": 136.457,
+   "end": 139.115,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "Mother Hedgehog looked up at the soft gray sky.",
+   "start": 140.015,
+   "end": 142.941,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "She looked down at her small, hopeful hedgehog.",
+   "start": 143.391,
+   "end": 146.584,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"One more evening,\" she said.",
+   "start": 147.484,
+   "end": 150.258,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"You may walk around the meadow, and say goodnight to everyone.",
+   "start": 150.708,
+   "end": 154.47,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "And when you've said your last goodnight, you will come home to bed.\"",
+   "start": 154.92,
+   "end": 158.496,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"And if the snow hasn't come?\" asked Thistle.",
+   "start": 159.396,
+   "end": 162.414,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"Then the snow will still be there next year,\" said her mother.",
+   "start": 163.314,
+   "end": 167.413,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "\"And so will you.\"",
+   "start": 167.863,
+   "end": 169.186,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "So Pip put on his yellow scarf.",
+   "start": 172.036,
+   "end": 174.056,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "And Thistle put on her smallest, warmest hat.",
+   "start": 174.506,
+   "end": 177.803,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "And off they went, side by side, very slowly, to say goodnight to the meadow.",
+   "start": 178.253,
+   "end": 183.733,
+   "chapter": "One more evening"
+  },
+  {
+   "text": "First, they came to the pond.",
+   "start": 185.433,
+   "end": 187.407,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "The pond was dark, and smooth, and still.",
+   "start": 188.307,
+   "end": 191.871,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Down at the bottom, in the soft, soft mud, the old green frog was already in bed.",
+   "start": 192.321,
+   "end": 198.916,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "\"Goodnight, frog,\" whispered Thistle.",
+   "start": 199.816,
+   "end": 202.474,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "One small bubble came up through the water.",
+   "start": 203.374,
+   "end": 205.754,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Bloop.",
+   "start": 206.204,
+   "end": 206.75,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "\"That means goodnight,\" said Pip.",
+   "start": 207.65,
+   "end": 210.053,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Thistle looked up at the sky.",
+   "start": 210.953,
+   "end": 212.915,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "The sky was gray, and soft, and quiet.",
+   "start": 213.365,
+   "end": 216.604,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "But there was no snow.",
+   "start": 217.054,
+   "end": 218.459,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Not yet.",
+   "start": 218.909,
+   "end": 219.803,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "\"Goodnight, pond,\" said Thistle.",
+   "start": 220.703,
+   "end": 223.269,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "And they walked on.",
+   "start": 224.169,
+   "end": 225.492,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Step, by step, by step.",
+   "start": 225.942,
+   "end": 228.404,
+   "chapter": "Goodnight, pond"
+  },
+  {
+   "text": "Next, they came to the old oak tree.",
+   "start": 232.054,
+   "end": 234.294,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "The old oak had let go of all its leaves.",
+   "start": 235.194,
+   "end": 237.679,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "They lay around its roots, like a blanket that had slipped down to its feet.",
+   "start": 238.129,
+   "end": 242.773,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "High up, in a round little hole, two squirrels were curled together, nose to tail, and tail to nose.",
+   "start": 243.223,
+   "end": 250.398,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "\"Goodnight, squirrels,\" whispered Thistle.",
+   "start": 251.298,
+   "end": 254.409,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "One sleepy tail lifted up.",
+   "start": 255.309,
+   "end": 257.596,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "It waved, once.",
+   "start": 258.046,
+   "end": 259.509,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "And it settled down again.",
+   "start": 259.959,
+   "end": 261.724,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "\"That means goodnight,\" said Pip.",
+   "start": 262.624,
+   "end": 265.027,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "Thistle looked up, through the bare branches.",
+   "start": 265.927,
+   "end": 268.841,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "The clouds were lower now.",
+   "start": 269.291,
+   "end": 270.963,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "They looked like the inside of a pillow.",
+   "start": 271.413,
+   "end": 273.735,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "But there was no snow.",
+   "start": 274.185,
+   "end": 275.532,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "Not yet.",
+   "start": 275.982,
+   "end": 276.957,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "\"Goodnight, tree,\" said Thistle.",
+   "start": 277.857,
+   "end": 280.666,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "And they walked on.",
+   "start": 281.566,
+   "end": 282.867,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "Step, by step, by step.",
+   "start": 283.317,
+   "end": 285.964,
+   "chapter": "Goodnight, tree"
+  },
+  {
+   "text": "Next, they came to the wide, open field.",
+   "start": 289.614,
+   "end": 292.957,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "The dormice lived there, in a tiny house of woven grass.",
+   "start": 293.857,
+   "end": 297.677,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "It was no bigger than an apple.",
+   "start": 298.127,
+   "end": 299.95,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "If you put your ear very close, you could hear them breathing.",
+   "start": 300.4,
+   "end": 303.534,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "In, and out.",
+   "start": 303.984,
+   "end": 305.308,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "In, and out.",
+   "start": 305.758,
+   "end": 306.919,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Thistle listened.",
+   "start": 307.819,
+   "end": 309.015,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "She breathed in, very slowly.",
+   "start": 309.465,
+   "end": 311.88,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "She breathed out, very slowly.",
+   "start": 312.329,
+   "end": 314.57,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "\"Goodnight, dormice,\" she whispered.",
+   "start": 315.47,
+   "end": 318.349,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Nobody answered.",
+   "start": 319.249,
+   "end": 320.376,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "They were already asleep.",
+   "start": 320.826,
+   "end": 322.66,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "\"That means goodnight, too,\" said Pip.",
+   "start": 323.56,
+   "end": 326.451,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Thistle gave a little yawn.",
+   "start": 327.351,
+   "end": 329.162,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "It was only a small one.",
+   "start": 329.612,
+   "end": 331.226,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "She looked up at the sky.",
+   "start": 331.676,
+   "end": 333.266,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "The very first star should have been there.",
+   "start": 333.716,
+   "end": 336.212,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "But the clouds had tucked it in.",
+   "start": 336.662,
+   "end": 338.381,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "And there was no snow.",
+   "start": 339.28,
+   "end": 340.697,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Not yet.",
+   "start": 341.147,
+   "end": 342.029,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "\"Goodnight, field,\" said Thistle.",
+   "start": 342.929,
+   "end": 345.948,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "And they walked on.",
+   "start": 346.848,
+   "end": 348.078,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Step.",
+   "start": 348.528,
+   "end": 349.388,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "By step.",
+   "start": 349.838,
+   "end": 350.824,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "By step.",
+   "start": 351.274,
+   "end": 352.226,
+   "chapter": "Goodnight, field"
+  },
+  {
+   "text": "Last of all, they came to the hill, where the old fence stood.",
+   "start": 355.876,
+   "end": 359.905,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "And there on the fence sat Oona, the owl.",
+   "start": 360.355,
+   "end": 363.49,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "Oona was round, and brown, and very wise.",
+   "start": 364.39,
+   "end": 368.105,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "She was the only one in the meadow who was just waking up.",
+   "start": 368.555,
+   "end": 371.782,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"Goodnight, Oona,\" said Thistle.",
+   "start": 372.682,
+   "end": 375.573,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "And she yawned a bigger yawn.",
+   "start": 376.023,
+   "end": 378.055,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"Good morning, Thistle,\" said Oona, softly.",
+   "start": 378.955,
+   "end": 383.123,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"Why are you still awake, little hedgehog?\"",
+   "start": 383.573,
+   "end": 386.29,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"I'm waiting for the snow,\" said Thistle.",
+   "start": 387.189,
+   "end": 389.57,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"I've never seen it.",
+   "start": 390.02,
+   "end": 391.227,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "I'm afraid I will miss it again.\"",
+   "start": 391.677,
+   "end": 393.685,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "Oona tucked in her wings.",
+   "start": 394.585,
+   "end": 396.524,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "She thought about it, for a long, slow moment.",
+   "start": 396.974,
+   "end": 400.306,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"When you're asleep,\" said Oona, \"the snow comes down on the roof of your nest.",
+   "start": 401.206,
+   "end": 406.373,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "It covers up every crack.",
+   "start": 406.823,
+   "end": 408.762,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "It keeps out the wind, and it keeps in the warm.",
+   "start": 409.212,
+   "end": 412.323,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "All winter long, the snow is holding you.\"",
+   "start": 412.773,
+   "end": 416.511,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "Thistle's eyes grew very round.",
+   "start": 417.411,
+   "end": 419.722,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"So I don't miss it?\" she asked.",
+   "start": 420.622,
+   "end": 422.828,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"No, little one,\" said Oona.",
+   "start": 423.728,
+   "end": 426.537,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"You are the one it comes to visit.\"",
+   "start": 426.987,
+   "end": 428.903,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "Thistle thought about that.",
+   "start": 432.253,
+   "end": 433.75,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "She thought about the snow, lying softly on top of her nest, all winter long.",
+   "start": 434.2,
+   "end": 440.04,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "Like a blanket on top of a blanket.",
+   "start": 440.49,
+   "end": 442.824,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "And somewhere inside, the worried part of her lay down, and went to sleep.",
+   "start": 443.724,
+   "end": 448.925,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "\"Goodnight, Oona,\" she said again.",
+   "start": 449.825,
+   "end": 452.704,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "And she turned around, to walk home.",
+   "start": 453.604,
+   "end": 456.205,
+   "chapter": "Goodnight, owl"
+  },
+  {
+   "text": "They walked past the quiet field.",
+   "start": 457.905,
+   "end": 460.238,
+   "chapter": "The first one"
+  },
+  {
+   "text": "They walked past the quiet tree.",
+   "start": 460.688,
+   "end": 462.697,
+   "chapter": "The first one"
+  },
+  {
+   "text": "They walked past the quiet pond.",
+   "start": 463.147,
+   "end": 465.26,
+   "chapter": "The first one"
+  },
+  {
+   "text": "Nobody said anything at all.",
+   "start": 465.71,
+   "end": 467.869,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And then, something touched Thistle on the nose.",
+   "start": 468.769,
+   "end": 471.962,
+   "chapter": "The first one"
+  },
+  {
+   "text": "It was very small.",
+   "start": 472.862,
+   "end": 474.174,
+   "chapter": "The first one"
+  },
+  {
+   "text": "It was very cold.",
+   "start": 474.624,
+   "end": 476.098,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And it was as light as a wish.",
+   "start": 476.548,
+   "end": 478.371,
+   "chapter": "The first one"
+  },
+  {
+   "text": "Thistle stood still.",
+   "start": 481.221,
+   "end": 482.87,
+   "chapter": "The first one"
+  },
+  {
+   "text": "She looked up.",
+   "start": 483.32,
+   "end": 484.272,
+   "chapter": "The first one"
+  },
+  {
+   "text": "Down it came.",
+   "start": 485.172,
+   "end": 486.17,
+   "chapter": "The first one"
+  },
+  {
+   "text": "One.",
+   "start": 486.62,
+   "end": 487.247,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And then, another one.",
+   "start": 487.697,
+   "end": 489.74,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And then, another.",
+   "start": 490.19,
+   "end": 491.92,
+   "chapter": "The first one"
+  },
+  {
+   "text": "Tiny white stars, turning, and turning, and taking their time.",
+   "start": 492.37,
+   "end": 497.27,
+   "chapter": "The first one"
+  },
+  {
+   "text": "They landed on the grass.",
+   "start": 497.72,
+   "end": 499.322,
+   "chapter": "The first one"
+  },
+  {
+   "text": "They landed on Pip's long, floppy ear.",
+   "start": 499.772,
+   "end": 502.721,
+   "chapter": "The first one"
+  },
+  {
+   "text": "They landed on the tip of every one of Thistle's prickles, until she sparkled all over.",
+   "start": 503.171,
+   "end": 508.743,
+   "chapter": "The first one"
+  },
+  {
+   "text": "She waited to hear what it sounded like.",
+   "start": 509.643,
+   "end": 512.023,
+   "chapter": "The first one"
+  },
+  {
+   "text": "\"Oh,\" whispered Thistle.",
+   "start": 516.373,
+   "end": 517.999,
+   "chapter": "The first one"
+  },
+  {
+   "text": "\"You were right, Pip.",
+   "start": 518.449,
+   "end": 519.981,
+   "chapter": "The first one"
+  },
+  {
+   "text": "It's the quietest thing there is.\"",
+   "start": 520.431,
+   "end": 522.672,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And the two friends stood together, in the middle of the meadow.",
+   "start": 523.572,
+   "end": 527.484,
+   "chapter": "The first one"
+  },
+  {
+   "text": "And they watched the snow come down.",
+   "start": 527.934,
+   "end": 529.989,
+   "chapter": "The first one"
+  },
+  {
+   "text": "Mother Hedgehog was waiting at the door.",
+   "start": 534.139,
+   "end": 536.183,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "She brushed the snow from Thistle's hat.",
+   "start": 537.083,
+   "end": 539.509,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "She brushed the snow from Thistle's toes.",
+   "start": 539.959,
+   "end": 542.583,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "But she left one snowflake, right on the end of her nose, until it melted by itself.",
+   "start": 543.033,
+   "end": 549.662,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"I saw it,\" said Thistle.",
+   "start": 550.562,
+   "end": 552.733,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Her voice was very small now, and very slow.",
+   "start": 553.183,
+   "end": 556.573,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"I saw it, Mama.\"",
+   "start": 557.023,
+   "end": 558.358,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"I know you did,\" said her mother.",
+   "start": 559.258,
+   "end": 561.673,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"Pip,\" said Thistle.",
+   "start": 562.573,
+   "end": 564.396,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"Will you tell me about the rest of it?",
+   "start": 564.846,
+   "end": 566.785,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "In the spring?\"",
+   "start": 567.235,
+   "end": 568.28,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"I'll remember all of it for you,\" said Pip.",
+   "start": 569.18,
+   "end": 572.001,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "\"Every bit.\"",
+   "start": 572.451,
+   "end": 573.449,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Thistle climbed down into the nest.",
+   "start": 576.299,
+   "end": 578.296,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "The leaves went crinkle, crinkle, and then they were still.",
+   "start": 578.746,
+   "end": 582.264,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "It was warm.",
+   "start": 582.714,
+   "end": 583.689,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "It was dark, in the kind way, like the inside of a hug.",
+   "start": 584.139,
+   "end": 588.446,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Her mother curled around her on one side.",
+   "start": 588.896,
+   "end": 591.276,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "The soft, dry moss curled around her on the other.",
+   "start": 591.726,
+   "end": 594.71,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Outside, the snow came down on the pond.",
+   "start": 595.61,
+   "end": 598.652,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Goodnight, pond.",
+   "start": 599.102,
+   "end": 600.193,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "The snow came down on the old oak tree.",
+   "start": 603.043,
+   "end": 605.4,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Goodnight, tree.",
+   "start": 605.85,
+   "end": 607.104,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "The snow came down on the wide, open field.",
+   "start": 609.954,
+   "end": 613.39,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Goodnight, field.",
+   "start": 613.84,
+   "end": 615.117,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And the snow came down on the roof of one small nest, at the edge of the Sleepy Meadow.",
+   "start": 617.967,
+   "end": 623.517,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "It covered up every crack.",
+   "start": 623.967,
+   "end": 625.813,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "It kept out the wind.",
+   "start": 626.263,
+   "end": 627.703,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And it kept in the warm.",
+   "start": 628.153,
+   "end": 629.534,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Thistle breathed in.",
+   "start": 632.384,
+   "end": 633.986,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And Thistle breathed out.",
+   "start": 634.436,
+   "end": 636.096,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "In.",
+   "start": 636.996,
+   "end": 637.623,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And out.",
+   "start": 638.073,
+   "end": 638.909,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Goodnight, Thistle.",
+   "start": 642.259,
+   "end": 643.664,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Goodnight, Pip.",
+   "start": 644.114,
+   "end": 645.496,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And goodnight, little one.",
+   "start": 645.945,
+   "end": 647.524,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "The snow is outside, and you are inside.",
+   "start": 647.974,
+   "end": 650.9,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "And all the meadow is asleep.",
+   "start": 651.35,
+   "end": 653.266,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "Sleep softly.",
+   "start": 656.616,
+   "end": 658.137,
+   "chapter": "The winter nest"
+  },
+  {
+   "text": "We'll be here in the morning.",
+   "start": 658.587,
+   "end": 660.084,
+   "chapter": "The winter nest"
+  }
+ ]
+}

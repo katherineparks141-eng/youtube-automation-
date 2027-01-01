@@ -1,0 +1,18 @@
+{
+  "channel": "sleepy-meadow-stories",
+  "format": "long",
+  "source": {
+    "tag": "RESEARCH",
+    "proof": ["https://youtu.be/v-wVdU_q2bA"],
+    "numbers": {"outside_views": 1323, "channel_usual_views": 13, "date": "2026-11-03"}
+  },
+  "job": "REACH",
+  "who": "Parents of toddlers looking for a calm story about seeing snow for the first time",
+  "why_stop": "A very small hedgehog has never once seen snow in her whole life, and tonight the air finally smells like it is coming",
+  "stop": "yes",
+  "what_next": "Play another Sleepy Meadow story — Thistle's first appearance, story 15",
+  "title": "Little Hedgehog Waits for the First Snow | A Calm Winter Bedtime Story",
+  "thumbnail": {"subject": "Thistle the hedgehog's big worried, sleepy face with one snowflake on her nose, warm light on blue night", "words": "First Snow"},
+  "first_30_seconds": "Sniff. Sniff. Sniff. \"Is it snow?\" whispered a very small hedgehog. Her name was Thistle. She had never, ever seen snow. And her eyes were already closing. At the edge of the Sleepy Meadow, where the tall grass bends down to touch the ground, there lived a very small hedgehog. Her name was Thistle.",
+  "already_made_check": "Searched scripts/, posts/, shorts/, drafts/ and ready/ for 'snow' and 'Thistle' on 2027-01-01: Thistle appears only as a supporting character in story 15 ('Scared to Make a New Friend'); no prior video on first snow or winter."
+}
