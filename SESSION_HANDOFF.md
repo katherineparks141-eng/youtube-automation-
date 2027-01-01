@@ -1,3 +1,8 @@
+## 2026-12-31 Ada Shorts fix (YT-010, dashboard run)
+**Done:** FIX-LIST fixes, then new openings on Shorts 03 and 04 ($0), idea cards, `make_short.py` now has heavy words, a "span" crop and a loudness target.
+**Next:** both are HELD (failed the reviewer twice). Katie says send, rework or drop; tags `post-forgotten-and-found-short-03` / `-04`. The question is on the HQ dashboard (`s20261231-hq-yt-02`).
+**Watch out:** nothing staged or published. The `-v3.mp4` files are in `~/youtube-automation/finished/shorts/` (not in git), next to the versions Katie approved.
+
 ## 2026-12-31 16:20 · Katie's yes-list from the deep dive, finished
 **Done:** F&F titles to 100 characters, length 8 to 14 minutes, a picture every 10 s after the first 30; Sleepy Meadow thumbnails are one big gentle face plus the story's name; gatekeeping hook dropped; reviewer trial on. Publisher refuses a video with no passing idea card. On YouTube: Flannan corrections, Ada's link, four end screens, two playlists, banner, channel description. Rules check done (PR 63). $0, 0 credits.
 **Next:** Fri 1/1 run: First Snow needs its idea card first (proof is in its `docs/FIX-LIST.md` row). Read `docs/REVIEW-LOG.md` after it. Then the entry below.

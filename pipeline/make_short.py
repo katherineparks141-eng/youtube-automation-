@@ -14,8 +14,13 @@ SPEC.json:
     {"image": "path.png", "lines": [0, 1],
      "cx": [0.5, 0.6], "cy": [0.5, 0.5], "zoom": [1.0, 1.15]}
   ],
-  "captions": true
+  "captions": true,
+  "lufs": -14                             # optional: bring the sound to this loudness
 }
+
+A shot may also have "heavy": "TWO WORDS|MORE": big yellow words ("|" = new line) over the lower half,
+above the captions, for the first frame. A "square" shot may have "span": [left, right] (fractions of the
+source width) to show that whole slice, still, instead of the square crop (so nobody is cut off).
 
 Pan/zoom: cx/cy are the window centre as a fraction of the source image, start -> end of the
 shot; zoom 1.0 = the full image height (cropped to 9:16), 1.15 = 15% closer. A source that is
@@ -82,6 +87,20 @@ def shot_frames(shots, line_times, total):
         out[i] = (out[i][0], mid)
         out[i + 1] = (mid, out[i + 1][1])
     return out
+
+
+def loudness_filter(wav, lufs):
+    """Gain plus a limiter (peaks about -1.5 dB) that lands the narration on `lufs`.
+
+    loudnorm alone stops short here: the voice's peaks leave it too little room.
+    """
+    gain = 0.0
+    for _ in range(9):
+        af = f"aresample=192000,volume={gain:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000"
+        log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", af + ",ebur128", "-f", "null", "-"],
+                             capture_output=True, text=True, check=True).stderr
+        gain += lufs - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
+    return af
 
 
 def lerp(pair, p):
@@ -176,11 +195,23 @@ def main():
         y = 1380  # lower third, clear of the Shorts UI at the very bottom
         d.text((x, y), text, font=font, fill="white", stroke_width=8, stroke_fill="black")
 
+    def draw_heavy(frame, text):
+        d = ImageDraw.Draw(frame)
+        rows = text.upper().split("|")
+        font = min((fit_font(d, r, max_w=880, size=156) for r in rows), key=lambda f: getattr(f, "size", 0))
+        step = int(getattr(font, "size", 60) * 1.08)
+        for i, row in enumerate(rows):
+            box = d.textbbox((0, 0), row, font=font, stroke_width=12)
+            x = (W - (box[2] - box[0])) // 2
+            d.text((x, 1340 - step * (len(rows) - i)), row, font=font, fill=(255, 214, 10),
+                   stroke_width=12, stroke_fill="black")
+
+    af = loudness_filter(wav, spec["lufs"]) if "lufs" in spec else "volume=0.89"
     nframes = int(total * FPS)
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-         "-pix_fmt", "yuv420p", "-af", "volume=0.89", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
+         "-pix_fmt", "yuv420p", "-af", af, "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
          str(a.output)],
         stdin=subprocess.PIPE,
     )
@@ -202,7 +233,13 @@ def main():
         x0 = min(max(cx - ww / 2, 0), iw - ww)
         y0 = min(max(cy - wh / 2, 0), ih - wh)
         frame = img.resize((W, th), Image.LANCZOS, box=(x0, y0, x0 + ww, y0 + wh))
-        if square:
+        if square and sh.get("span"):
+            left, right = (f * iw for f in sh["span"])
+            inner = img.crop((round(left), 0, round(right), ih))
+            inner = inner.resize((W, round(ih * W / inner.width)), Image.LANCZOS)
+            frame = backs[k].copy()
+            frame.paste(inner, (0, SQUARE_Y))
+        elif square:
             frame, inner = backs[k].copy(), frame
             frame.paste(inner, (0, SQUARE_Y))
         if sh.get("label"):
@@ -210,6 +247,8 @@ def main():
             f = fit_font(d, sh["label"], size=40)
             box = d.textbbox((0, 0), sh["label"], font=f, stroke_width=4)
             d.text(((W - box[2] + box[0]) // 2, 210), sh["label"], font=f, fill="white", stroke_width=4, stroke_fill="black")
+        if sh.get("heavy"):
+            draw_heavy(frame, sh["heavy"])
         for text, cs, ce in caps:
             if cs <= t < ce:
                 draw_caption(frame, text)
