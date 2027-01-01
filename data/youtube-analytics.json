@@ -1,8 +1,8 @@
 {
-  "lastRefreshed": "2026-12-31T23:55:49+00:00",
+  "lastRefreshed": "2027-01-01T18:41:36+00:00",
   "channel": {
     "subscribers": 3,
-    "totalViews": 4365,
+    "totalViews": 4383,
     "videoCount": 34
   },
   "perVideo": [
@@ -181,7 +181,7 @@
       "videoId": "P1K-Ja9vN6w",
       "privacy": "public",
       "format": "long",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "minutesWatched": null,
@@ -220,7 +220,7 @@
       "videoId": "wW3dt9j3l1Q",
       "privacy": "public",
       "format": "long",
-      "views": 32,
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "minutesWatched": null,
@@ -246,7 +246,7 @@
       "videoId": "dvS46MJik5A",
       "privacy": "public",
       "format": "long",
-      "views": 1,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "minutesWatched": null,
@@ -415,7 +415,7 @@
       "videoId": "g29CFkJE6WM",
       "privacy": "public",
       "format": "short",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "minutesWatched": 2,
