@@ -26,7 +26,7 @@ Nothing on YouTube is changed by a run. Each needs Katie's yes.
 
 | Goes out (ET) | App | Post and file | What is wrong | What to do | FIX, SWAP or DROP | State |
 |---|---|---|---|---|---|---|
-| live | F&F | Flying Dutchman https://youtu.be/sgc7lbNNqRw (27 views) | LOOK: no words on the thumbnail. Description claims a logbook entry the story denies | New colour thumbnail with 2 to 4 words; fix that description line. Do first. Drafted 12/31 (YT-035), waits on Katie's yes | FIX | SUGGESTION |
+| live | F&F | Flying Dutchman https://youtu.be/sgc7lbNNqRw (27 views) | LOOK: no words on the thumbnail. Description claims a logbook entry the story denies | New colour thumbnail with 2 to 4 words; fix that description line. Do first. Live 12/31 (YT-035) | FIX | FIXED 12/31 |
 | live | F&F | Dunwich https://youtu.be/AxN1m2zYVHs (8 views) | LOOK: no words | New thumbnail with words. Do second | FIX | SUGGESTION |
 | live | F&F | Roanoke (7 views) | LOOK: no thumbnail of its own | New thumbnail with words. Do third | FIX | SUGGESTION |
 | live | F&F | The other 11 older long videos | LOOK: no thumbnail of their own or no words | Leave unless the first three get more clicks | FIX | SUGGESTION |

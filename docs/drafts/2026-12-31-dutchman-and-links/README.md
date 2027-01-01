@@ -1,6 +1,6 @@
-# Drafts for Katie's yes: Flying Dutchman and the link lines
+# Flying Dutchman and the link lines (live)
 
-Made 2026-12-31. **Nothing here is on YouTube yet.** Each part goes live only after Katie's yes, then is read back.
+**Live 2026-12-31 with Katie's yes (thumbnail A).** All 29 public pages were read back and match. Not done: the Short's Related video setting. YouTube asks for a one-time verification only Katie can do.
 
 ## 1. Flying Dutchman (https://youtu.be/sgc7lbNNqRw)
 
