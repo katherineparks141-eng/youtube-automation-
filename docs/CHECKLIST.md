@@ -38,6 +38,7 @@ setting or her decision. Add new items at the end with the next ID; never reuse 
 | YT-031 | P2 | done 12/31 | Four rules changed with Katie's yes: F&F titles up to 100 characters (hook in 60), F&F length 8 to 14 minutes, F&F pictures every 10 seconds after the first 30, Sleepy Meadow thumbnails one big gentle face plus the story's name. | `CLAUDE.md`, `docs/DEEP-DIVE-2026-12-31.md` |
 | YT-032 | P2 | done 12/31 | Channel page: banner, description, two public playlists, end screens on the 4 videos, Ada's "Watch next" goes to Ross Sea. All with Katie's yes and read back. No trailer (not asked for). New videos must be added to their playlist and given an end screen by hand. | `docs/channel-page/README.md` |
 | YT-033 | P1 | waiting: first run on or after 1/28/2027 | Did the deep dive work? Middle 7-day views of long videos published since 1/4: F&F 25 or more (was 1), Sleepy Meadow 10 or more (was 0). If not, change course. | `CLAUDE.md` pipeline, "Check date" |
+| YT-034 | P3 | waiting: after the 1/28/2027 check (YT-033) | New names for both shows. Both stay on Katie Tuell (YT-014); this is only the names. @ForgottenAndFound is another history channel (2,560 subscribers, a 299K-view video); three other channels are called Sleepy Meadow Stories. | Katie in chat 12/31; YouTube, 12/31 |
 
 Done, for the record: HQ-032 (Blender test, 12/19, `research/blender-python-test.md`), HQ-074 (TokScript connector is
 connected), 16 breakout rule changes (12/23), approval gate and publisher setup (11/9).
