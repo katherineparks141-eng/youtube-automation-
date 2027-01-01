@@ -1,6 +1,6 @@
 # Flying Dutchman and the link lines (live)
 
-**Live 2026-12-31 with Katie's yes (thumbnail A).** All 29 public pages were read back and match. Not done: the Short's Related video setting. YouTube asks for a one-time verification only Katie can do.
+**Live 2026-12-31 with Katie's yes (thumbnail A).** All 29 public pages were read back and match. The Short's Related video was set to Ada the same day, after Katie verified the channel.
 
 ## 1. Flying Dutchman (https://youtu.be/sgc7lbNNqRw)
 
