@@ -18,4 +18,4 @@
 >
 > Our videos use AI narration, and some of the pictures are AI illustrations.
 
-Not done: a channel trailer. Name and photo stay Katie's own. Own channel for Sleepy Meadow is YT-014.
+Not done: a channel trailer. Name and photo stay Katie's own. Sleepy Meadow stays on this channel (Katie 12/31, YT-014).

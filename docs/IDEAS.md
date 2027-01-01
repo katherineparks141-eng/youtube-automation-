@@ -30,5 +30,5 @@ States: open, weak, no proof, dropped, waits on Katie, done. "No data" = not rea
 | 22 | Hook "can't believe people are still gatekeeping this" (HQ-043) | F&F | KATIE: HQ-043; used on the Flannan Short: 12 views against 9 (YT-011), too few to call | REACH | None: Katie dropped it 12/31. Open inside the story instead | DROPPED 12/31 |
 | 23 | youtube-agent-skill skills (HQ-057) | both | KATIE: HQ-057 | TRUST | Ask Katie for a yes to download | waits on Katie |
 | 24 | vidIQ to check similar channels before picking topics (HQ-075) | both | KATIE: HQ-075 | REACH | Katie signs in (dashboard to-do 12/31) | waits on Katie |
-| 25 | Sleepy Meadow on its own channel | SM | KATIE: her call (YT-014) | TRUST | Katie decides | waits on Katie |
+| 25 | Sleepy Meadow on its own channel | SM | KATIE: no (YT-014) | TRUST | none | dropped 12/31, both shows stay on Katie Tuell |
 | 26 | Mimi the lost mitten | SM | RESEARCH: youtu.be/tIreOwfjQNo, 348,006 views, usual 530, 12/12 | REACH | Build it for Tue 1/5: `docs/proof/1-research` (scored 91 on 12/31) | open |
